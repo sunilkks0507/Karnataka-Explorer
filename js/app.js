@@ -331,7 +331,7 @@
       '<div class="verdict">' + (p.top ? '<span class="chip">Must-see</span>' : '') + chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join("") + '</div></div></header>' +
       secNav(name, "#d/" + d.id, hash, secs) +
       '<main class="wrap" id="main"><div class="facts">' + fact("Timings", p.timings) + fact("Entry", p.entry) + fact("Time needed", p.time) + fact("Best months", p.best) +
-      fact("From Bengaluru", p.fromBlr) + fact("From " + (D.hq || "district HQ"), p.fromHq) + '</div>' +
+      fact("From Bengaluru", p.fromBlr) + fact(/bengaluru/i.test(D.hq || "") ? "Where in Bengaluru" : "From " + (D.hq || "district HQ"), p.fromHq) + '</div>' +
 
       '<section id="overview"><h2>Overview</h2>' + (paras(p.about) || (has(p.tagline) ? '<p>' + esc(p.tagline) + '</p>' : '')) +
       (has(p.tags) ? '<p class="taglist">' + arr(p.tags).map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</p>' : '') +

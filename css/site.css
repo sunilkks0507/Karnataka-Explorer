@@ -46,7 +46,7 @@ nav.sec a.home{color:var(--ink);font-weight:600;border-right:1px solid var(--lin
 section{padding:40px 0 8px;scroll-margin-top:52px}
 
 /* shared blocks */
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:-26px;position:relative}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:20px;position:relative}
 .fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
 .fact .k{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .fact .v{font:700 1.45rem/1.2 var(--font-display);margin-top:4px;font-variant-numeric:tabular-nums}
