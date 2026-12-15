@@ -115,15 +115,33 @@
     return '<svg class="' + cls + '" viewBox="0 0 960 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="' + esc(label) + '">' + SKY + (ART[kind] || ART.dome) + GROUND + '</svg>';
   }
   /* ---------- open-licence photos (data/photos.js, Wikimedia Commons) ---------- */
-  function photoOf(id) { return (window.PHOTOS && window.PHOTOS[id]) || null; }
+  function photosOf(id) {
+    var v = window.PHOTOS && window.PHOTOS[id];
+    if (!v) return [];
+    return (Array.isArray(v) ? v : [v]).filter(function (x) { return x && x.src; });
+  }
+  function photoOf(id) { return photosOf(id)[0] || null; }
   function sized(src, w) { return String(src).replace(/\/(\d+)px-([^\/]+)$/, "/" + w + "px-$2"); }
   function credit(ph) {
-    return 'Photo: <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.author) + '</a>, ' +
-      (ph.licenseUrl ? '<a href="' + esc(safeUrl(ph.licenseUrl)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a>' : esc(ph.license)) + ', via Wikimedia Commons';
+    return 'Photo: <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.author || "Unknown author") + '</a>, ' +
+      (ph.licenseUrl ? '<a href="' + esc(safeUrl(ph.licenseUrl)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a>' : esc(ph.license)) +
+      (ph.year ? ', ' + esc(ph.year) : '') + ', via ' + esc(ph.from || "Wikimedia Commons");
   }
+  /* hero: one photo fills the banner; 2+ photos make a collage (one large, the rest stacked) */
   function heroMedia(ph, kind, label) {
-    if (!ph) return art(kind, "art", label);
-    return '<figure class="hero-photo"><img src="' + esc(safeUrl(ph.src)) + '" alt="' + esc(label) + '" decoding="async"><figcaption class="credit">' + credit(ph) + '</figcaption></figure>';
+    var list = Array.isArray(ph) ? ph : (ph ? [ph] : []);
+    if (!list.length) return art(kind, "art", label);
+    if (list.length === 1) {
+      return '<figure class="hero-photo"><img src="' + esc(safeUrl(list[0].src)) + '" alt="' + esc(label) + '" decoding="async"><figcaption class="credit">' + credit(list[0]) + '</figcaption></figure>';
+    }
+    var shown = list.slice(0, 5);
+    return '<figure class="hero-photo hero-collage n' + shown.length + '">' + shown.map(function (x, i) {
+      return '<img class="c' + i + '" src="' + esc(safeUrl(i ? sized(x.src, 640) : x.src)) + '" alt="' + (i ? '' : esc(label)) + '" decoding="async"' + (i ? ' loading="lazy"' : '') + '>';
+    }).join("") + '<figcaption class="credit">' + shown.length + ' photos. ' + credit(shown[0]) + (shown.length > 1 ? ' and others, see Sources' : '') + '</figcaption></figure>';
+  }
+  function photoCredits(list) {
+    if (!list.length) return '';
+    return '<div class="photo-credit"><strong>Photo credits</strong><ul>' + list.map(function (x) { return '<li>' + credit(x) + '</li>'; }).join("") + '</ul></div>';
   }
   function cardMedia(ph, kind) {
     return ph ? '<img class="thumb photo" src="' + esc(safeUrl(sized(ph.src, 640))) + '" alt="" loading="lazy" decoding="async">' : thumb(kind);
@@ -349,7 +367,7 @@
     function short(s) { s = String(s); var m = s.match(/^[^.;(]{1,40}/); var t = m ? m[0].trim() : s; return t.length < s.length ? t + "…" : t; }
     var chips = [CAT_LABEL[p.cat], p.time, has(p.entry) ? "Entry: " + short(p.entry) : "", has(p.effort) ? p.effort + " effort" : ""].filter(has);
     var h =
-      '<header class="hero">' + heroMedia(photoOf(p.id), placeArt(p), p.name) +
+      '<header class="hero">' + heroMedia(photosOf(p.id), placeArt(p), p.name) +
       '<div class="hero-text">' + crumbs([["Home", "#home"], [name, "#d/" + d.id], [p.name]]) +
       '<div class="eyebrow">' + esc(where) + '</div><h1>' + esc(p.name) + '</h1>' + (has(p.tagline) ? '<p>' + esc(p.tagline) + '</p>' : '') +
       '<div class="verdict">' + (p.top ? '<span class="chip">Must-see</span>' : '') + chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join("") + '</div></div></header>' +
@@ -368,7 +386,7 @@
         return '<tr><th scope="row">' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>';
       }).join("") + '</tbody></table></div></div></section>' : '') +
       (guide ? '<section id="guide"><h2>Deep guide</h2>' + guideLinkCard(p.guide) + '</section>' : '') +
-      '<section id="sources"><h2>Sources</h2>' + sourcesList(p.sources) + (photoOf(p.id) ? '<p class="photo-credit">' + credit(photoOf(p.id)) + '</p>' : '') + '</section>' +
+      '<section id="sources"><h2>Sources</h2>' + sourcesList(p.sources) + photoCredits(photosOf(p.id)) + '</section>' +
 
       (d.places.length > 1 ? '<section id="more"><h2>More in ' + esc(name) + '</h2><div class="grid2">' +
         [["Previous", prev], ["Next", next]].filter(function (x, k, a) { return k === 0 || x[1] !== a[0][1]; }).map(function (x) {
@@ -392,7 +410,7 @@
     var lab = ["Avoid", "Hot or limited", "Good", "Best"];
 
     var h =
-      '<header class="hero">' + heroMedia(photoOf(P.id), P.art, P.name) +
+      '<header class="hero">' + heroMedia(photosOf(P.id), P.art, P.name) +
       '<div class="hero-text">' + crumbs(d ? [["Home", "#home"], [dn, dh], [P.name + " guide"]] : [["Home", "#home"], [P.name + " guide"]]) +
       '<div class="eyebrow">Deep guide · ' + esc(P.region) + '</div><h1>' + esc(P.name) + '</h1><p>' + esc(P.tagline) + '</p>' +
       '<div class="verdict">' + arr(P.verdict).map(function (v) { return '<span class="chip">' + esc(v) + '</span>'; }).join("") + '</div></div></header>' +
@@ -437,7 +455,7 @@
         return '<tr><th scope="row" style="white-space:nowrap">' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>';
       }).join("") + '</tbody></table></div></div></section>' +
 
-      '<section id="sources"><h2>Sources</h2>' + sourcesList(P.sources) + '</section>' +
+      '<section id="sources"><h2>Sources</h2>' + sourcesList(P.sources) + photoCredits(photosOf(P.id)) + '</section>' +
 
       (GUIDES.length > 1 ? '<section id="more"><h2>More deep guides</h2><div class="grid2">' +
         [prev, next].filter(function (p, k, a) { return a.indexOf(p) === k; }).map(function (p) {

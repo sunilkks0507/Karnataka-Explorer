@@ -217,3 +217,21 @@ a.card.link .cat{margin-left:0}
 .credits{margin-top:40px;font-size:.85rem;color:var(--muted)}
 .credits summary{cursor:pointer;font-weight:600}
 .credits li{margin:4px 0}
+/* place hero collage: one large photo plus up to four smaller ones */
+.hero-collage{display:grid;gap:3px;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr}
+.hero-collage img{min-width:0;min-height:0}
+.hero-collage img.c0{grid-row:1 / span 2}
+.hero-collage.n2{grid-template-columns:3fr 2fr;grid-template-rows:1fr}
+.hero-collage.n2 img.c0{grid-row:auto}
+.hero-collage.n3{grid-template-columns:2fr 1fr}
+.hero-collage.n4 img.c3{grid-column:2 / span 2}
+@media (max-width:640px){
+  .hero-collage{grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr}
+  .hero-collage img.c0{grid-row:auto;grid-column:1 / span 2}
+  .hero-collage img.c3,.hero-collage img.c4{display:none}
+  .hero-collage.n2{grid-template-columns:1fr;grid-template-rows:2fr 1fr}
+  .hero-collage.n2 img.c0{grid-column:auto}
+  .hero-collage.n3 img.c0,.hero-collage.n4 img.c0,.hero-collage.n5 img.c0{grid-column:1 / span 2}
+}
+.photo-credit ul{margin:6px 0 0;padding-left:18px}
+.photo-credit li{margin:3px 0}
