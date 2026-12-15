@@ -540,6 +540,403 @@ KA.add({
           "https://bidar.nic.in/en/tourism/"
         ]
       ]
+    },
+    {
+      "time": "30 min",
+      "timings": "Open all day (exterior, not confirmed)",
+      "entry": "Free (an open landmark, not confirmed)",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Visit with a walk through the old bazaar.",
+        "Traffic is heavy around the tower."
+      ],
+      "checkFirst": [
+        [
+          "Whether the tower can be entered",
+          "Not stated in the sources used."
+        ]
+      ],
+      "id": "chaubara-clock-tower",
+      "name": "Chaubara (clock tower)",
+      "cat": "heritage",
+      "tags": [
+        "watchtower",
+        "clock",
+        "city centre"
+      ],
+      "area": "Bidar city centre",
+      "tagline": "A 22 m cylindrical watchtower with a clock, in the middle of Bidar city.",
+      "about": [
+        "Wikipedia describes the Chaubara as a 22 metre cylindrical watchtower in the centre of Bidar. A clock on top shows in all four directions. It stands at the meeting of the old city roads."
+      ],
+      "highlights": [
+        "Clock face",
+        "Old city bazaars around it"
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "In the city",
+      "reach": "Central Bidar. Walk from the bus stand or take an auto.",
+      "mapQuery": "Chaubara Clock Tower, Bidar, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar",
+          "https://en.wikipedia.org/wiki/Bidar"
+        ],
+        [
+          "Karnataka Tourism, Bidar",
+          "https://karnatakatourism.org/en/destinations/bidar"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "9 am to 5 pm (Incredible India)",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb; Shivratri for crowds",
+      "effort": "Easy",
+      "tips": [
+        "Shivratri is very crowded.",
+        "Wear footwear that is easy to remove."
+      ],
+      "checkFirst": [
+        [
+          "Distance from city and entry fee",
+          "Not given in the sources used."
+        ]
+      ],
+      "top": true,
+      "id": "papnash-shiva-temple",
+      "name": "Papnash Shiva Temple",
+      "cat": "worship",
+      "tags": [
+        "shiva",
+        "spring",
+        "valley"
+      ],
+      "area": "Bidar",
+      "tagline": "A Shiva temple at a natural spring, tied by legend to Lord Rama, open 9 am to 5 pm.",
+      "about": [
+        "Incredible India says the temple is named after the Paapnash spring, meaning destroyer of sins. Devotees bathe in its waters before worship. Legend says Rama set up the Shivalinga after returning from Sri Lanka, with three smaller lingas beside it.",
+        "The spring flows into a pond in a green valley. Crowds come on Shivratri. The temple was restored by devotees after falling into disrepair."
+      ],
+      "highlights": [
+        "Natural spring and pond",
+        "Shivalinga with three smaller ones",
+        "Shivratri"
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "Near Bidar city (distance not confirmed)",
+      "reach": "Nearest railway station Bidar. Airport: Bidar (IXX). Auto or taxi from the city.",
+      "mapQuery": "Papnash Shiva Temple, Bidar, Karnataka",
+      "sources": [
+        [
+          "Incredible India, Papnash Shiva Temple",
+          "https://www.incredibleindia.gov.in/en/karnataka/bidar/papnash-shiva-temple"
+        ],
+        [
+          "Trawell, Papanash Shiva Temple",
+          "https://www.trawell.in/karnataka/bidar/papanash-shiva-temple"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Take a local guide. Signboards are not confirmed.",
+        "Do not enter the shafts."
+      ],
+      "checkFirst": [
+        [
+          "Length of the karez",
+          "Wikipedia's Bidar page says over 3 km, its Bidar Fort page says about 2 km."
+        ],
+        [
+          "Access",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "bidar-karez-system",
+      "name": "Bidar Karez (underground water system)",
+      "cat": "heritage",
+      "tags": [
+        "karez",
+        "aqueduct",
+        "bahmani"
+      ],
+      "area": "Bidar",
+      "tagline": "A 15th-century underground aqueduct brought to the Deccan by the Bahmani kings.",
+      "about": [
+        "Wikipedia says the Bidar Karez was built in the 15th century. One account says it is over 3 km long with 21 air vents, another that it ran about 2 km with 21 shafts, of which only 17 are still visible because builders closed some. Sources differ on length. Three systems are named: Naubad, Shukla Theerth and Jamna Mori.",
+        "Most of it is below ground. Visitors usually see the vertical shafts and outlets."
+      ],
+      "highlights": [
+        "Vertical shafts",
+        "Outlets at Naubad and Shukla Theerth"
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "In and near Bidar city",
+      "reach": "Ask a local guide in Bidar for the nearest shafts.",
+      "mapQuery": "Karez Bidar, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar",
+          "https://en.wikipedia.org/wiki/Bidar"
+        ],
+        [
+          "Wikipedia, Bidar Fort",
+          "https://en.wikipedia.org/wiki/Bidar_Fort"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "30-60 min",
+      "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Check for restoration closures.",
+        "Wear shoes with grip."
+      ],
+      "checkFirst": [
+        [
+          "Entry fee and ticketing",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "rangin-mahal-bidar",
+      "name": "Rangin Mahal (Rangeen Mahal)",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "tile work",
+        "mother of pearl"
+      ],
+      "area": "Bidar Fort",
+      "tagline": "A palace inside Bidar Fort known for coloured tile mosaics and mother-of-pearl work.",
+      "about": [
+        "Wikipedia says Rangin Mahal is near Gumbad Darwaza, named for walls decorated with coloured tiles and mother-of-pearl. The Barid Shahi rulers rebuilt it. The main hall, likely for public audiences, has three rows of six pillars and entrances on the east and west.",
+        "Karnataka Tourism says Bidar Fort is open 9 am to 6 pm and may close for restoration."
+      ],
+      "highlights": [
+        "Tile mosaics",
+        "Mother-of-pearl inlay",
+        "Pillared hall"
+      ],
+      "mapQuery": "Rangin Mahal, Bidar Fort, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar Fort",
+          "https://en.wikipedia.org/wiki/Bidar_Fort"
+        ],
+        [
+          "Karnataka Tourism, Bidar Fort",
+          "https://karnatakatourism.org/tour-item/bidar-fort/"
+        ]
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "Inside Bidar Fort, Bidar city",
+      "reach": "Bidar railway station and bus stand are in the city. Autos reach the fort gates.",
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "30 min",
+      "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Combine with Rangin Mahal and Solah Khamba mosque."
+      ],
+      "checkFirst": [
+        [
+          "Entry fee and status",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "tarkash-mahal-bidar",
+      "name": "Tarkash Mahal",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "stucco"
+      ],
+      "area": "Bidar Fort",
+      "tagline": "A palace in Bidar Fort said to have been built for the sultan's Turkish wife.",
+      "about": [
+        "Wikipedia says Tarkash Mahal is said to have been built for a Turkish wife of the sultan. Its walls carry stucco decoration. It was built or extended by the Barid Shahi sultans."
+      ],
+      "highlights": [
+        "Stucco decoration"
+      ],
+      "mapQuery": "Tarkash Mahal, Bidar Fort, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar",
+          "https://en.wikipedia.org/wiki/Bidar"
+        ],
+        [
+          "Karnataka Tourism, Bidar Fort",
+          "https://karnatakatourism.org/tour-item/bidar-fort/"
+        ]
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "Inside Bidar Fort, Bidar city",
+      "reach": "Bidar railway station and bus stand are in the city. Autos reach the fort gates.",
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "30 min",
+      "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Dress modestly."
+      ],
+      "checkFirst": [
+        [
+          "Entry fee",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "solah-khamba-mosque-bidar",
+      "name": "Solah Khamba Mosque",
+      "cat": "worship",
+      "tags": [
+        "mosque",
+        "bahmani",
+        "1423"
+      ],
+      "area": "Bidar Fort",
+      "tagline": "A Bahmani mosque of 1423-24 named for its sixteen front pillars, also called the Zanana Masjid.",
+      "about": [
+        "Wikipedia says Solah Khamba was built by Qubil Sultani in 1423-24. It is about 90 m long and 24 m wide, and was originally Bidar's congregational mosque. Its front is an arcade of nineteen arches with a large dome above."
+      ],
+      "highlights": [
+        "Arcade of arches",
+        "Large dome"
+      ],
+      "mapQuery": "Solah Khamba Mosque, Bidar Fort, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar",
+          "https://en.wikipedia.org/wiki/Bidar"
+        ],
+        [
+          "Wikipedia, Bidar Fort",
+          "https://en.wikipedia.org/wiki/Bidar_Fort"
+        ]
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "Inside Bidar Fort, Bidar city",
+      "reach": "Bidar railway station and bus stand are in the city. Autos reach the fort gates.",
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Hire a local guide for the fort layout."
+      ],
+      "checkFirst": [
+        [
+          "Entry fee",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "takht-mahal-gagan-mahal-bidar",
+      "name": "Takht Mahal and Gagan Mahal",
+      "cat": "heritage",
+      "tags": [
+        "throne hall",
+        "palace"
+      ],
+      "area": "Bidar Fort",
+      "tagline": "The ruined royal throne hall and festival palace inside Bidar Fort.",
+      "about": [
+        "Wikipedia says the Takht Mahal was the throne room, on the site of the Darul Imara according to Firishta. Karnataka Tourism lists the Gagan Mahal as built for royal festivities, along with Persian-style royal baths (hammam)."
+      ],
+      "highlights": [
+        "Throne hall",
+        "Gagan Mahal",
+        "Royal hammam"
+      ],
+      "mapQuery": "Takht Mahal, Bidar Fort, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bidar Fort",
+          "https://en.wikipedia.org/wiki/Bidar_Fort"
+        ],
+        [
+          "Karnataka Tourism, Bidar Fort",
+          "https://karnatakatourism.org/tour-item/bidar-fort/"
+        ]
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "Inside Bidar Fort, Bidar city",
+      "reach": "Bidar railway station and bus stand are in the city. Autos reach the fort gates.",
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "6 am to 9 pm (Trawell)",
+      "entry": "Free (not confirmed)",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "December Jayanti is very crowded."
+      ],
+      "checkFirst": [
+        [
+          "Timings",
+          "One source only (Trawell). Verify."
+        ]
+      ],
+      "id": "manik-prabhu-temple-maniknagar",
+      "name": "Manik Prabhu Temple, Maniknagar",
+      "cat": "worship",
+      "tags": [
+        "dattatreya",
+        "samadhi",
+        "pilgrimage"
+      ],
+      "area": "Maniknagar, Humnabad",
+      "tagline": "The samadhi of saint Manik Prabhu, about 51 km from Bidar, open 6 am to 9 pm.",
+      "about": [
+        "Trawell says the temple is built over the samadhi of Sadguru Manik Prabhu Maharaj, seen as the fourth incarnation of Dattatreya. He was born in 1817 and attained samadhi in 1865. The Samsthan, founded in 1845, draws Hindu and Muslim devotees.",
+        "The temple is at the confluence of the Viraja and Guru Ganga streams, about 2 km from Humnabad bus station. The Jayanti falls on Dattatreya Jayanti, around December."
+      ],
+      "highlights": [
+        "Samadhi shrine",
+        "Manik Prabhu Jayanti in December"
+      ],
+      "fromBlr": "≈700 km (approx.)",
+      "fromHq": "≈51 km from Bidar (Trawell)",
+      "reach": "2 km from Humnabad bus station. Autos and cabs.",
+      "mapQuery": "Manik Prabhu Temple, Maniknagar, Humnabad, Karnataka",
+      "sources": [
+        [
+          "Trawell, Sri Manik Prabhu Temple",
+          "https://trawell.in/karnataka/bidar/sri-manik-prabhu-temple-humnabad"
+        ],
+        [
+          "Wikipedia, Bidar",
+          "https://en.wikipedia.org/wiki/Bidar"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

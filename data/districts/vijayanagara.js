@@ -773,16 +773,20 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromBlr": "≈330 km (Karnataka Tourism)",
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Timings, fees and garden",
-          "Not given in the sources used here."
+          "Lighting",
+          "Karnataka Tourism says the show can be cancelled on holidays or when the water level is low. Confirm locally."
+        ],
+        [
+          "Entry fee and garden hours",
+          "Not given in the sources used."
         ],
         [
           "District",
-          "The dam sits at the Hosapete and Koppal border. Wikipedia places it in Hosapete, Vijayanagara district."
+          "Karnataka Tourism lists the dam in Ballari district. Wikipedia places it in Hosapete, Vijayanagara district."
         ]
       ],
       "effort": "Easy",
@@ -798,17 +802,20 @@ KA.add({
       "tagline": "A large dam on the Tungabhadra near Hosapete, about 49.5 m high and 2,449 m long.",
       "about": [
         "Wikipedia places the dam at Hosapete in Vijayanagara district, close to Munirabad in Koppal district. It was completed in 1953 and the crest gates were finished by June 1958. It is 49.5 m high and 2,449 m long, with a total reservoir capacity of 3.73 km³ (132 tmcft).",
-        "Karnataka Tourism lists the dam among the places near Hampi. Whether the garden and viewing areas are open is not confirmed in the sources used."
+        "Karnataka Tourism lists the dam among the places near Hampi. Whether the garden and viewing areas are open is not confirmed in the sources used.",
+        "Karnataka Tourism says the dam is about 49.5 m high with 33 crest gates and 101 TMC storage, and that most Hampi visitors stop here. Each crest gate is lit in a different colour at night."
       ],
       "highlights": [
         "Dam wall and reservoir",
-        "Hampi trips combine easily with it"
+        "Hampi trips combine easily with it",
+        "Evening crest-gate lighting (7:15 pm to 8:30 pm)",
+        "Gardens near the dam"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Dam lighting 7:15 pm to 8:30 pm daily. May be off on public holidays or when the water level is low (Karnataka Tourism). Garden hours not confirmed.",
       "entry": "Not confirmed",
-      "fromHq": "In Hosapete (distance not confirmed)",
-      "reach": "By road from Hosapete. Autos and taxis go there.",
+      "fromHq": "≈6 km from Hosapete railway station (Karnataka Tourism)",
+      "reach": "Auto or taxi from Hosapete, about 6 km from the station. Jindal Vijayanagara airport is about 40 km away. KSTDC runs Hotel Mayura Vijayanagara at the dam (Karnataka Tourism).",
       "tips": [
         "Check if the gates are open to visitors before you go.",
         "Combine with Hampi.",
@@ -827,6 +834,10 @@ KA.add({
         [
           "Wikipedia, Vijayanagara district",
           "https://en.wikipedia.org/wiki/Vijayanagara_district"
+        ],
+        [
+          "Karnataka Tourism, TungaBhadra Dam",
+          "https://karnatakatourism.org/en/attractions/tungabhadra-dam"
         ]
       ]
     },
@@ -1040,7 +1051,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈269 km by road (Karnataka Tourism)",
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
@@ -1050,10 +1061,14 @@ KA.add({
         [
           "Timings and fees",
           "One travel site gives 6 am to 6 pm and ₹40 / ₹600. Not confirmed with the Forest Department."
+        ],
+        [
+          "Season",
+          "Karnataka Tourism says August to April. A travel site gave Oct-Mar."
         ]
       ],
       "effort": "Easy",
-      "best": "Oct-Mar",
+      "best": "Aug-Apr (Karnataka Tourism)",
       "id": "gudekote-sloth-bear-sanctuary",
       "name": "Gudekote Sloth Bear Sanctuary",
       "cat": "wildlife",
@@ -1065,7 +1080,8 @@ KA.add({
       "tagline": "A sloth bear sanctuary declared in 2013. Check its district and access before planning.",
       "about": [
         "Wikipedia says Gudekote was declared a sanctuary for the sloth bear in November 2013. It also lists leopard, pangolin, porcupine and star tortoise, and about 130 bird species. Area figures conflict: 167.59 km² after a 2019 extension, but 38.48 km² in the opening text.",
-        "The Vijayanagara district page lists Kudligi as one of its taluks. Gudekote lies in Kudligi taluk, but Wikipedia's sanctuary page names only Ballari district. This guide places it in Vijayanagara district for the current boundary, with a check recommended."
+        "The Vijayanagara district page lists Kudligi as one of its taluks. Gudekote lies in Kudligi taluk, but Wikipedia's sanctuary page names only Ballari district. This guide places it in Vijayanagara district for the current boundary, with a check recommended.",
+        "Karnataka Tourism says it is the second sloth bear sanctuary in India, spread over 167.59 sq km, with an estimated 50-60 sloth bears, leopards and more than 130 bird species. The nearest railway station is Molakalmuru (22 km)."
       ],
       "highlights": [
         "Sloth bear sightings",
@@ -1075,7 +1091,7 @@ KA.add({
       "time": "3-4 hrs",
       "timings": "Not confirmed (a travel site gives 6 am to 6 pm)",
       "entry": "Not confirmed (a travel site gives ₹40 Indians, ₹600 foreigners)",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈54 km from Ballari city (Karnataka Tourism)",
       "reach": "By road from Kudligi or Hosapete. Not confirmed in sources.",
       "tips": [
         "Ask Forest Department for entry rules.",
@@ -1095,6 +1111,1142 @@ KA.add({
         [
           "India Guide, Sandur timings",
           "https://india-guide.in/destinations/sandur/timings"
+        ],
+        [
+          "Karnataka Tourism, Gudekote Sloth Bear Sanctuary",
+          "https://karnatakatourism.org/tour-item/gudekote-sloth-bear-sanctuary/"
+        ]
+      ]
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "45 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈14 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "hazara-rama-temple-hampi",
+      "name": "Hazara Rama Temple",
+      "top": true,
+      "tags": [
+        "rama",
+        "carvings",
+        "royal temple"
+      ],
+      "tagline": "The royal family's temple to Rama, known for bands of carved processions on its outer walls.",
+      "about": [
+        "Wikipedia says the Hazara Rama temple, called the Ramachandra temple in inscriptions, stood in the western part of Hampi's royal centre. It was the ceremonial temple of the royal family and is dated to the early 15th century, attributed to Devaraya I.",
+        "The outer walls show the Mahanavami (Dasara) and spring Holi processions in parallel bands: elephants at the bottom, then horses, soldiers, dancers and musicians, and the general public at the top. The district website names it among the Hampi temples to see."
+      ],
+      "highlights": [
+        "Outer wall bands of elephants, horses, soldiers and dancers",
+        "Ornate carved pillars in the hall",
+        "Scenes that match accounts by Persian and Portuguese visitors",
+        "Close to the Royal Enclosure"
+      ],
+      "tips": [
+        "Read the wall carvings from the bottom band upwards.",
+        "Go early or late, there is little shade.",
+        "Combine with the Royal Enclosure and Lotus Mahal nearby.",
+        "A local guide helps decode the panels."
+      ],
+      "mapQuery": "Hazara Rama Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "1 hr",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈14 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Wikipedia, Tiruvengalanatha Temple, Hampi",
+          "https://en.wikipedia.org/wiki/Tiruvengalanatha_Temple,_Hampi"
+        ],
+        [
+          "Deccan Herald, Amid funding woes, Hampi's heritage hangs in balance (19 Jun 2024)",
+          "https://www.deccanherald.com/india/karnataka/amid-funding-woes-hampi-s-heritage-hangs-in-balance-3071801"
+        ]
+      ],
+      "id": "achyutaraya-temple-hampi",
+      "name": "Achyutaraya Temple and Market Street",
+      "top": true,
+      "tags": [
+        "vishnu",
+        "bazaar",
+        "tiruvengalanatha"
+      ],
+      "tagline": "A north-facing Vishnu temple of 1534 reached along a long ruined market street near the river.",
+      "about": [
+        "Wikipedia says the Achyutaraya (Tiruvengalanatha) temple lies about 1 km east of Virupaksha temple and dates to 1534 CE. It is one of the four largest complexes in Hampi and is unusual because it faces north, towards the Tungabhadra.",
+        "In Vijayanagara times pilgrims came from the river, past a ceremonial tank and then up a broad colonnaded market street lined with shops. The temple has outer and inner gopurams and a 100-column hall carved with Vishnu avatars, other deities and scenes of daily life. The temple was not active after the city fell in 1565."
+      ],
+      "highlights": [
+        "Long colonnaded market street",
+        "100-column hall with carved pillars",
+        "Outer and inner gopurams",
+        "River approach and ceremonial tank"
+      ],
+      "tips": [
+        "The street is often called Sule Bazaar or the courtesans' street by guides. The sources used here do not confirm that name, so check with a local guide.",
+        "Combine with Matanga Hill (sunrise) and the Kodandarama temple by the river.",
+        "Carry water. There is almost no shade.",
+        "DH reported in 2024 that this complex needs restoration funds, so some areas may be fenced."
+      ],
+      "mapQuery": "Achyutaraya Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "1 hr",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈13 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Deccan Herald, Amid funding woes, Hampi's heritage hangs in balance (19 Jun 2024)",
+          "https://www.deccanherald.com/india/karnataka/amid-funding-woes-hampi-s-heritage-hangs-in-balance-3071801"
+        ]
+      ],
+      "id": "krishna-temple-bazaar-hampi",
+      "name": "Krishna Temple and Bazaar",
+      "tags": [
+        "krishna",
+        "pushkarani",
+        "bazaar"
+      ],
+      "tagline": "A 1515 temple to Krishna with a ruined market street and a stepped tank in front.",
+      "about": [
+        "Wikipedia says the Krishna (Balakrishna) temple lies about 1 km south of Virupaksha temple, on the far side of Hemakuta hill, and dates to 1515 CE. Inscriptions call this part of the city Krishnapura.",
+        "In front of the ruined temple a long market street runs between colonnaded stone shop ruins. A large stepped tank (pushkarani) with a pavilion at its centre sits on the north side of the street, with a public hall beside it. South of the temple are two large monoliths, a Shiva linga standing in water and a seated Yoga-Narasimha."
+      ],
+      "highlights": [
+        "Stepped tank (pushkarani) with a central pavilion",
+        "Colonnaded bazaar street",
+        "Large monolithic Shiva linga in a water-filled chamber",
+        "Yoga-Narasimha monolith about 6.7 m high"
+      ],
+      "tips": [
+        "Renovation here began in 2014 and was reported unfinished in 2024 for lack of funds, so some parts may be closed.",
+        "Combine with Hemakuta Hill and the Ganesha monoliths.",
+        "Wear a hat and carry water."
+      ],
+      "mapQuery": "Krishna Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "1-1.5 hrs",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈15 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "malyavanta-raghunatha-temple-hampi",
+      "name": "Malyavanta Hill and Raghunatha Temple",
+      "tags": [
+        "rama",
+        "hill",
+        "shiva lingas"
+      ],
+      "tagline": "A hill shrine to Rama, Sita and Lakshmana east of Hampi, with a row of carved Shiva lingas.",
+      "about": [
+        "Wikipedia lists Malyavanta hill as dedicated to Rama, Sita and Lakshmana and to Shiva. It has several shrines, including the Raghunatha temple and a row of Shiva lingas carved in stone.",
+        "Sources used here do not give its height or climb time. Ask locally before you go."
+      ],
+      "highlights": [
+        "Raghunatha temple",
+        "Row of carved Shiva lingas",
+        "Hill setting east of the ruins"
+      ],
+      "tips": [
+        "Climb in the early morning or late afternoon.",
+        "Wear shoes with grip.",
+        "Carry water."
+      ],
+      "mapQuery": "Malyavanta Raghunatha Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "20 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈15 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "purandaradasa-mandapa-hampi",
+      "name": "Purandaradasa Mandapa",
+      "tags": [
+        "music",
+        "river",
+        "mandapa"
+      ],
+      "tagline": "A small riverside pavilion linked to the saint-musician Purandaradasa, near the Vittala complex.",
+      "about": [
+        "Wikipedia lists a Purandaradasa temple among Hampi's significant monuments, dedicated to the scholar-musician known for the Carnatic music tradition. Guides call the pavilion the Purandara Mandapa; its exact position relative to the Vittala complex is not given in the sources used here.",
+        "Sources used here give no more detail on its date or layout. Treat it as a short stop; ask a guide for the exact route."
+      ],
+      "highlights": [
+        "Link to Purandaradasa",
+        "Carnatic music heritage",
+        "Near the Vittala-river side of Hampi (check on a map)"
+      ],
+      "tips": [
+        "Ask a guide or the ticket counter for directions.",
+        "The name varies in sources (Purandaradasa temple or mandapa).",
+        "Check the spelling on maps: Purandara or Purandaradasa."
+      ],
+      "mapQuery": "Purandara Mandapa, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "15 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. It is an open gateway; no fee is listed in the sources used.",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈15 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and timings",
+          "No source used here states a fee or hours. Ask at the Vittala ticket counter."
+        ],
+        [
+          "District",
+          "Karnataka Tourism lists Hampi under Ballari. Wikipedia and the district website say Vijayanagara district."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "kings-balance-hampi",
+      "name": "King's Balance (Tula Purusha)",
+      "tags": [
+        "gateway",
+        "tulabhara",
+        "vittala"
+      ],
+      "tagline": "A stone gateway where kings were weighed against gold and gifts. It stands near the Vittala complex.",
+      "about": [
+        "Wikipedia places the King's Balance and its gateways near the southern bank of the Tungabhadra, close to the Vitthala temple complex. It is similar to monuments at South Indian temple entrances used for the tula-purusha-dana or thulabharam ceremony, in which a person donates a gift equal to or greater than their body weight.",
+        "It is a simple granite frame, so most visitors stop for a few minutes on the way between the river and the Vittala temple."
+      ],
+      "highlights": [
+        "Granite beam gateway",
+        "Link to the thulabharam gift ceremony",
+        "Close to the river walk and Vittala temple"
+      ],
+      "tips": [
+        "Combine with the Vittala temple and Purandaradasa Mandapa.",
+        "Go early to beat the heat.",
+        "There is almost no shade."
+      ],
+      "mapQuery": "King's Balance, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "45 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈13 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "id": "underground-shiva-temple-hampi",
+      "name": "Underground Shiva Temple",
+      "tags": [
+        "shiva",
+        "royal centre",
+        "sunken"
+      ],
+      "tagline": "A Shiva temple built below ground level in Hampi's royal centre.",
+      "about": [
+        "Wikipedia lists an underground temple in Hampi's royal centre among the significant monuments beyond the main temples. It is sunk below ground level, which is why it is called the underground temple.",
+        "Sources used here give no date, hours or fee. It lies in the royal-centre area, so it fits into one walk with the Royal Enclosure and Hazara Rama temple."
+      ],
+      "highlights": [
+        "Sunken sanctum below ground level",
+        "Part of the royal-centre walk"
+      ],
+      "tips": [
+        "Wear shoes with grip. Parts of sunken sites can be damp.",
+        "Use a guide to find it, as it is easy to miss.",
+        "Go in the cooler part of the day."
+      ],
+      "mapQuery": "Underground Shiva Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "20 min",
+      "timings": "Open access (outdoor monument). Not confirmed.",
+      "entry": "Not confirmed. No fee is listed in the sources used.",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈13 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "monolithic-bull-nandi-hampi",
+      "name": "Monolithic Bull (Nandi), Hampi Bazaar",
+      "tags": [
+        "nandi",
+        "bazaar",
+        "monolith"
+      ],
+      "tagline": "A large Nandi carved from rock at the eastern end of Hampi Bazaar, facing Virupaksha Temple.",
+      "about": [
+        "Wikipedia has a photo of the monolithic Nandi statue at the eastern end of Virupaksha Bazaar. It sits at the end of the long bazaar street that runs east from Virupaksha temple.",
+        "Sources used here do not give its size or date. It is a free roadside stop, usually combined with the walk down the bazaar towards Matanga Hill."
+      ],
+      "highlights": [
+        "Rock-cut bull facing the temple",
+        "End of the ruined bazaar street",
+        "Sunrise views from nearby Matanga Hill"
+      ],
+      "tips": [
+        "Walk the bazaar from Virupaksha temple to see it.",
+        "Do not climb on the statue.",
+        "Morning light is best."
+      ],
+      "mapQuery": "Monolithic Bull, Hampi Bazaar, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "20 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈15 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "id": "chandramouleshwara-temple-hampi",
+      "name": "Chandramouleshwara (Chandrashekhara) Temple",
+      "tags": [
+        "shiva",
+        "near queen's bath"
+      ],
+      "tagline": "A Shiva temple near the Queen's Bath. Wikipedia calls it the Chandrashekhara temple.",
+      "about": [
+        "Wikipedia lists a Chandrashekhara temple for Shiva near the Queen's Bath monument among Hampi's other significant monuments. It is in the royal-centre area, so it can be seen on the same walk as the Queen's Bath.",
+        "Sources used here give no date, size or visiting hours. Locals may use the name Chandramouleshwara for the same shrine; confirm on site."
+      ],
+      "highlights": [
+        "Shiva shrine",
+        "Close to the Queen's Bath"
+      ],
+      "tips": [
+        "Combine with the Queen's Bath.",
+        "Dress modestly if the shrine is in use.",
+        "Ask a guide to confirm the name."
+      ],
+      "mapQuery": "Chandramouleshwara Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "heritage",
+      "area": "Hampi, Hosapete taluk",
+      "time": "15 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈15 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Karnataka Tourism, Hampi",
+          "https://karnatakatourism.org/destinations/hampi"
+        ]
+      ],
+      "id": "talarigatta-gate-hampi",
+      "name": "Talarigatta Gate (Talarighat)",
+      "tags": [
+        "gate",
+        "fortification",
+        "vittala road"
+      ],
+      "tagline": "A fortified corbelled gateway on the north-east road towards the Vittala temple.",
+      "about": [
+        "Wikipedia says the Vijayanagara rulers built forts, fortified gateways and watchtowers for security, and that Hindu-style corbelled arches are common. One such gate lies on the north-east road to Talarighat and the Vitthala temple.",
+        "It is a roadside stop on the way to Vittala. Sources used here give no date or fee."
+      ],
+      "highlights": [
+        "Corbelled arch gateway",
+        "Part of the old city's defences",
+        "On the road to Vittala temple"
+      ],
+      "tips": [
+        "Stop on the way to or from Vittala.",
+        "The spelling Talarigatta/Talarighat varies.",
+        "Stay clear of traffic."
+      ],
+      "mapQuery": "Talarigatta Gate, Hampi, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "45 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈14 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "id": "kodandarama-temple-chakratirtha-hampi",
+      "name": "Kodandarama Temple and Chakratirtha",
+      "tags": [
+        "rama",
+        "river ghat",
+        "carvings"
+      ],
+      "tagline": "A Rama temple by the river bend at Chakratirtha, with ghats and rock reliefs.",
+      "about": [
+        "Wikipedia says the Kodandarama temple lies near the Tungabhadra, north of Achyutaraya temple, overlooking Chakratirtha where the river turns north. Its sanctum has Rama, Sita, Lakshmana and Hanuman, with a lamp pillar under a pipal tree.",
+        "The river bank has a Vijayanagara-era ghat and bathing mandapa. Nearby rock faces carry reliefs of reclining Vishnu, the Narasimha and Prahlada legend, the 24 avatars of Vishnu, and a rock carved with 1,008 lingas."
+      ],
+      "highlights": [
+        "Chakratirtha river bend",
+        "Ghat and bathing mandapa",
+        "Rock reliefs of reclining Vishnu and avatars",
+        "1,008 lingas carved on rock"
+      ],
+      "tips": [
+        "Ask a guide for the path from Achyutaraya temple.",
+        "Take care on wet rock near the water.",
+        "Go in the morning for soft light."
+      ],
+      "mapQuery": "Kodandarama Temple, Hampi, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "30 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈8 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "id": "pattabhirama-temple-kamalapura",
+      "name": "Pattabhirama Temple Complex",
+      "tags": [
+        "rama",
+        "suburb",
+        "kamalapura"
+      ],
+      "tagline": "A large Rama temple complex in the southern suburb, about 500 m from the ASI museum at Kamalapura.",
+      "about": [
+        "Wikipedia says the Pattabhirama temple complex is in Hampi's southern suburban centre, outside the sacred centre and urban core, about 500 m from the ASI Hampi museum. It was a centre of economic and cultural life in this suburb, north-east of Kamalapura.",
+        "It is near Kamalapura, the village where most visitors enter Hampi from Hosapete."
+      ],
+      "highlights": [
+        "Large temple complex in the suburbs",
+        "Near the Kamalapura museum"
+      ],
+      "tips": [
+        "Visit together with the Kamalapura museum.",
+        "Open outdoor site, take sun protection.",
+        "Ask at the museum for directions."
+      ],
+      "mapQuery": "Pattabhirama Temple, Kamalapura, Karnataka"
+    },
+    {
+      "cat": "worship",
+      "area": "Hampi, Hosapete taluk",
+      "time": "30 min",
+      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
+      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈340 km (Karnataka Tourism)",
+      "fromHq": "≈14 km from Hosapete",
+      "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
+      "checkFirst": [
+        [
+          "Entry fee and hours",
+          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+        ],
+        [
+          "District",
+          "Karnataka Tourism's Hampi page still says Hampi is in Ballari district. Wikipedia and the Vijayanagara district website place it in Vijayanagara district, created in 2021."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "sources": [
+        [
+          "Wikipedia, Hampi",
+          "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "id": "ganigitti-jain-temple-hampi",
+      "name": "Ganigitti Jain Temple",
+      "tags": [
+        "jain",
+        "1385",
+        "lamp pillar"
+      ],
+      "tagline": "A 1385 Jain temple to Kunthunatha with a monolithic lamp pillar, near Bhima's Gate.",
+      "about": [
+        "Wikipedia says the Ganigitti Jain temple is near Bhima's gate in the south-east of Hampi's urban core. An inscription dates it to 1385 CE, in the rule of Harihara II. It is dedicated to Tirthankara Kunthunatha.",
+        "It has plain walls, a pillared mandapa and a square sanctum under a pyramidal tower. The Jina's statue is missing. A monolithic lamp pillar stands in front."
+      ],
+      "highlights": [
+        "Monolithic lamp pillar",
+        "Pyramidal tower over the sanctum",
+        "Nearby Bhima's gate"
+      ],
+      "tips": [
+        "Combine with Bhima's gate.",
+        "Sparse shade, carry water.",
+        "Ask a guide for the route."
+      ],
+      "mapQuery": "Ganigitti Jain Temple, Hampi, Karnataka"
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "2027 dates",
+          "The 2026 edition was 13-15 Feb (Karnataka Tourism). A Deccan Chronicle piece headlined that the festival would return to a November schedule, so future months may differ."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "id": "hampi-utsav",
+      "name": "Hampi Utsav (Vijaya Utsava)",
+      "cat": "city",
+      "top": false,
+      "tags": [
+        "festival",
+        "dance",
+        "music"
+      ],
+      "area": "Hampi, Hosapete taluk",
+      "tagline": "A three-day state festival at Hampi with folk processions, concerts and lit monuments. The 2026 edition ran on 13-15 February.",
+      "about": [
+        "Karnataka Tourism lists Hampi Utsava 2026 for 13-15 February. It describes folk dance and music, a Janapada Kalavahini procession of folk artists, concerts at the Gayatri Peetha main stage, a light and sound show, rural sports such as wrestling, and a Tungabhadra aarti. It also says the festival is historically called Vijaya Utsava.",
+        "Deccan Chronicle reported the 2026 inauguration with a drone show. The festival has moved between November and February in recent years, so the 2027 date is not confirmed."
+      ],
+      "highlights": [
+        "Janapada Kalavahini folk procession",
+        "Night lighting of Virupaksha Temple and the Stone Chariot",
+        "Concerts on the main stage",
+        "Tungabhadra aarti"
+      ],
+      "time": "1-3 days",
+      "timings": "Evening programmes on festival days. 2027 dates not confirmed.",
+      "entry": "Not confirmed. Check the official programme.",
+      "fromHq": "≈13 km from Hosapete",
+      "reach": "Held at Hampi. Hosapete Junction is the nearest station, about 12-13 km. Hotels in Hosapete and Hampi fill up months ahead (Karnataka Tourism).",
+      "tips": [
+        "Book stays early, Karnataka Tourism advises booking far ahead.",
+        "Hampi is a plastic-free zone, carry a reusable bottle.",
+        "Wear comfortable footwear for the walking.",
+        "Watch the Vijayanagara district announcements for 2027 dates."
+      ],
+      "mapQuery": "Gayatri Peetha, Hampi, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Hampi Utsava 2026",
+          "https://karnatakatourism.org/en/events/hampi-utsav/"
+        ],
+        [
+          "Deccan Chronicle, Hampi Utsav to return to November schedule",
+          "https://www.deccanchronicle.com/amp/southern-states/karnataka/hampi-utsav-to-return-to-november-schedule-from-this-year-chief-minister-1937101"
+        ],
+        [
+          "Deccan Chronicle, Drone spectacle at Hampi Utsava inauguration",
+          "https://www.deccanchronicle.com/southern-states/karnataka/lights-legends-and-leaders-drone-spectacle-steals-show-at-hampi-utsava-inauguration-1937087"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings, fee and distance",
+          "No source used here gives them. Check with the Forest Department, Hosapete."
+        ],
+        [
+          "Season",
+          "DH does not give a best season. Waterbirds are usually seen after the monsoon, but check locally."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb (not confirmed by the source)",
+      "id": "ankasamudra-bird-conservation-reserve",
+      "name": "Ankasamudra Bird Conservation Reserve",
+      "cat": "wildlife",
+      "tags": [
+        "birds",
+        "lake",
+        "watchtower"
+      ],
+      "area": "Hagaribommanahalli taluk",
+      "tagline": "A lake of about 244 acres declared a bird conservation reserve in 2017, with a watchtower and walking path.",
+      "about": [
+        "Deccan Herald (Feb 2021) says Ankasamudra lake in Hagaribommanahalli taluk covers about 244 acres and was declared a Bird Conservation Reserve in 2017, the first in the Kalyana Karnataka region. About 175 species have been recorded, 11 on the IUCN Red List.",
+        "Storks, spoonbills, ibises, pelicans, egrets, cormorants and herons roost there, and ducks, grebes and darters nest. The Forest Department built a watchtower and walking path and added islands. The reserve has a Ramsar site listing as well."
+      ],
+      "highlights": [
+        "Watchtower and walking path",
+        "Nesting waterbirds on the islands",
+        "Egrets, storks, spoonbills and pelicans"
+      ],
+      "time": "2-3 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Hosapete, Hagaribommanahalli taluk. Distance and bus access not confirmed. Use a taxi.",
+      "tips": [
+        "Take binoculars and a hat.",
+        "Visit early morning.",
+        "Ask the Forest Department about current entry rules before you go.",
+        "Keep a distance from nesting birds."
+      ],
+      "mapQuery": "Ankasamudra Bird Conservation Reserve, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, Ankasamudra lake comes alive",
+          "https://deccanherald.com/india/karnataka/ankasamudra-lake-a-lake-comes-alive-955725.html"
+        ],
+        [
+          "Vijayanagara district website",
+          "https://vijayanagara.nic.in/?p=30484"
+        ],
+        [
+          "Ramsar Sites Information Service, Ankasamudra Bird Conservation Reserve",
+          "https://rsis.ramsar.org/ris/2535"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings, distances",
+          "Not available in the sources used here."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "id": "ujjini-saddharma-peetha",
+      "name": "Ujjini (Ujjaini Saddharma Peetha)",
+      "cat": "worship",
+      "tags": [
+        "veerashaiva",
+        "matha",
+        "siddheshwara"
+      ],
+      "area": "Kotturu taluk",
+      "tagline": "A Veerashaiva matha seat and Siddheshwara temple village in Kotturu taluk.",
+      "about": [
+        "The district website names Ujjini as the seat of the Ujjayini Saddharma Peetha, a Veerashaiva matha, with a Siddheshwara temple. Wikipedia lists Ujjini village in Kotturu taluk.",
+        "Sources used here give no timings, fees or festival dates."
+      ],
+      "highlights": [
+        "Veerashaiva matha seat",
+        "Siddheshwara temple"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "By road in Kotturu taluk. Distance and bus access not confirmed.",
+      "tips": [
+        "Dress modestly and remove footwear.",
+        "Call or ask locally for darshan times.",
+        "Combine with Kotturu Basaveshwara temple."
+      ],
+      "mapQuery": "Ujjini Matha, Ujjini, Karnataka",
+      "sources": [
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Ujjini",
+          "https://en.wikipedia.org/wiki/Ujjini"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access",
+          "Fort condition and access rules not confirmed."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "id": "harapanahalli-fort",
+      "name": "Harapanahalli Old Fort",
+      "cat": "heritage",
+      "tags": [
+        "fort",
+        "jain",
+        "venkataramana"
+      ],
+      "area": "Harapanahalli",
+      "tagline": "An old fort in the taluk town of Harapanahalli, with a Jain shrine and a Venkataramanaswami temple nearby.",
+      "about": [
+        "The district website lists Harapanahalli, the taluk headquarters, as a town with an old fort, a Jaina shrine and a Venkataramanaswami temple. Wikipedia gives its location in Vijayanagara district at about 646 m elevation.",
+        "Sources used here give no entry rules or hours. It is a town stop rather than a destination by itself."
+      ],
+      "highlights": [
+        "Old fort",
+        "Jain shrine",
+        "Venkataramanaswami temple"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "Harapanahalli is a taluk town on the road network of Vijayanagara district. Reach it by bus or taxi from Hosapete or Davanagere.",
+      "tips": [
+        "Ask locally for the fort entrance.",
+        "Take sun protection.",
+        "Pair with Uchchangidurga hill fort if time allows."
+      ],
+      "mapQuery": "Harapanahalli Fort, Karnataka",
+      "sources": [
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Harapanahalli",
+          "https://en.wikipedia.org/wiki/Harapanahalli"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access, climb time",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "effort": "Moderate",
+      "best": "Oct-Feb",
+      "id": "uchchangidurga-fort",
+      "name": "Uchchangidurga Hill Fort",
+      "cat": "hills",
+      "tags": [
+        "fort",
+        "hill",
+        "chalukya"
+      ],
+      "area": "Harapanahalli taluk",
+      "tagline": "A hill fortress about 28 km south-east of Harapanahalli that has been held by several dynasties.",
+      "about": [
+        "The district website lists Uchchangidurga as a hill fortress about 28 km south-east of Harapanahalli with a historic past under several dynasties.",
+        "Sources used here give no climb time, fee or condition of the fort."
+      ],
+      "highlights": [
+        "Hill fort",
+        "Views from the top (not confirmed)"
+      ],
+      "time": "2-3 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "≈28 km from Harapanahalli",
+      "reach": "Road from Harapanahalli. Public transport is limited; use a taxi.",
+      "tips": [
+        "Start early and carry water.",
+        "Wear shoes with grip.",
+        "Ask locally about the path."
+      ],
+      "mapQuery": "Uchchangidurga Fort, Karnataka",
+      "sources": [
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Harapanahalli",
+          "https://en.wikipedia.org/wiki/Harapanahalli"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings and fee",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "id": "kalleshwara-temple-hire-hadagali",
+      "name": "Kalleshwara Temple, Hire Hadagali",
+      "cat": "heritage",
+      "tags": [
+        "chalukya",
+        "soapstone",
+        "1057"
+      ],
+      "area": "Hire Hadagali, Huvina Hadagali taluk",
+      "tagline": "A Western Chalukya temple of about 1057 CE with carved doorways and Kannada inscriptions.",
+      "about": [
+        "Wikipedia says the Kalleshwara temple at Hire Hadagali was built by Demarasa, minister to Western Chalukya king Someshvara I (1042-1068). An old Kannada inscription of about 1057 calls it Bhimesvara-Demesvara. Later inscriptions date to about 1108 and 1212. It is built of soapstone, has two shrines and a common hall, and is protected as a monument.",
+        "The doorway to the vestibule has carved door keepers, Rati and Manmatha, and a Gajalakshmi on the lintel. The outer walls have niches with Indra, Shiva, Parvati and Lakshmi. The district website describes it as a Chalukyan temple known for its detailed doorway carvings, about 17 km south-west of Hadagali."
+      ],
+      "highlights": [
+        "Carved doorway and lintel",
+        "Inscriptions from about 1057, 1108 and 1212",
+        "Soapstone walls with deity niches",
+        "Nandi mandapa outside"
+      ],
+      "time": "45 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "≈17 km from Huvina Hadagali (district website)",
+      "reach": "Road from Huvina Hadagali (about 17 km south-west). Use a taxi for flexibility.",
+      "tips": [
+        "Look closely at the doorway.",
+        "Sun protection needed.",
+        "Pair with Magala and Mylara in the same area."
+      ],
+      "mapQuery": "Kalleshwara Temple, Hire Hadagali, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Kalleshwara Temple, Hire Hadagali",
+          "https://en.wikipedia.org/wiki/Kalleshwara_Temple,_Hire_Hadagali"
+        ],
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ]
+      ]
+    },
+    {
+      "fromBlr": "Not confirmed",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings and condition",
+          "Not confirmed."
+        ]
+      ],
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "id": "venugopalaswamy-temple-magala",
+      "name": "Venugopalaswamy Temple, Magala",
+      "cat": "worship",
+      "tags": [
+        "chalukya",
+        "vishnu",
+        "black stone"
+      ],
+      "area": "Magala, Huvina Hadagali taluk",
+      "tagline": "A Chalukyan black soapstone temple to Venugopalaswamy, about 25 km south-west of Hadagali.",
+      "about": [
+        "The district website lists Magala, about 25 km south-west of Hadagali, for a Chalukyan temple in black soapstone dedicated to Venugopalaswamy.",
+        "Sources used here give no more detail."
+      ],
+      "highlights": [
+        "Black soapstone Chalukyan temple"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromHq": "≈25 km from Hadagali",
+      "reach": "Road from Huvina Hadagali. Use a taxi or ask for the bus at Hadagali.",
+      "tips": [
+        "Combine with Hire Hadagali and Mylara.",
+        "Dress modestly."
+      ],
+      "mapQuery": "Venugopalaswamy Temple, Magala, Karnataka",
+      "sources": [
+        [
+          "Vijayanagara district website, places of interest",
+          "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Hoovina Hadagali",
+          "https://en.wikipedia.org/wiki/Hoovina_Hadagali"
         ]
       ]
     }

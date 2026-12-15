@@ -8,7 +8,7 @@ KA.add({
   "intro": [
     "Yadgir district lies on the Bhima and Krishna rivers. Wikipedia lists six taluks: Shahapur, Wadgera, Hunasagi, Surapura, Yadgir and Gurmatkal.",
     "Sights include Yadgir Fort, the Shorapur (Surapura) fort and Taylor Manzil, Bonal Bird Sanctuary and the Basavasagar (Narayanpur) dam.",
-    "Sannati and the Kanaganahalli Buddhist site are in Chittapur taluk, Kalaburagi district, so they are not listed here. Hattikuni, Mailapur and Chintanahalli could not be confirmed with two sources and are not listed."
+    "Sannati and the Kanaganahalli Buddhist site are in Chittapur taluk, Kalaburagi district, so they are not listed here. Mailapur, Hattikuni, Chintanahalli, Gurmitkal and other spots are listed from a district news report and Wikipedia; several have little detail."
   ],
   "bestTime": "October to February. Summers are very hot.",
   "reach": "Rail: Yadgir station on South Central Railway. Road: State Highway 15 passes through the city (Wikipedia). Distance from Bengaluru not confirmed.",
@@ -27,6 +27,14 @@ KA.add({
     [
       "Wikipedia, Shorapur",
       "https://en.wikipedia.org/wiki/Shorapur"
+    ],
+    [
+      "Inkl, Develop tourist spots in Yadgir",
+      "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+    ],
+    [
+      "Wikipedia, Mailapura, Yadgir",
+      "https://en.wikipedia.org/wiki/Mailapura,_Yadgir"
     ]
   ],
   "places": [
@@ -238,6 +246,431 @@ KA.add({
           "https://en.wikipedia.org/wiki/Yadgir_district"
         ]
       ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Deepavali or Makara Sankranti",
+      "effort": "Easy",
+      "tips": [
+        "Jatra days are very crowded. Book stay in Yadgir early.",
+        "Not confirmed: darshan timings."
+      ],
+      "checkFirst": [
+        [
+          "Timings, jatra dates",
+          "Not given in the sources used."
+        ]
+      ],
+      "top": true,
+      "id": "mailapura-mailaralingeshwara-temple",
+      "name": "Mailapura Mailaralingeshwara Temple",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "jatra",
+        "mailara"
+      ],
+      "area": "Mailapur, Yadgir taluk",
+      "tagline": "A well-known Mailara temple 17 km east of Yadgir with two big jatras each year.",
+      "about": [
+        "Wikipedia places Mailapur 17 km east of Yadgir and calls the Mailaralingeshwara temple a holy place visited by large numbers of devotees. Two jatras are held each year, one at Deepavali and one at Makara Sankranti.",
+        "A district official told news media a rest house and a cement road near the temple were nearly complete (date of report not confirmed)."
+      ],
+      "highlights": [
+        "Mailara temple",
+        "Deepavali and Sankranti jatras"
+      ],
+      "fromBlr": "≈500 km (approx.)",
+      "fromHq": "≈17 km from Yadgir (Wikipedia)",
+      "reach": "By road east of Yadgir. Own vehicle or taxi.",
+      "mapQuery": "Mailapur Mailaralingeshwara Temple, Yadgir, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Mailapura, Yadgir",
+          "https://en.wikipedia.org/wiki/Mailapura,_Yadgir"
+        ],
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Aug-Oct (after rain, not confirmed)",
+      "effort": "Moderate",
+      "tips": [
+        "Ask locally whether water is flowing.",
+        "Rocks are slippery."
+      ],
+      "checkFirst": [
+        [
+          "Access, fee and safety",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "daba-dabe-falls-gurmitkal",
+      "name": "Dhab Dabi (Daba Dabe) Falls",
+      "cat": "falls",
+      "tags": [
+        "waterfall",
+        "monsoon"
+      ],
+      "area": "Near Gurmitkal",
+      "tagline": "A seasonal waterfall about 5 km from Gurmitkal and 30 km from Yadgir.",
+      "about": [
+        "Wikipedia lists the Dhab Dabi waterfall about 5 km from Gurmitkal and about 30 km from Yadgir. A news report names it among spots officials want developed.",
+        "Flow is likely best after rain. Entry and access rules are not confirmed."
+      ],
+      "highlights": [
+        "Waterfall",
+        "Rural countryside"
+      ],
+      "fromBlr": "≈520 km (approx.)",
+      "fromHq": "≈30 km from Yadgir (Wikipedia)",
+      "reach": "Road to Gurmitkal, then local lanes. Own vehicle recommended.",
+      "mapQuery": "Dhab Dabi Waterfall, Gurmitkal, Yadgir",
+      "sources": [
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ],
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Ask locally for access."
+      ],
+      "checkFirst": [
+        [
+          "Access, timings, distance",
+          "Only one source (a news report) found."
+        ]
+      ],
+      "id": "hattikuni-dam",
+      "name": "Hattikuni Dam",
+      "cat": "water",
+      "tags": [
+        "dam",
+        "reservoir"
+      ],
+      "area": "Hattikuni village, Yadgir taluk",
+      "tagline": "A small dam near Hattikuni village that local officials list among tourist spots.",
+      "about": [
+        "A news report on Yadgir tourism names the Hattikuni dam in Hattikuni village among the district's spots. No size, timings or fee were found."
+      ],
+      "highlights": [
+        "Reservoir views"
+      ],
+      "fromBlr": "≈510 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Yadgir. Exact route not confirmed.",
+      "mapQuery": "Hattikuni Dam, Yadgir, Karnataka",
+      "sources": [
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ],
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Ask locally for the road and timings."
+      ],
+      "checkFirst": [
+        [
+          "Cave temple claim, timings, location detail",
+          "Only one source found."
+        ]
+      ],
+      "id": "chintanahalli-gavisiddeshwara-temple",
+      "name": "Gavisiddeshwara Temple, Chintanahalli",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "cave"
+      ],
+      "area": "Chintanahalli village",
+      "tagline": "A temple in Chintanahalli where basic visitor facilities have recently been added.",
+      "about": [
+        "A news report says officials set up basic facilities, solar lights, seats and animal statues at the Gavisiddeshwar temple in Chintanahalli village. Other listings describe a cave temple, which is not confirmed here."
+      ],
+      "highlights": [
+        "Temple",
+        "New visitor facilities"
+      ],
+      "fromBlr": "≈510 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road. Public transport not confirmed.",
+      "mapQuery": "Chintanahalli Gavisiddeshwara Temple, Yadgir",
+      "sources": [
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ],
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Visit with the fort and Taylor Manzil."
+      ],
+      "checkFirst": [
+        [
+          "Timings and history",
+          "Only one source found."
+        ]
+      ],
+      "id": "surpur-venugopala-swamy-temple",
+      "name": "Venugopala Swamy Temple, Surpur",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "historic"
+      ],
+      "area": "Surpur (Shorapur)",
+      "tagline": "A historic temple in Surpur town, listed with the Shorapur sights.",
+      "about": [
+        "A district news report names the Venugopal Swamy temple in Surpur as a historical temple. It is in the same town as the Shorapur fort and Taylor Manzil."
+      ],
+      "highlights": [
+        "Historic temple",
+        "Shorapur town"
+      ],
+      "fromBlr": "≈560 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "In Surpur town. Buses from Yadgir.",
+      "mapQuery": "Venugopala Swamy Temple, Surpur, Yadgir",
+      "sources": [
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ],
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Ask locally for the best viewpoint."
+      ],
+      "checkFirst": [
+        [
+          "Viewpoint, access, distance",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "sleeping-buddha-hill-shahapur",
+      "name": "Sleeping Buddha Hill, Shahapur",
+      "cat": "hills",
+      "tags": [
+        "hill",
+        "buddha"
+      ],
+      "area": "Shahapur taluk",
+      "tagline": "A group of four hills in Shahapur taluk whose outline is said to resemble a reclining Buddha.",
+      "about": [
+        "Wikipedia mentions Sleeping Buddha Hill, made up of four hills, in Shahapur taluk. A news report also lists a Sleeping Buddha statue at Shahpur. Details of the site are not given."
+      ],
+      "highlights": [
+        "Hill outline",
+        "Views"
+      ],
+      "fromBlr": "≈550 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road near Shahapur town.",
+      "mapQuery": "Sleeping Buddha Hill, Shahapur, Yadgir",
+      "sources": [
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ],
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Dress modestly and cover your head."
+      ],
+      "checkFirst": [
+        [
+          "History claim and timings",
+          "Only Wikipedia found."
+        ]
+      ],
+      "id": "gogi-chanda-saheb-dargah",
+      "name": "Gogi Dargah",
+      "cat": "worship",
+      "tags": [
+        "dargah",
+        "adil shahi"
+      ],
+      "area": "Gogi, Shahapur taluk",
+      "tagline": "A dargah listed on Wikipedia's Yadgir page as a burial place of early Adil Shahi figures.",
+      "about": [
+        "Wikipedia's district page lists the Gogi Chanda Saheb Darga, saying the founder of the Bijapur Adil Shahi line and three generations after him are buried there. Verify this locally, as no second source was found."
+      ],
+      "highlights": [
+        "Historic tombs"
+      ],
+      "fromBlr": "≈540 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Yadgir or Shahapur.",
+      "mapQuery": "Gogi Dargah, Yadgir, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ],
+        [
+          "Vikaspedia, Places to visit in Yadgir district",
+          "https://en.vikaspedia.in/viewcontent/aspirational-districts/karnataka/yadgir/know-your-district/places-to-visit-in-yadgir-district?lgn=en"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Ask locally for timings."
+      ],
+      "checkFirst": [
+        [
+          "Everything but the name",
+          "Only one source found."
+        ]
+      ],
+      "id": "tintani-mouneshwara-temple",
+      "name": "Mouneshwara Temple, Tintani",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "pilgrimage"
+      ],
+      "area": "Tintani village",
+      "tagline": "A village shrine named in a district tourism report.",
+      "about": [
+        "A news report on Yadgir tourism lists the Mouneshwar temple in Tintani village. No other detail was found."
+      ],
+      "highlights": [
+        "Village shrine"
+      ],
+      "fromBlr": "≈550 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road. Details not confirmed.",
+      "mapQuery": "Mouneshwara Temple, Tintani, Yadgir",
+      "sources": [
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ],
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "These are private homes. Ask before photographing."
+      ],
+      "checkFirst": [
+        [
+          "Details",
+          "Only one source found."
+        ]
+      ],
+      "id": "rajankollur-ancient-houses",
+      "name": "Old houses of Rajankollur",
+      "cat": "heritage",
+      "tags": [
+        "village",
+        "old houses"
+      ],
+      "area": "Rajankollur, Shorapur taluk",
+      "tagline": "A village noted in a district report for its ancient houses.",
+      "about": [
+        "A district news report lists ancient houses in Rajankollur village among spots to develop for tourism. No history or access details were found."
+      ],
+      "highlights": [
+        "Old village houses"
+      ],
+      "fromBlr": "≈560 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road near Shorapur. Not confirmed.",
+      "mapQuery": "Rajankollur, Yadgir, Karnataka",
+      "sources": [
+        [
+          "Inkl (news), Develop tourist spots in Yadgir, says Ragapriya",
+          "https://www.inkl.com/news/develop-tourist-spots-in-yadgir-says-ragapriya"
+        ],
+        [
+          "Wikipedia, Yadgir district",
+          "https://en.wikipedia.org/wiki/Yadgir_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

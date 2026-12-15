@@ -8,7 +8,7 @@ KA.add({
   "intro": [
     "Koppal district lies north of the Tungabhadra. Its best-known area is Anegundi, across the river from Hampi, with Anjanadri Hill, the Nava Brindavana island and fort ruins. Hampi's main monuments are in Vijayanagara district.",
     "The district also has Western Chalukya temples at Itagi and Kuknur and Ashokan rock edicts near Koppal town. Wikipedia lists seven taluks: Koppal, Gangavathi, Yelburga, Kushtagi, Kanakagiri, Kuknur and Karatagi.",
-    "Several sights asked for in the research list, such as Koppal Fort, the Gavisiddeshwara jatre, Hulegudda and the Munirabad dam and Huligemma temple, could not be confirmed with two sources and are not listed."
+    "Koppal Fort, Gavisiddeshwara Mutt, Huligemma temple, Munirabad dam and Kinhal toy village are now listed with limited sourced detail."
   ],
   "bestTime": "October to February. Summers are very hot.",
   "reach": "Road: about 380 km from Bengaluru. Rail: Koppal and Munirabad stations, with services to Bengaluru, Hubballi, Hyderabad, Tirupati and Kolhapur (Wikipedia). Nearest airports: Vijayanagara (about 72 km from Anjanadri) and Hubballi.",
@@ -32,6 +32,14 @@ KA.add({
     [
       "Karnataka Tourism, Anjanadri Hill",
       "https://karnatakatourism.org/en/attractions/anjanadri-hill"
+    ],
+    [
+      "Karnataka Tourism, Koppal",
+      "https://karnatakatourism.org/tour-item/koppal/"
+    ],
+    [
+      "Incredible India, Kinhal Toys",
+      "https://www.incredibleindia.gov.in/en/karnataka/kinhal-toys"
     ]
   ],
   "places": [
@@ -613,6 +621,254 @@ KA.add({
           "https://en.wikipedia.org/wiki/Koppal"
         ]
       ]
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Go early. Shade is limited.",
+        "Wear shoes with grip."
+      ],
+      "checkFirst": [
+        [
+          "Timings, entry, climb access",
+          "Not given in the sources used."
+        ]
+      ],
+      "top": true,
+      "id": "koppal-fort",
+      "name": "Koppal Fort",
+      "cat": "heritage",
+      "tags": [
+        "fort",
+        "tipu sultan",
+        "hill fort"
+      ],
+      "area": "Koppal town",
+      "tagline": "A hill fort in Koppal town that Karnataka Tourism calls one of the strongest in the country.",
+      "about": [
+        "Karnataka Tourism says the builder of Koppal Fort is unclear. Tipu Sultan took it around 1786 and strengthened it with French engineers. The British took it in 1790 with help from the Nizam.",
+        "Wikipedia lists the fort with Gavimath and the Male Mallappa temple as Koppal's historic landmarks. Access and entry rules were not found."
+      ],
+      "highlights": [
+        "Fort walls and bastions",
+        "Views over Koppal town"
+      ],
+      "fromBlr": "≈361 km (Karnataka Tourism)",
+      "fromHq": "In Koppal town",
+      "reach": "Koppal railway station is NW of the centre (Wikipedia). Buses and autos in town.",
+      "mapQuery": "Koppal Fort, Koppal, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Koppal",
+          "https://karnatakatourism.org/tour-item/koppal/"
+        ],
+        [
+          "Wikipedia, Koppal",
+          "https://en.wikipedia.org/wiki/Koppal"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Avoid Tuesdays and Fridays if you want quiet.",
+        "Dress modestly."
+      ],
+      "checkFirst": [
+        [
+          "Timings, fair dates",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "huligemma-devi-temple",
+      "name": "Huligemma Devi Temple, Huligi",
+      "cat": "worship",
+      "tags": [
+        "devi",
+        "tungabhadra",
+        "fair"
+      ],
+      "area": "Huligi, Munirabad",
+      "tagline": "A 13th-century temple to Huligemma, a form of Durga, on the Tungabhadra bank.",
+      "about": [
+        "Karnataka Tourism describes a 13th-century temple to Goddess Huligemma, a form of Durga, on the bank of the Tungabhadra. It is very crowded on Tuesdays and Fridays.",
+        "Nativeplanet places it in Munirabad. The temple holds an annual fair, but the name and dates were not given."
+      ],
+      "highlights": [
+        "Tungabhadra riverside",
+        "Tuesday and Friday worship"
+      ],
+      "fromBlr": "≈340 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road near Munirabad. Hospet Junction is the nearest railway station (Nativeplanet).",
+      "mapQuery": "Huligemma Temple, Huligi, Koppal, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Koppal",
+          "https://karnatakatourism.org/tour-item/koppal/"
+        ],
+        [
+          "Nativeplanet, Huligemma Temple",
+          "https://www.nativeplanet.com/koppal/attractions/huligemma-temple"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Dam areas may restrict photography. Check at the gate."
+      ],
+      "checkFirst": [
+        [
+          "Timings, entry fee, garden status",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "munirabad-dam",
+      "name": "Munirabad (Tungabhadra) Dam and garden",
+      "cat": "water",
+      "tags": [
+        "dam",
+        "garden",
+        "picnic"
+      ],
+      "area": "Munirabad",
+      "tagline": "A Tungabhadra reservoir with a Japanese-style ornamental garden and picnic spots.",
+      "about": [
+        "Karnataka Tourism describes Munirabad for the wide water spread of the Tungabhadra reservoir and a Japanese-style ornamental garden, good for family picnics. Nativeplanet also lists Rishyamookh Hill, Bali Kila and Pampa Sarovar around Munirabad."
+      ],
+      "highlights": [
+        "Reservoir",
+        "Ornamental garden"
+      ],
+      "fromBlr": "≈340 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "Hospet Junction is the nearest railway station (Nativeplanet). Buses run from nearby towns.",
+      "mapQuery": "Munirabad Dam, Koppal, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Koppal",
+          "https://karnatakatourism.org/tour-item/koppal/"
+        ],
+        [
+          "Nativeplanet, Huligemma Temple (Munirabad sites)",
+          "https://www.nativeplanet.com/koppal/attractions/huligemma-temple"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Visit workshops in the daytime. Buy directly from artisans.",
+        "Confirm prices before buying."
+      ],
+      "checkFirst": [
+        [
+          "Visiting hours and where to buy",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "kinhal-toy-village",
+      "name": "Kinhal toy village",
+      "cat": "museum",
+      "tags": [
+        "craft",
+        "wood",
+        "gi tag"
+      ],
+      "area": "Kinhal, Koppal taluk",
+      "tagline": "A village where Chitragar families make hand-painted wooden toys and idols, GI tagged since 2012.",
+      "about": [
+        "Incredible India says Kinhal toys are at least 500 years old, from the Vijayanagara era. Chitragar artisans carve soft and hard woods and join pieces with tamarind-seed paste. The toys are painted in bright colours and varnished. They received a GI tag in 2012.",
+        "Incredible India gives no visiting information. Karnataka Tourism lists Kinhal as a woodcraft town."
+      ],
+      "highlights": [
+        "Workshop visits",
+        "Painted deity figures"
+      ],
+      "fromBlr": "≈380 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road in Koppal district. Exact route not confirmed.",
+      "mapQuery": "Kinhal, Koppal, Karnataka",
+      "sources": [
+        [
+          "Incredible India, Kinhal Toys",
+          "https://www.incredibleindia.gov.in/en/karnataka/kinhal-toys"
+        ],
+        [
+          "Karnataka Tourism, Koppal",
+          "https://karnatakatourism.org/tour-item/koppal/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Jatre days are crowded. Plan stays early."
+      ],
+      "checkFirst": [
+        [
+          "Jatre dates, timings",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "gavisiddeshwara-mutt-koppal",
+      "name": "Gavisiddeshwara Mutt (Gavimath), Koppal",
+      "cat": "worship",
+      "tags": [
+        "mutt",
+        "shrine",
+        "jatre"
+      ],
+      "area": "Koppal town",
+      "tagline": "A well-known religious shrine in Koppal, listed by Wikipedia as a historic landmark.",
+      "about": [
+        "Wikipedia's Koppal page lists Gavimath as a religious shrine among Koppal's landmarks. The Mauryan-era Gavimath edict site is nearby and is listed separately.",
+        "The annual Gavisiddeshwara jatre is a large local fair. Its dates and details are not confirmed here."
+      ],
+      "highlights": [
+        "Shrine",
+        "Annual jatre"
+      ],
+      "fromBlr": "≈361 km (Karnataka Tourism)",
+      "fromHq": "In Koppal",
+      "reach": "In Koppal town. Koppal railway station and buses.",
+      "mapQuery": "Gavisiddeshwara Mutt, Koppal, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Koppal",
+          "https://en.wikipedia.org/wiki/Koppal"
+        ],
+        [
+          "Karnataka Tourism, Koppal",
+          "https://karnatakatourism.org/tour-item/koppal/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

@@ -42,6 +42,10 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
+          "Opening hours",
+          "Wikipedia says 2 pm to 6 pm. Karnataka Tourism says 4 pm to 6 pm. Confirm with the Forest Department."
+        ],
+        [
           "Entry fee, booking and closing days",
           "Not given in the sources used. Ask the Forest Department."
         ],
@@ -63,7 +67,8 @@ KA.add({
       "tagline": "A 82.72 km² sanctuary about 15 km from Hampi, set up in 1994 to protect the sloth bear.",
       "about": [
         "Wikipedia says Daroji Sloth Bear Sanctuary covers 82.72 km² after a 2009 expansion and was declared in October 1994. It lies in Ballari district, about 15 km from Hampi and about 50 km from Ballari city. Sloth bears are the flagship species. Leopards, monitor lizards, mongooses, pangolins and star tortoises also live there.",
-        "A watchtower inside the sanctuary, opposite Karadikallu Gudda, gives a view of bears coming down from the nearby hillocks in the evening. Wikipedia gives visiting hours of 2 pm to 6 pm, daily. Karnataka Tourism lists Daroji among the places to see near Hampi."
+        "A watchtower inside the sanctuary, opposite Karadikallu Gudda, gives a view of bears coming down from the nearby hillocks in the evening. Wikipedia gives visiting hours of 2 pm to 6 pm, daily. Karnataka Tourism lists Daroji among the places to see near Hampi.",
+        "Karnataka Tourism says about 150 sloth bears live in the 82.7 sq km sanctuary and evening sightings are from a watchtower."
       ],
       "highlights": [
         "Sloth bears at the watchtower in the evening",
@@ -71,17 +76,18 @@ KA.add({
         "Karadikallu Gudda hill"
       ],
       "time": "2-3 hrs",
-      "timings": "2 pm to 6 pm, daily (Wikipedia)",
+      "timings": "Wikipedia says 2 pm to 6 pm daily. Karnataka Tourism says 4 pm to 6 pm.",
       "entry": "Not confirmed",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "≈330 km. Not confirmed",
-      "fromHq": "≈50 km from Ballari",
+      "fromHq": "≈50 km from Ballari, ≈15 km from Hampi (Wikipedia)",
       "reach": "About 15 km from Hampi and about 50 km from Ballari (Wikipedia). Go by taxi or auto from Hampi or Hosapete.",
       "tips": [
         "Arrive well before 6 pm to reach the watchtower in time.",
         "Keep quiet at the tower. Do not feed or approach animals.",
-        "Carry water. Sightings are not guaranteed."
+        "Carry water. Sightings are not guaranteed.",
+        "Wear dark clothes and avoid white (Karnataka Tourism)."
       ],
       "mapQuery": "Daroji Sloth Bear Sanctuary, Karnataka",
       "sources": [
@@ -96,6 +102,10 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "Karnataka Tourism, Daroji Sloth Bear Sanctuary",
+          "https://karnatakatourism.org/tour-item/daroji-sloth-bear-sanctuary/"
         ]
       ]
     },
@@ -279,6 +289,421 @@ KA.add({
         [
           "Wikipedia, Sandur",
           "https://en.wikipedia.org/wiki/Sandur,_India"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Moderate",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "≈7 km from Ballari (Wikipedia)",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Access, hours, fee",
+          "No source used here gives them."
+        ]
+      ],
+      "id": "sanganakallu-neolithic-site",
+      "name": "Sanganakallu Neolithic Site",
+      "cat": "heritage",
+      "tags": [
+        "neolithic",
+        "archaeology",
+        "hills"
+      ],
+      "area": "Near Ballari city",
+      "tagline": "A Neolithic settlement of about 3000 BC on hills about 7 km from Ballari, among the oldest in South India.",
+      "about": [
+        "Wikipedia says Sanganakallu is an archaeological site from the Neolithic period (circa 3000 BC), about 7 km from Ballari. It is a group of hills south of a horseshoe-shaped valley, with Kupgal to the north, and covers about 1,000 acres. A layer of red-brown fossil soil across the site is dated back to 9000 BC.",
+        "Excavations began on Sannarasamma hill in 1946 and the site was excavated again in 1964. Visitors see ash mounds, and stone tools and pottery have been found on the surface. Sources used here give no visitor facilities."
+      ],
+      "highlights": [
+        "Ash mounds",
+        "Sannarasamma hill excavation area",
+        "Surface scatter of stone tools and pottery",
+        "Hills and valley setting"
+      ],
+      "time": "1-2 hrs",
+      "reach": "By road from Ballari city, about 7 km. Use an auto or taxi.",
+      "tips": [
+        "Most of the site is open ground, so go early and carry water.",
+        "Do not remove tools or pottery pieces.",
+        "Ask locally or at Ballari for the exact access points.",
+        "Combine with Ballari Fort."
+      ],
+      "mapQuery": "Sanganakallu, Ballari, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Sanganakallu",
+          "https://en.wikipedia.org/wiki/Sanganakallu"
+        ],
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Access and condition",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "id": "tekkalakote-fort-neolithic-site",
+      "name": "Tekkalakote Fort and Neolithic Site",
+      "cat": "heritage",
+      "tags": [
+        "fort",
+        "neolithic",
+        "rock paintings"
+      ],
+      "area": "Tekkalakote, Siruguppa taluk",
+      "tagline": "A town with an 18th-century square fort and a prehistoric site with Neolithic rock paintings.",
+      "about": [
+        "Wikipedia says Tekkalakote is a town and prehistoric Neolithic site in Siruguppa taluk of Ballari district. Its hill has evidence of Neolithic rock paintings and gold ear ornaments, and the town has an 18th-century square-shaped fort.",
+        "Nittur and Udegolam, known for minor edicts of the Mauryan emperor Ashoka, are 5 to 7 km away."
+      ],
+      "highlights": [
+        "18th-century square fort",
+        "Neolithic rock paintings on the hill",
+        "Gold ear ornaments found at the site",
+        "Ashokan edict villages nearby"
+      ],
+      "time": "1-2 hrs",
+      "reach": "By road in Siruguppa taluk. Bus or taxi from Ballari.",
+      "tips": [
+        "Combine with Nittur and Udegolam.",
+        "Ask locals before going up the hill.",
+        "Carry water."
+      ],
+      "mapQuery": "Tekkalakote Fort, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Tekkalakote",
+          "https://en.wikipedia.org/wiki/Tekkalakote"
+        ],
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Festival month",
+          "Wikipedia says 'holy Poornima' without naming the month."
+        ],
+        [
+          "Timings",
+          "Not confirmed."
+        ]
+      ],
+      "id": "kurugodu-dodda-basaveshwara-temple",
+      "name": "Dodda Basaveshwara Temple, Kurugodu",
+      "cat": "worship",
+      "tags": [
+        "basava",
+        "nandi",
+        "ratha"
+      ],
+      "area": "Kurugodu",
+      "tagline": "The 'Big Basava' temple of Kurugodu, with a chariot festival every year on Poornima.",
+      "about": [
+        "Wikipedia says the Sri Dodda Basaveshwara Temple (Big Basava) is in Kurugodu, the headquarters of Kurugodu taluk in Ballari district. The Ratha Mahotsava of the deity is held every year on a holy Poornima.",
+        "Kurugodu was also a hill fort in the 1100s, mentioned in lists of fortresses captured by the Hoysala kings and in two inscriptions on a stone slab in the town."
+      ],
+      "highlights": [
+        "Big Basava (Nandi) temple",
+        "Annual Ratha Mahotsava",
+        "Inscriptions from the 12th century"
+      ],
+      "time": "45 min",
+      "reach": "Kurugodu is a taluk town in Ballari district. Use road from Ballari.",
+      "tips": [
+        "Dress modestly.",
+        "Check the Poornima date if you want the chariot festival.",
+        "Expect crowds on festival day."
+      ],
+      "mapQuery": "Dodda Basaveshwara Temple, Kurugodu, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Kurugodu",
+          "https://en.wikipedia.org/wiki/Kurugodu"
+        ],
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "5-7 km from Tekkalakote (Wikipedia)",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Exact location and access",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "id": "nittur-udegolam-ashokan-edicts",
+      "name": "Nittur and Udegolam Ashokan Edicts",
+      "cat": "heritage",
+      "tags": [
+        "ashoka",
+        "edicts",
+        "inscriptions"
+      ],
+      "area": "Siruguppa taluk",
+      "tagline": "Two villages with minor rock edicts of the Mauryan emperor Ashoka, 5 to 7 km from Tekkalakote.",
+      "about": [
+        "Wikipedia's Tekkalakote page says Nittur and Udegolam are well known for the minor edicts of the Mauryan emperor Ashoka, and lie 5 to 7 km from Tekkalakote in Siruguppa taluk.",
+        "Sources used here give no exact location, access or protection status. Treat it as a specialist stop for history readers."
+      ],
+      "highlights": [
+        "Minor Ashokan edicts",
+        "Mauryan-era inscriptions in Karnataka"
+      ],
+      "time": "1 hr",
+      "reach": "By road from Tekkalakote. Ask locally for the edict sites.",
+      "tips": [
+        "Ask locals for the site, signage may be limited.",
+        "Combine with Tekkalakote.",
+        "Carry water."
+      ],
+      "mapQuery": "Nittur Ashokan Edict, Siruguppa, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Tekkalakote",
+          "https://en.wikipedia.org/wiki/Tekkalakote"
+        ],
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Location, hours",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "id": "bommaghatta-hulikunteraya-temple",
+      "name": "Bommaghatta Hulikunteraya Temple",
+      "cat": "worship",
+      "tags": [
+        "hanuman",
+        "village temple"
+      ],
+      "area": "Bommaghatta, near Ballari",
+      "tagline": "A village temple near Ballari where Hanuman is worshipped as Hulikunteraya.",
+      "about": [
+        "Wikipedia's Ballari district page lists Bommaghatta as a village near Ballari that hosts the deity Hanuman as Hulikunteraya.",
+        "Sources used here give no history, hours or fee."
+      ],
+      "highlights": [
+        "Hanuman as Hulikunteraya"
+      ],
+      "time": "30 min",
+      "reach": "By road from Ballari. Ask locally for bus details.",
+      "tips": [
+        "Dress modestly.",
+        "Go on a weekday for fewer crowds.",
+        "Ask locally for the temple's festival dates."
+      ],
+      "mapQuery": "Bommaghatta Hulikunteraya Temple, Ballari, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ],
+        [
+          "Ballari district website, tourist places",
+          "https://ballari.nic.in/en/tourist-places/"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Location, hours",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "id": "timmalapura-krishna-temple",
+      "name": "Timmalapura Krishna Temple",
+      "cat": "worship",
+      "tags": [
+        "krishna",
+        "village temple"
+      ],
+      "area": "Timmalapura",
+      "tagline": "A Sri Krishna temple at Timmalapura, listed among Ballari district's historic sites.",
+      "about": [
+        "Wikipedia's Ballari district page lists Timmalapura for its temple to Sri Krishna, alongside Ballari Fort and the Kumaraswamy temple at Sandur.",
+        "Sources used here give no history, hours or fee."
+      ],
+      "highlights": [
+        "Sri Krishna temple"
+      ],
+      "time": "30 min",
+      "reach": "By road from Ballari. Ask locally for directions.",
+      "tips": [
+        "Dress modestly.",
+        "Check hours locally.",
+        "Pair with other temples in the area."
+      ],
+      "mapQuery": "Timmalapura Krishna Temple, Ballari, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
+        ],
+        [
+          "Ballari district website, tourist places",
+          "https://ballari.nic.in/en/tourist-places/"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Monsoon and after (blog)",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Access and hours",
+          "No source used here gives them."
+        ]
+      ],
+      "id": "narihalla-reservoir-sandur",
+      "name": "Narihalla Reservoir and Viewpoint",
+      "cat": "water",
+      "tags": [
+        "reservoir",
+        "viewpoint",
+        "sandur"
+      ],
+      "area": "Sandur",
+      "tagline": "A reservoir and valley viewpoint on the Sandur-Kudligi road, best seen in the evening.",
+      "about": [
+        "A travel blog on Sandur describes a Narihalla viewpoint on the outskirts of Sandur, off the Sandur-Kudligi road, overlooking the Narihalla river and valley. It compares the dam backwaters drive to Milford Sound and suggests evening for the visit.",
+        "The blog also notes that the best time to visit Sandur is in the monsoon months, and warns about speed breakers and mining trucks on the roads."
+      ],
+      "highlights": [
+        "Viewpoint over the Narihalla valley",
+        "Backwaters drive",
+        "Evening light"
+      ],
+      "time": "1-2 hrs",
+      "reach": "By road from Sandur. Use a taxi or own vehicle.",
+      "tips": [
+        "Go in the evening.",
+        "Watch for mining trucks and speed breakers.",
+        "Carry water."
+      ],
+      "mapQuery": "Narihalla Dam, Sandur, Karnataka",
+      "sources": [
+        [
+          "Aravind Gundumane, Travel to Sandur, an oasis in Ballari",
+          "https://aravindgundumane.com/2021/10/travel-to-sandur-an-oasis-in-ballari"
+        ],
+        [
+          "Wikipedia, Sandur",
+          "https://en.wikipedia.org/wiki/Sandur,_India"
+        ]
+      ]
+    },
+    {
+      "verified": "15 Dec 2026",
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "checkFirst": [
+        [
+          "Sights",
+          "Specific attractions not confirmed in the sources used."
+        ]
+      ],
+      "id": "kampli-town",
+      "name": "Kampli",
+      "cat": "city",
+      "tags": [
+        "town",
+        "vijayanagara",
+        "near hampi"
+      ],
+      "area": "Kampli",
+      "tagline": "A taluk town about 15 km from Hampi, nicknamed the 'Vijayanagara town'.",
+      "about": [
+        "Wikipedia says Kampli is a town and taluk headquarters in Ballari district, about 15 km from Hampi. Its nickname is 'Vijayanagarada tavarooru' and it was founded by Kampilaraya.",
+        "Sources used here list no specific visitor sights. Most travellers pass through on the way to Hampi."
+      ],
+      "highlights": [
+        "Historic Kampili kingdom link",
+        "Hampi 15 km away"
+      ],
+      "time": "1 hr",
+      "reach": "Road from Hosapete, Ballari or Hampi.",
+      "tips": [
+        "Use as a stop only if you are driving through.",
+        "Confirm sights locally.",
+        "Hampi is the main draw."
+      ],
+      "mapQuery": "Kampli, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Kampli",
+          "https://en.wikipedia.org/wiki/Kampli"
+        ],
+        [
+          "Wikipedia, Ballari district",
+          "https://en.wikipedia.org/wiki/Ballari_district"
         ]
       ]
     }

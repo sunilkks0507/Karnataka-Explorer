@@ -696,6 +696,407 @@ KA.add({
           "https://makemytrip.com/tripideas/places-to-visit-in-gulbarga"
         ]
       ]
+    },
+    {
+      "time": "Half day",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Get permission from the forest office before entering. Not confirmed: safari or entry rules.",
+        "Carry water. There are few facilities."
+      ],
+      "checkFirst": [
+        [
+          "Entry rules, fees, safari",
+          "Not found in the sources used. Contact the Kalaburagi forest division."
+        ],
+        [
+          "Name",
+          "Wikipedia says Chincholi, the district site says Konchavaram."
+        ]
+      ],
+      "top": true,
+      "id": "chincholi-wildlife-sanctuary",
+      "name": "Chincholi Wildlife Sanctuary",
+      "cat": "wildlife",
+      "tags": [
+        "blackbuck",
+        "dry forest",
+        "wolf"
+      ],
+      "area": "Chincholi taluk",
+      "tagline": "A dry-forest sanctuary set up in 2011 with blackbuck, wolves and hyenas, near Chandrampalli Dam.",
+      "about": [
+        "Wikipedia calls Chincholi Wildlife Sanctuary South India's first drylands wildlife sanctuary. It was set up in 2011 and covers about 349 sq km. The nearest city given is Humnabad, 56 km away. Animals include blackbuck, striped hyena, Indian wolf, golden jackal, Bengal fox and dhole. The state forest department manages it.",
+        "The district website lists the Chandrampalli Dam, a waterfall at Yetipote Nala and the Gottam Gutta forest in this area, calling the reserve Konchavaram Wildlife Sanctuary."
+      ],
+      "highlights": [
+        "Blackbuck and wolves",
+        "Dry deciduous forest",
+        "Chandrampalli Dam nearby"
+      ],
+      "fromBlr": "≈640 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "Humnabad, Bidar district, is 56 km away (Wikipedia). Road access only.",
+      "mapQuery": "Chincholi Wildlife Sanctuary, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Chincholi Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Chincholi_Wildlife_Sanctuary"
+        ],
+        [
+          "Kalaburagi district website, Places of interest",
+          "https://kalaburagi.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Aug-Oct (not confirmed)",
+      "effort": "Moderate",
+      "tips": [
+        "Visit with a local guide if possible.",
+        "Ask the forest office about access."
+      ],
+      "checkFirst": [
+        [
+          "Access and permission",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "yetipote-nala-falls",
+      "name": "Yetipote Nala Falls",
+      "cat": "falls",
+      "tags": [
+        "waterfall",
+        "monsoon",
+        "forest"
+      ],
+      "area": "Chincholi taluk",
+      "tagline": "A seasonal waterfall inside the Chincholi forest, listed by the district website.",
+      "about": [
+        "The district website lists Yetipote Nala waterfalls in the wildlife sanctuary in Chincholi taluk. No timings, access rules or distances were given. Flow is likely seasonal."
+      ],
+      "highlights": [
+        "Forest waterfall"
+      ],
+      "fromBlr": "≈640 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road in Chincholi taluk. Forest permission is advisable.",
+      "mapQuery": "Yetipote Nala Waterfall, Chincholi, Karnataka",
+      "sources": [
+        [
+          "Kalaburagi district website, Places of interest",
+          "https://kalaburagi.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Chincholi Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Chincholi_Wildlife_Sanctuary"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Check with forest staff before going."
+      ],
+      "checkFirst": [
+        [
+          "Facilities, fees, timings",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "gottam-gutta",
+      "name": "Gottam Gutta eco-tourism forest",
+      "cat": "hills",
+      "tags": [
+        "forest",
+        "border",
+        "eco"
+      ],
+      "area": "Chincholi taluk",
+      "tagline": "A forest eco-tourism spot 7 km from Chandrampalli, on the Karnataka-Telangana border.",
+      "about": [
+        "The district website lists Gottam Gutta as an eco-tourism forest 7 km from Chandrampalli on the Karnataka-Telangana border. Facilities and timings were not found."
+      ],
+      "highlights": [
+        "Forest area",
+        "Near Chandrampalli Dam"
+      ],
+      "fromBlr": "≈640 km (approx.)",
+      "fromHq": "Not confirmed",
+      "reach": "By road via Chandrampalli.",
+      "mapQuery": "Gottam Gutta, Chandrampalli, Chincholi, Karnataka",
+      "sources": [
+        [
+          "Kalaburagi district website, Places of interest",
+          "https://kalaburagi.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Chincholi Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Chincholi_Wildlife_Sanctuary"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Cover your head and remove shoes inside.",
+        "The annual urs is very crowded. Dates not confirmed."
+      ],
+      "checkFirst": [
+        [
+          "Urs dates, timings",
+          "Not given in the sources used."
+        ]
+      ],
+      "top": true,
+      "id": "aland-ladle-mashak-dargah",
+      "name": "Ladle Mashak Dargah, Aland",
+      "cat": "worship",
+      "tags": [
+        "dargah",
+        "sufi",
+        "urs"
+      ],
+      "area": "Aland",
+      "tagline": "A well-known dargah in Aland town, about 43 km from Kalaburagi.",
+      "about": [
+        "Wikipedia lists the Ladle Mashaq Darga among the temples and dargas of Aland, which is about 43 km from Kalaburagi and 683 km from Bengaluru. The page gives no further details.",
+        "The same page names Siddharud, Markandey and Hingulambika temples, a Digambar Jain temple and Ali Farhad Khan's Mosque, a state-protected monument."
+      ],
+      "highlights": [
+        "Dargah",
+        "Ali Farhad Khan's Mosque nearby",
+        "Aland's temples"
+      ],
+      "fromBlr": "≈683 km (Wikipedia)",
+      "fromHq": "≈43 km from Kalaburagi (Wikipedia)",
+      "reach": "By road from Kalaburagi. Buses run to Aland.",
+      "mapQuery": "Ladle Mashak Dargah, Aland, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Aland, Karnataka",
+          "https://en.wikipedia.org/wiki/Aland,_Karnataka"
+        ],
+        [
+          "Kalaburagi district website, Places of interest",
+          "https://kalaburagi.nic.in/en/places-of-interest/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Go with a local guide if possible. Signage is not confirmed."
+      ],
+      "checkFirst": [
+        [
+          "Surviving monuments, access, timings",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "firozabad-bahmani-town",
+      "name": "Firozabad (Bahmani town)",
+      "cat": "heritage",
+      "tags": [
+        "bahmani",
+        "bhima river",
+        "ruins"
+      ],
+      "area": "Firozabad, near Kalaburagi",
+      "tagline": "A Bahmani pleasure town founded in 1398 on the Bhima River, about 30 km south of Kalaburagi.",
+      "about": [
+        "Wikipedia says Taj-ud-Din Firuz Shah of the Bahmani Sultanate founded Firozabad in 1398 as a pleasure resort and a secondary capital. It lies on the Bhima, about 30 km south of Kalaburagi.",
+        "The page mentions Bahmani monuments that need restoration but names no fort or structures. Check locally what can be seen."
+      ],
+      "highlights": [
+        "Bahmani ruins",
+        "River setting"
+      ],
+      "fromBlr": "≈610 km (approx.)",
+      "fromHq": "≈30 km south of Kalaburagi (Wikipedia)",
+      "reach": "By road from Kalaburagi.",
+      "mapQuery": "Firozabad, Kalaburagi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Firozabad, Karnataka",
+          "https://en.wikipedia.org/wiki/Firozabad,_Karnataka"
+        ],
+        [
+          "Wikipedia, Kalaburagi district",
+          "https://en.wikipedia.org/wiki/Kalaburagi_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "2-3 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "tips": [
+        "Combine with Malkhed in one day."
+      ],
+      "checkFirst": [
+        [
+          "Timings, entry, which temples are open",
+          "Not given in the sources used."
+        ]
+      ],
+      "id": "sedam-temples",
+      "name": "Sedam temples and monuments",
+      "cat": "worship",
+      "tags": [
+        "temples",
+        "rashtrakuta",
+        "dargah"
+      ],
+      "area": "Sedam",
+      "tagline": "A town about 50 km from Kalaburagi with many old temples, a fort and dargahs.",
+      "about": [
+        "Wikipedia says Sedam was known as Hedimba in ancient times and ruled by the Rashtrakutas and Kalyani Chalukyas. It lists temples such as Madhava Trilingeshwara, Kottala Basaveshwara, Manvikeshwara and Panchalingeshwara. It also lists Sadesab Darga, Masjid-e-Mahal, Mecca Masjid and an ancient fort.",
+        "Wikipedia also notes a famous masjid at Ranjol (12-14 km) and the Chandaneshwar temple at Benakanhalli (20-25 km). Malkhed is nearby and listed separately."
+      ],
+      "highlights": [
+        "Trilingeshwara and Panchalingeshwara temples",
+        "Old fort and mosques"
+      ],
+      "fromBlr": "≈660 km (approx.)",
+      "fromHq": "≈50 km from Kalaburagi (Wikipedia)",
+      "reach": "By road and rail from Kalaburagi. Buses run to Sedam.",
+      "mapQuery": "Sedam, Kalaburagi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Sedam",
+          "https://en.wikipedia.org/wiki/Sedam"
+        ],
+        [
+          "Wikipedia, Kalaburagi district",
+          "https://en.wikipedia.org/wiki/Kalaburagi_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Wear long trousers and closed shoes. Thorny bushes cover parts of the site.",
+        "Take a local guide. The road is poorly maintained."
+      ],
+      "checkFirst": [
+        [
+          "Timings, fees, current condition",
+          "Report dated before Dec 2026. Check locally."
+        ]
+      ],
+      "id": "nagavi-ghatikasthana",
+      "name": "Nagavi Ghatikasthana ruins and Yellamma temple",
+      "cat": "heritage",
+      "tags": [
+        "ruins",
+        "rashtrakuta",
+        "university",
+        "yellamma"
+      ],
+      "area": "Nagavi, Chittapur taluk",
+      "tagline": "A ruined medieval centre of learning, about 50 km from Kalaburagi, with a 1,000-year-old Yellamma temple.",
+      "about": [
+        "A news report says Nagavi was an agrahara with a ghatikasthana, a Vedic college that flourished under Rashtrakuta Krishna III and Kalyana Chalukya Someshwara I. It may have had over 200 students. Researchers call it the Takshashila of the South.",
+        "What survives are collapsed temples, step-wells and a 60-pillar temple where three lingas are worshipped, plus the well-kept Nagavi Yellamma temple, about 1,000 years old. The report says thorny scrub covers much of the site and neither ASI nor the administration is visibly present."
+      ],
+      "highlights": [
+        "60-pillar temple",
+        "Nagavi Yellamma temple",
+        "Step-wells and inscriptions"
+      ],
+      "fromBlr": "≈580 km (news report)",
+      "fromHq": "≈50 km from Kalaburagi (news report)",
+      "reach": "By road via Nandur, Bhankur, Ravoor and Chittapur (news report).",
+      "mapQuery": "Nagavi Yellamma Temple, Chittapur, Karnataka",
+      "sources": [
+        [
+          "Inkl (The Hindu), Nagavi, a forgotten university of Rashtrakuta times",
+          "https://inkl.com/news/nagavi-a-forgotten-university-of-rashtrakuta-times"
+        ],
+        [
+          "Wikipedia, Chitapur",
+          "https://en.wikipedia.org/wiki/Chitapur"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "time": "2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "tips": [
+        "Go early and carry water."
+      ],
+      "checkFirst": [
+        [
+          "Access, trails",
+          "Only one source found."
+        ]
+      ],
+      "id": "upploan-hills",
+      "name": "Upploan Hills",
+      "cat": "hills",
+      "tags": [
+        "hills",
+        "day trip"
+      ],
+      "area": "Near Kalaburagi",
+      "tagline": "Hills about 10 km from Kalaburagi, suggested by the district website for day trips.",
+      "about": [
+        "The district website lists Upploan Hills about 10 km from Kalaburagi as a good place for day trips. No trail, fee or timing details were found."
+      ],
+      "highlights": [
+        "Hill views",
+        "Short drive from the city"
+      ],
+      "fromBlr": "≈610 km (approx.)",
+      "fromHq": "≈10 km from Kalaburagi (district website)",
+      "reach": "By road from Kalaburagi.",
+      "mapQuery": "Upploan Hills, Kalaburagi, Karnataka",
+      "sources": [
+        [
+          "Kalaburagi district website, Places of interest",
+          "https://kalaburagi.nic.in/en/places-of-interest/"
+        ],
+        [
+          "Wikipedia, Kalaburagi district",
+          "https://en.wikipedia.org/wiki/Kalaburagi_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });
