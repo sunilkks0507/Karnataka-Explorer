@@ -13,10 +13,12 @@ const list = dir => {
 };
 const guides = list("data/guides"), districts = list("data/districts");
 const files = ["js/ka.js", ...guides, ...districts, "js/app.js"];
-const tags = files.map(f => '<script src="' + f.split("/").map(encodeURIComponent).join("/") + '"></script>').join("\n");
+const v = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
+const tags = files.map(f => '<script src="' + f.split("/").map(encodeURIComponent).join("/") + '?v=' + v + '"></script>').join("\n");
 let html = fs.readFileSync(indexPath, "utf8");
 const re = /<!-- data:start -->[\s\S]*?<!-- data:end -->/;
 if (!re.test(html)) { console.error("index.html has no <!-- data:start --> ... <!-- data:end --> markers"); process.exit(1); }
+html = html.replace(/href="css\/site.css[^"]*"/, `href="css/site.css?v=${v}"`);
 html = html.replace(re, "<!-- data:start -->\n" + tags + "\n<!-- data:end -->");
 fs.writeFileSync(indexPath, html);
 console.log(`index.html: ${guides.length} guide file(s), ${districts.length} district file(s)`);
