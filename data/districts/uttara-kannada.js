@@ -4,7 +4,7 @@ KA.add({
   "kannada": "ಉತ್ತರ ಕನ್ನಡ",
   "hq": "Karwar",
   "region": "Coast",
-  "fromBlr": "Not confirmed. A KSR Bengaluru to Karwar Express runs (Wikipedia). Gokarna is listed at 483 km by road",
+  "fromBlr": "≈440 km (Lalguli and Unchalli falls) to ≈500 km (Murudeshwar); Gokarna ≈483 km, Yana ≈470 km (Karnataka Tourism, Wikipedia). Karwar itself not confirmed.",
   "intro": [
     "Uttara Kannada has about 120 to 142 km of coast (Wikipedia gives both) and the Western Ghats behind it. Forest covers about 70% of the district. The coast has Gokarna, Murudeshwar, Karwar and Honnavar. The hills around Sirsi, Yellapur and Dandeli have waterfalls, forest reserves and river rafting.",
     "The district has 12 taluks. The coastal ones are Karwar, Ankola, Kumta, Honnavar and Bhatkal. Plan by area, as distances are long: a Gokarna and Murudeshwar trip, a Karwar trip, a Sirsi and waterfalls trip, and a Dandeli trip. Roads are slow in the ghats.",
@@ -212,7 +212,8 @@ KA.add({
       "tips": [
         "Dress modestly. The temple is a place of worship.",
         "The lift price and queue vary. Go early on weekends and holidays.",
-        "Stay out of the sea during the monsoon. The beach swimming ban is enforced."
+        "Stay out of the sea during the monsoon. The beach swimming ban is enforced.",
+        "Dress code (June 2025): men wear a dhoti or full-length formal trousers, women a saree or salwar kameez. Western wear is banned in the sacred areas and inner sanctum (Devdiscourse, 23 Jun 2025)."
       ],
       "checkFirst": [
         [
@@ -238,6 +239,10 @@ KA.add({
         [
           "Trawell, Murudeshwar places to visit",
           "https://www.trawell.in/karnataka/murudeshwar/places-to-visit-things-to-do"
+        ],
+        [
+          "Devdiscourse, 23 Jun 2025, Murudeshwar Temple enforces traditional dress code",
+          "https://www.devdiscourse.com/article/entertainment/3468344-murudeshwar-temple-enforces-traditional-dress-code"
         ]
       ]
     },
@@ -268,19 +273,24 @@ KA.add({
       "entry": "₹500 to ₹1,500 per person (Trawell). Not confirmed for 2026.",
       "best": "Oct-May",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. Dandeli is about 440 km on the Lalguli Falls route (Karnataka Tourism gives 439 km to Lalguli, 35 km from Dandeli).",
       "fromHq": "≈104 km from Karwar (Dandeli town, Wikipedia)",
       "reach": "Dandeli is 74 km from Hubballi (Wikipedia). Rafting starts near Ganeshgudi and Jungle Lodges. Operators and camps arrange pick-up.",
       "tips": [
         "Pre-book. Slots depend on dam release.",
         "Do not raft in the monsoon. Trawell says it is closed.",
         "Wear quick-dry clothes and secure glasses.",
-        "Listen to the guide and do not stand in the raft."
+        "Listen to the guide and do not stand in the raft.",
+        "Karnataka Tourism says safety gear and trained river guides are mandatory. Walk away from any operator that skips this."
       ],
       "checkFirst": [
         [
           "Season",
-          "Karnataka Tourism says roughly October to June. Trawell says October to May and closed in the monsoon. Wikipedia says March to June is possible."
+          "Karnataka Tourism says rafting is usually October to June, depending on Supa dam release and forest permission. Trawell says October to May. Uttara Kannada banned river rafting and boating from 1 June to 31 Aug 2026 (Asianet, 2 Jun 2026). Expect the same pattern each monsoon."
+        ],
+        [
+          "Route",
+          "Karnataka Tourism: Class II to III rapids, a 9 to 12 km stretch depending on the Supa dam water release."
         ],
         [
           "Price",
@@ -301,6 +311,14 @@ KA.add({
         [
           "Wikipedia, Dandeli",
           "https://en.wikipedia.org/wiki/Dandeli"
+        ],
+        [
+          "Karnataka Tourism, Conquer the Kali: Rafting in Dandeli",
+          "https://karnatakatourism.org/en/experiences/rafting-in-dandeli/"
+        ],
+        [
+          "Asianet Newsable, 2 Jun 2026, Uttara Kannada bans water sports in monsoon",
+          "https://newsable.asianetnews.com/karnataka-news/uttara-kannada-bans-water-sports-adventure-activities-monsoon-season-articleshow-2zxiurg"
         ]
       ]
     },
@@ -328,18 +346,19 @@ KA.add({
         "Shivaratri festival"
       ],
       "time": "3-4 hrs",
-      "timings": "Not confirmed. Visit in daylight.",
-      "entry": "Not confirmed",
+      "timings": "8 am to 6 pm, open all days (Karnataka Tourism, Yana Caves page)",
+      "entry": "About ₹20 to ₹50 per person (forest eco-development fee). Parking ₹20 for two-wheelers and ₹50 for four-wheelers (Karnataka Tourism). Carry cash.",
       "best": "Oct-Feb",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed. About 30 km from Sirsi (Inditales) or 40 km (Wikipedia, Sirsi page)",
+      "fromBlr": "≈470 km and about 9 hr by NH 48 (Karnataka Tourism)",
+      "fromHq": "Kumta is the nearest station, ≈25-30 km (Karnataka Tourism). Murudeshwar 76 km, Gokarna 48 km, Karwar 90 km (Karnataka Tourism, Yana page).",
       "reach": "By road from Kumta or Sirsi via Kathagala, then the 17 km mud road. A single bus runs from Kumta. Nearest railhead is Kumta, nearest airport Hubballi.",
       "tips": [
         "Check for forest restrictions before you go, especially from June to September.",
         "Do not go in heavy rain. The mud road and paths get slippery.",
         "Wear shoes with grip and carry water.",
-        "Shivaratri is very crowded."
+        "Shivaratri is very crowded.",
+        "Karnataka Tourism says the walk is 500 m to 1 km from the Mattighatta side and about 2.5 to 3 km from the Sirsi side. Plan about half a day."
       ],
       "checkFirst": [
         [
@@ -369,6 +388,14 @@ KA.add({
         [
           "Trawell, Gokarna places to visit",
           "https://trawell.in/karnataka/gokarna/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Yana Caves",
+          "https://karnatakatourism.org/en/attractions/yana-caves/"
+        ],
+        [
+          "Karnataka Tourism, Yana",
+          "https://karnatakatourism.org/en/attractions/yana/"
         ]
       ]
     },
@@ -396,7 +423,7 @@ KA.add({
       ],
       "time": "1-2 hrs",
       "timings": "9 am to 6 pm daily (Karnataka Tourism)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Karnataka Tourism lists no fee on its page.",
       "best": "Jul-Dec",
       "effort": "Easy",
       "fromBlr": "≈442 km (Karnataka Tourism)",
@@ -405,7 +432,8 @@ KA.add({
       "tips": [
         "Stay behind the railings. The ravine is deep.",
         "Mist can hide the falls on rainy days.",
-        "Water is low in summer."
+        "Water is low in summer.",
+        "Karnataka Tourism says the Bedthi river falls 650 ft in two leaps. Kallare Falls is 1 km away and Vanadurga Temple 1.3 km."
       ],
       "checkFirst": [
         [
@@ -439,6 +467,10 @@ KA.add({
         [
           "Deccan Herald, access to waterfalls restricted due to landslide risks (18 Jun 2025)",
           "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Faccess-to-waterfalls-restricted-due-to-landslide-risks-3592452"
+        ],
+        [
+          "Karnataka Tourism, Magod Falls",
+          "https://karnatakatourism.org/en/attractions/magod-falls/"
         ]
       ]
     },
@@ -652,7 +684,8 @@ KA.add({
       "tips": [
         "Stay inside the rope barriers and follow police and lifeguard instructions.",
         "Do not enter the sea in the monsoon (June to September).",
-        "Agree on a boat or water sport price first."
+        "Agree on a boat or water sport price first.",
+        "Uttara Kannada bans water sports and boating from 1 June to 31 Aug (2026 order, Asianet). Do not swim in the monsoon."
       ],
       "checkFirst": [
         [
@@ -678,6 +711,10 @@ KA.add({
         [
           "New Indian Express (Hubballi), After Murdeshwar closure, tourists flock to other beaches",
           "https://magzter.com/stories/newspaper/The-New-Indian-Express-Hubballi/AFTER-MURDESHWAR-CLOSURE-TOURISTS-FLOCK-TO-OTHER-BEACHES"
+        ],
+        [
+          "Asianet Newsable, 2 Jun 2026, Uttara Kannada bans water sports in monsoon",
+          "https://newsable.asianetnews.com/karnataka-news/uttara-kannada-bans-water-sports-adventure-activities-monsoon-season-articleshow-2zxiurg"
         ]
       ]
     },
@@ -704,12 +741,12 @@ KA.add({
         "Marine life such as butterfly fish and parrot fish"
       ],
       "time": "Half day",
-      "timings": "Trips run by day from Murudeshwar. Exact slots not confirmed.",
-      "entry": "No entry fee. Packages are about ₹1,499 to ₹4,499 per person (Outlook Traveller). Karnataka Tourism says a dive can cost 'upwards of ₹4,000'.",
+      "timings": "Trips run by day from Murudeshwar. Operators are allowed to run scuba from October to April (Deccan Herald, Dec 2024).",
+      "entry": "No entry fee. Karnataka Tourism: diving about ₹3,500 to ₹4,500 and snorkelling about ₹1,500 to ₹2,000 per person, depending on operator and package.",
       "best": "Oct-May",
       "effort": "Moderate",
-      "fromBlr": "≈500 km (see Murudeshwar Temple)",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈500 km to Murudeshwar plus a boat ride of about 1.5 hr (Karnataka Tourism)",
+      "fromHq": "About 10 nautical miles (≈19 km) from Murudeshwar by sea (Deccan Herald). Karnataka Tourism says 19 km. Mangaluru is ≈157 km from Murudeshwar.",
       "reach": "Book with a scuba operator in Murudeshwar. They provide the boat from the Murudeshwar coast. Not confirmed how long the boat takes.",
       "tips": [
         "Book only with an operator that gives a briefing and checks your gear.",
@@ -720,15 +757,19 @@ KA.add({
       "checkFirst": [
         [
           "Season",
-          "Outlook Traveller says Oct to May and closed in the monsoon. Wikipedia says June to September is popular. Confirm with the operator."
+          "Deccan Herald (1 Dec 2024) says operators may dive for seven months, October to April. Uttara Kannada's disaster management authority banned scuba, boating and water sports from 1 June to 31 Aug 2026 (Asianet, 2 Jun 2026). Outlook Traveller says October to May. Confirm with the operator."
+        ],
+        [
+          "Operators",
+          "Deccan Herald (Dec 2024) says six operators were given in-principle approval after tender, up from three. Book only with a licensed operator."
         ],
         [
           "Prices",
-          "Karnataka Tourism and Outlook Traveller give different price ranges. Confirm before you book."
+          "Karnataka Tourism and Outlook Traveller give different ranges. Confirm before you book."
         ],
         [
           "Navy use",
-          "Wikipedia notes past Navy target practice on the island. Check whether any restrictions apply."
+          "The Navy uses the island for target practice (Deccan Herald). Check for restrictions."
         ]
       ],
       "mapQuery": "Netrani Island, Murudeshwar, Karnataka",
@@ -749,6 +790,18 @@ KA.add({
         [
           "Trawell, Murudeshwar places to visit",
           "https://www.trawell.in/karnataka/murudeshwar/places-to-visit-things-to-do"
+        ],
+        [
+          "Deccan Herald, 1 Dec 2024, 6 new bidders get OK for Netrani scuba diving",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F6-new-bidders-get-ok-for-netrani-scuba-diving-3298737"
+        ],
+        [
+          "Karnataka Tourism, Scuba diving at Netrani Island",
+          "https://karnatakatourism.org/en/experiences/scuba-diving-at-netrani-island/"
+        ],
+        [
+          "Asianet Newsable, 2 Jun 2026, Uttara Kannada bans water sports in monsoon",
+          "https://newsable.asianetnews.com/karnataka-news/uttara-kannada-bans-water-sports-adventure-activities-monsoon-season-articleshow-2zxiurg"
         ]
       ]
     },
@@ -1014,7 +1067,7 @@ KA.add({
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "≈8 km from Karwar bus stand (Trawell)",
+      "fromHq": "≈6 km from Karwar railway station. Reach by a boat across the Kali river or by road (Karnataka Tourism). Dabolim airport ≈90 km.",
       "reach": "By car or auto from Karwar.",
       "tips": [
         "Take water and snacks. Not confirmed whether shops are open.",
@@ -1040,6 +1093,10 @@ KA.add({
         [
           "Uttara Kannada district website, Tourist places",
           "https://uttarakannada.nic.in/en/tourist-places/"
+        ],
+        [
+          "Karnataka Tourism, Devbagh Beach",
+          "https://karnatakatourism.org/en/attractions/devbagh-beach-karwar/"
         ]
       ]
     },
@@ -1068,7 +1125,7 @@ KA.add({
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "≈10 km from Karwar bus stand (Trawell)",
+      "fromHq": "≈10 km from Karwar railway station (Karnataka Tourism). Dabolim airport ≈90 km.",
       "reach": "By car or auto from Karwar.",
       "tips": [
         "Take water. Not confirmed whether shops are open.",
@@ -1094,6 +1151,10 @@ KA.add({
         [
           "Uttara Kannada district website, Tourist places",
           "https://uttarakannada.nic.in/en/tourist-places/"
+        ],
+        [
+          "Karnataka Tourism, Majali Beach",
+          "https://karnatakatourism.org/en/attractions/majali-beach-karwar/"
         ]
       ]
     },
@@ -1120,11 +1181,11 @@ KA.add({
         "Nature camp stay at Kulgi"
       ],
       "time": "Half day to 2 days",
-      "timings": "6 am to 6 pm (Wikipedia). Some Anshi roads are closed to vehicles 6 pm to 6 am.",
-      "entry": "Not confirmed. Fees and permits not listed in the sources I opened.",
+      "timings": "Jungle safari twice a day, 6 am to 8 am and 4 pm to 6 pm, reporting at Phansoli 15 minutes early (Karnataka Tourism). Wikipedia says 6 am to 6 pm.",
+      "entry": "Safari fee ₹450 per person (Karnataka Tourism). Booking phone listed there: 08284 23158.",
       "best": "Oct-May",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. Karnataka Tourism gives Lalguli Falls, 35 km from Dandeli, as 439 km from Bengaluru.",
       "fromHq": "≈104 km from Karwar (Dandeli)",
       "reach": "Dandeli is the nearest town. It has daily buses to Dharwad, Hubballi, Belagavi and Bengaluru (Wikipedia, Anshi page).",
       "tips": [
@@ -1135,7 +1196,7 @@ KA.add({
       "checkFirst": [
         [
           "Entry and booking",
-          "Fees, permits and booking channels are not confirmed in the sources I opened."
+          "Karnataka Tourism lists the safari fee and phone number but the page is undated. Confirm the fee and booking channel with the forest office."
         ],
         [
           "Area",
@@ -1156,6 +1217,10 @@ KA.add({
         [
           "Wikipedia, Dandeli",
           "https://en.wikipedia.org/wiki/Dandeli"
+        ],
+        [
+          "Karnataka Tourism, Kali Tiger Reserve",
+          "https://karnatakatourism.org/en/attractions/kali-tiger-reserve/"
         ]
       ]
     },
@@ -1416,8 +1481,8 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Jan",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed. ≈30 to 36 km from Sirsi",
+      "fromBlr": "≈440 km (Karnataka Tourism)",
+      "fromHq": "≈260 km from Mangaluru; Heggarane village 5 km; Sirsi ≈35 km; a motorable road reaches within 1 km (Karnataka Tourism)",
       "reach": "By road from Sirsi or Siddapur to Heggarne, then a walk. Not confirmed where buses stop.",
       "tips": [
         "Do not go in heavy rain or on the trek during the monsoon. Not confirmed if it is open then.",
@@ -1448,6 +1513,10 @@ KA.add({
         [
           "Trawell, Sirsi places to visit",
           "https://trawell.in/karnataka/sirsi/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Unchalli Falls",
+          "https://karnatakatourism.org/en/attractions/unchalli-falls/"
         ]
       ]
     },
@@ -1475,8 +1544,8 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Jul-Dec",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈452 km (Karnataka Tourism)",
+      "fromHq": "≈90 km from Karwar; ≈27 km from Yellapur (Karnataka Tourism)",
       "reach": "By road from Yellapur. Not confirmed how far you walk.",
       "tips": [
         "Do not go in heavy rain.",
@@ -1506,6 +1575,10 @@ KA.add({
         [
           "Wikipedia, Yellapur",
           "https://en.wikipedia.org/wiki/Yellapur,_Karnataka"
+        ],
+        [
+          "Karnataka Tourism, Sathodi Falls",
+          "https://karnatakatourism.org/en/attractions/sathodi-falls/"
         ]
       ]
     },
@@ -1598,7 +1671,8 @@ KA.add({
       "reach": "By road from Sirsi. Not confirmed where the walk starts.",
       "tips": [
         "Ask in Sirsi about the path and conditions before you go.",
-        "Do not go in heavy rain."
+        "Do not go in heavy rain.",
+        "Karnataka Tourism: about 200 ft high, fed by tributaries of the Aghanashini river, in forest near Sirsi."
       ],
       "checkFirst": [
         [
@@ -1624,6 +1698,10 @@ KA.add({
         [
           "Uttara Kannada district website, Tourist places",
           "https://uttarakannada.nic.in/en/tourist-places/"
+        ],
+        [
+          "Karnataka Tourism, Benne Hole Falls",
+          "https://karnatakatourism.org/en/attractions/benne-hole-falls/"
         ]
       ]
     },
@@ -1651,11 +1729,12 @@ KA.add({
       "best": "Oct-Jan",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed. ≈64 km from Sirsi (Trawell)",
+      "fromHq": "≈20 km from Siddapur and ≈55 km from Sirsi (Karnataka Tourism)",
       "reach": "By road from Sirsi. Not confirmed.",
       "tips": [
         "Ask locally about the road and any forest rules.",
-        "Do not go in heavy rain."
+        "Do not go in heavy rain.",
+        "The walk is about 1.5 km downhill through forest to the base. It is hard in the rain (Karnataka Tourism)."
       ],
       "checkFirst": [
         [
@@ -1677,6 +1756,10 @@ KA.add({
         [
           "Wikipedia, Uttara Kannada",
           "https://en.wikipedia.org/wiki/Uttara_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Burude Falls",
+          "https://karnatakatourism.org/en/experiences/burude-falls-experience/"
         ]
       ]
     },
@@ -1699,12 +1782,12 @@ KA.add({
         "Stepped waterfall in forest"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "8 am to 7 pm (Karnataka Tourism). Best October to December. Slippery and landslide-prone in the monsoon.",
       "entry": "Not confirmed",
       "best": "Oct-Dec",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed. ≈13 km from Yellapur",
+      "fromBlr": "≈439 km (Karnataka Tourism)",
+      "fromHq": "≈114 km from Karwar; ≈35 km from Dandeli; ≈17 km from Yellapur (Karnataka Tourism)",
       "reach": "By road from Yellapur. Not confirmed.",
       "tips": [
         "Do not go in summer, the falls are dry.",
@@ -1730,6 +1813,10 @@ KA.add({
         [
           "Wikipedia, Yellapur",
           "https://en.wikipedia.org/wiki/Yellapur,_Karnataka"
+        ],
+        [
+          "Karnataka Tourism, Lalguli Falls",
+          "https://karnatakatourism.org/en/attractions/lalguli-falls/"
         ]
       ]
     },
@@ -1989,17 +2076,18 @@ KA.add({
         "Short stop on NH 66"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm (Karnataka Tourism)",
+      "entry": "Free; donations accepted for maintenance (Karnataka Tourism)",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "≈32 km from Karwar (Wikipedia)",
+      "fromHq": "≈22 km from Gokarna; nearest railway station Kumta, 12 km (Karnataka Tourism)",
       "reach": "About 0.5 km from NH 66, 8 km north of Kumta. Not confirmed where buses stop.",
       "tips": [
         "Watch your step. Parts are ruined and overgrown.",
         "Midday is hot. Go in the morning.",
-        "Not confirmed whether guides or toilets are available."
+        "Not confirmed whether guides or toilets are available.",
+        "Paths are slippery. Walk with care (Karnataka Tourism)."
       ],
       "checkFirst": [
         [
@@ -2029,6 +2117,10 @@ KA.add({
         [
           "Trawell, Gokarna places to visit",
           "https://trawell.in/karnataka/gokarna/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Mirjan Fort",
+          "https://karnatakatourism.org/en/attractions/mirjan-fort/"
         ]
       ]
     },
@@ -2467,12 +2559,12 @@ KA.add({
         "Forest edge"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "6 am to 6 pm, all days (Karnataka Tourism)",
       "entry": "Not confirmed",
       "best": "Nov-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed. ≈15 km from Mundgod",
+      "fromHq": "≈75 km from Dandeli; Banavasi 70 km (Karnataka Tourism)",
       "reach": "By road from Mundgod.",
       "tips": [
         "Go early morning.",
@@ -2499,6 +2591,10 @@ KA.add({
         [
           "Uttara Kannada district website, Tourist places",
           "https://uttarakannada.nic.in/en/tourist-places/"
+        ],
+        [
+          "Karnataka Tourism, Attiveri Bird Sanctuary",
+          "https://karnatakatourism.org/en/attractions/attiveri-bird-sanctuary/"
         ]
       ]
     },
@@ -2561,6 +2657,115 @@ KA.add({
           "https://uttarakannada.nic.in/en/tourist-places/"
         ]
       ]
+    },
+    {
+      "id": "kadra-dam",
+      "name": "Kadra Dam",
+      "cat": "water",
+      "tags": [
+        "dam",
+        "kali river",
+        "park"
+      ],
+      "area": "Kadra, near Karwar",
+      "tagline": "A 40.5 m dam on the Kali river with a small park. It supplies cooling water to the Kaiga power station.",
+      "about": [
+        "Wikipedia says Kadra Dam is on the Kali river in Uttara Kannada, opened in 1997, and is 40.5 m high. It supplies cooling water to the Kaiga Atomic Power Station.",
+        "Trawell lists a park with fountains and cascades, a rose garden and a Vedic garden at the dam. It says the dam is open 8 am to 5 pm with a ₹10 ticket, and gives 47 km in one place and 41 km in another for the distance from Karwar. Plan about a half day with travel."
+      ],
+      "highlights": [
+        "Dam and reservoir views",
+        "Park with rose and Vedic gardens",
+        "Kali river valley"
+      ],
+      "time": "1-2 hrs",
+      "timings": "8 am to 5 pm (Trawell). Not confirmed by an official source.",
+      "entry": "₹10 per person (Trawell). Not confirmed for 2026.",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "fromHq": "≈41 to 47 km from Karwar (Trawell gives both figures)",
+      "reach": "By road from Karwar by bus or cab. Allow about half a day for the round trip.",
+      "tips": [
+        "Ask locally whether the park is open. Security rules apply near the Kaiga plant area.",
+        "Carry water. Food options are limited.",
+        "Avoid the monsoon (heavy rain June to September, Trawell)."
+      ],
+      "checkFirst": [
+        [
+          "Timings, fee and distance",
+          "Trawell is the only source for these. It gives two distances from Karwar (41 and 47 km). Confirm locally."
+        ]
+      ],
+      "mapQuery": "Kadra Dam, Karwar, Uttara Kannada",
+      "sources": [
+        [
+          "Wikipedia, Kadra Dam",
+          "https://en.wikipedia.org/wiki/Kadra_Dam"
+        ],
+        [
+          "Trawell, Kadra Dam",
+          "https://www.trawell.in/karnataka/karwar/kadra-dam"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "dhareshwar-temple-and-beach",
+      "name": "Dhareshwar (temple and beach)",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "beach",
+        "kumta",
+        "shiva"
+      ],
+      "area": "Dhareshwar, Kumta taluk",
+      "tagline": "A coastal village between Kumta and Honnavar with a Shiva temple linked to the Atmalinga legend and a small quiet beach.",
+      "about": [
+        "Kamat's Potpourri says Dhareshwar lies between Honavar and Kumta. It has a well-known temple linked to the Ravana and Atmalinga story and a small beach on the Arabian Sea. Holidify says the Mahadev temple is about 8 km south-east of Kumta, about 800 years old, with four inscribed tablets and five sacred pools.",
+        "NativePlanet says Dhareshwar Beach is about 5 km from Kumta. The two sites give different distances, so ask locally. Holidify says a fair is held each mid-January."
+      ],
+      "highlights": [
+        "Dhareshwara Mahadev temple",
+        "Small beach",
+        "Mid-January fair"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed. Gokarna is ≈483 km (Wikipedia) and Kumta is on the way.",
+      "fromHq": "≈5 km (NativePlanet, beach) to ≈8 km (Holidify, temple) from Kumta",
+      "reach": "By road from Kumta on the NH 66 coast route. Kumta has the nearest railway station.",
+      "tips": [
+        "Dress modestly at the temple.",
+        "Swimming advice for this beach was not found. Treat the sea with care.",
+        "Fits well between Gokarna and Murudeshwar."
+      ],
+      "checkFirst": [
+        [
+          "Distances and timings",
+          "Sources differ on distance (5 km to the beach, 8 km to the temple). No timings found."
+        ]
+      ],
+      "mapQuery": "Dhareshwar Temple, Kumta",
+      "sources": [
+        [
+          "Kamat's Potpourri, Town of Dhareshwar",
+          "https://kamat.com/indica/hometown/dhareshwar.htm"
+        ],
+        [
+          "Holidify, Dhareshwar sightseeing",
+          "https://www.holidify.com/places/kumta/dhareswar-sightseeing-5115.html"
+        ],
+        [
+          "NativePlanet, Dhareshwar Beach",
+          "https://www.nativeplanet.com/kumta/attractions/dhareshwar-beach/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

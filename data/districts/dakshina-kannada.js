@@ -4,7 +4,7 @@ KA.add({
   "kannada": "ದಕ್ಷಿಣ ಕನ್ನಡ",
   "hq": "Mangaluru",
   "region": "Coast",
-  "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+  "fromBlr": "≈350 km by road to Mangaluru (Karnataka Tourism). Dharmasthala ≈300-310 km and Kukke Subramanya ≈280 km on the Shiradi/Sakleshpur side.",
   "intro": [
     "Dakshina Kannada is a coastal district with Mangaluru as its headquarters. Wikipedia lists nine taluks: Mangaluru, Puttur, Sullia, Bantwal, Belthangady, Kadaba, Ullala, Mulki and Moodabidri. It has beaches, big temples such as Dharmasthala and Kukke Subramanya, Jain basadis at Moodbidri, and Western Ghats treks and waterfalls near Belthangady.",
     "Most city sights are close to each other. Temples, beaches and the Pilikula park fit a day or two in Mangaluru. Dharmasthala, Moodbidri, Venur, Shishila and Gadaikallu make a day trip east. Wikivoyage warns that most beaches here have deep shorelines and strong currents, so swimming is not advised.",
@@ -34,29 +34,29 @@ KA.add({
   "verified": "15 Dec 2026",
   "sources": [
     [
-      "Wikipedia, Dakshina Kannada district",
-      "https://en.wikipedia.org/wiki/Dakshina_Kannada_district"
+      "Karnataka Tourism, Panambur Beach (gives Mangaluru as 350 km from Bengaluru)",
+      "https://karnatakatourism.org/en/attractions/panambur-beach/"
     ],
     [
-      "Karnataka Tourism, Dakshina Kannada",
-      "https://karnatakatourism.org/destinations/dakshina-kannada"
+      "Karnataka Tourism, Kukke Subramanya Temple (280 km from Bengaluru)",
+      "https://karnatakatourism.org/en/attractions/kukke-subramanya-temple/"
     ],
     [
-      "Wikivoyage, Dakshina Kannada",
-      "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
-    ],
-    [
-      "Wikipedia, Tourist attractions in Mangalore",
-      "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mangalore"
+      "Deccan Herald, 20 May 2025, lifeguards at Dakshina Kannada and Udupi beaches",
+      "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
     ]
   ],
   "places": [
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈300-310 km (Karnataka Tourism gives 300 km in one place and 310 km by car in another)",
       "checkFirst": [
         [
-          "Darshan timings, museum and car museum hours and fees",
-          "None of the pages opened gave these. Confirm at the temple office."
+          "Darshan timings",
+          "Gokshetra lists 6:30 am to 2 pm and 5 pm to 8:30 pm but also says gates open from 4 am. Temple trust timings were not reachable. Confirm locally."
+        ],
+        [
+          "Museum and car museum hours and fees",
+          "Not found in sources opened."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -82,17 +82,17 @@ KA.add({
         "Vintage car collection"
       ],
       "time": "3-4 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed. Temple darshan is not listed as ticketed in the sources used.",
+      "timings": "About 6:30 am to 2 pm and 5 pm to 8:30 pm (Gokshetra). The same page also says gates open from about 4 am, so confirm locally.",
+      "entry": "Free. Karnataka Tourism lists no entry or camera fee. Free meals (annadana) are served; times not confirmed.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromHq": "≈75 km east of Mangaluru (Wikipedia)",
       "reach": "By road from Mangaluru (about 75 km east, per Wikipedia). KSRTC and private buses run to Dharmasthala. Nearest airport is Mangaluru and nearest big railway station is Mangaluru. Buses from Dharmasthala and Uppinangady also serve Shishila.",
       "tips": [
-        "Temples in coastal Karnataka usually expect modest clothing. Confirm any dress rule at the gate.",
+        "Dress code: men wear a dhoti or pants and remove the shirt inside the sanctum, women wear a saree or salwar kameez (Gokshetra). Check at the gate.",
         "Weekends and festival days are crowded, so start early.",
         "Combine with Shishila and Ujire in one day if you have a vehicle.",
-        "Check darshan and museum hours locally, as they were not confirmed."
+        "Karnataka Tourism says Mangaluru airport is 65 to 82 km away (two figures on its page)."
       ],
       "mapQuery": "Sri Manjunatha Temple, Dharmasthala, Karnataka",
       "sources": [
@@ -107,15 +107,23 @@ KA.add({
         [
           "Wikipedia, Dakshina Kannada district",
           "https://en.wikipedia.org/wiki/Dakshina_Kannada_district"
+        ],
+        [
+          "Karnataka Tourism, Sri Manjunatha Temple Dharmasthala",
+          "https://karnatakatourism.org/en/attractions/sri-manjunatha-temple-dharmasthala/"
+        ],
+        [
+          "Gokshetra, Dharmasthala temple timings",
+          "https://gokshetra.com/dharmasthala-manjunatha-temple-timings-open-closing-schedule"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈280 km (Karnataka Tourism)",
       "checkFirst": [
         [
-          "Timings, seva fees, distance from Mangaluru",
-          "Not given on the pages opened."
+          "Darshan timings and seva prices",
+          "YatraDham quotes 6:30 am to 1:30 pm and 3:30 pm to 9 pm from the state portal. The temple's own page could not be opened. Confirm at the counter."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -140,16 +148,17 @@ KA.add({
         "Starting point for the Kumara Parvatha trek"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "About 6:30 am to 1:30 pm and 3:30 pm to 9 pm (YatraDham, citing the Karnataka government temple portal). Can change on festival days.",
+      "entry": "Free to enter. Ashlesha Bali seva is ₹400 (YatraDham price list). Free meals are served at midday and evening.",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromHq": "Not confirmed. Wikipedia says daily trains run to Bengaluru via Subrahmanya Road station.",
+      "fromHq": "≈105 km from Mangaluru airport (Karnataka Tourism). Subramanya Road railway station is ≈12 km away.",
       "reach": "Subrahmanya Road railway station is listed by Wikipedia, with daily trains to Bengaluru via Hassan. Road access from Mangaluru and from Sakleshpura side (the Bisle ghat route).",
       "tips": [
-        "Festival days such as Champa Shashti and Nagara Panchami are very crowded. Dates not confirmed here.",
-        "Confirm ritual (seva) booking rules with the temple.",
-        "Plan the Kumara Parvatha trek separately and book online."
+        "Dress code: men wear a dhoti and remove the shirt and vest, women wear a saree or salwar suit. Avoid shorts and short clothing (YatraDham).",
+        "Festival days such as Champa Shashti and Nagara Panchami are very crowded.",
+        "Ashlesha Bali and Sarpa Dosha rituals can be booked online (Karnataka Tourism).",
+        "The Kumara Parvatha trek starts from here. Book it online first (see that place)."
       ],
       "mapQuery": "Kukke Subramanya Temple, Subramanya, Karnataka",
       "sources": [
@@ -164,6 +173,14 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Kukke Subramanya Temple",
+          "https://karnatakatourism.org/en/attractions/kukke-subramanya-temple/"
+        ],
+        [
+          "YatraDham, Kukke Subramanya darshan and pooja timing",
+          "https://blog.yatradham.org/kukke-subramanya-temple-darshan-pooja-timing/"
         ]
       ]
     },
@@ -227,7 +244,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Timings, tickets, closed day",
@@ -258,11 +275,11 @@ KA.add({
         "Artisan Village with an old Tulunadu house"
       ],
       "time": "Half to full day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed. Zoo, science centre, planetarium and boating are likely to charge separately.",
+      "timings": "10 am to 5 pm, closed on Mondays (Karnataka Tourism, for the heritage village). Zoo and science centre hours may differ.",
+      "entry": "Heritage village: ₹50 adults, ₹20 children 3 to 10 years (Karnataka Tourism). Zoo and other parts are ticketed separately; fees not confirmed.",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "≈12 km from the city centre (Wikipedia, Tourist attractions in Mangalore)",
+      "fromHq": "≈10 km from Mangaluru (Karnataka Tourism)",
       "reach": "By road from Mangaluru, about 12 km and 15 minutes by car. City buses and autos are available (frequency not confirmed).",
       "tips": [
         "Wear comfortable shoes. The park is large.",
@@ -282,11 +299,15 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Pilikula Nisargadhama",
+          "https://karnatakatourism.org/en/attractions/pilikula-village-nisargadham/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Water sports season and prices",
@@ -316,16 +337,18 @@ KA.add({
         "Kite festival (date not confirmed)"
       ],
       "time": "1-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "8 am to 7 pm for day visitors (Karnataka Tourism)",
       "entry": "Free to enter. Parking is charged (amount not confirmed). Water sports are paid.",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromHq": "≈10 km north of the city centre (Wikipedia)",
+      "fromHq": "≈9 km from Mangaluru city (Karnataka Tourism)",
       "reach": "By road from Mangaluru, about 10 km. City buses and autos run here (route numbers not confirmed).",
       "tips": [
         "Swim only in the lifeguard-marked area and never in the monsoon.",
         "Do not walk on the breakwater rocks.",
-        "Most beaches here have strong currents (Wikivoyage warns against swimming)."
+        "Most beaches here have strong currents (Wikivoyage warns against swimming).",
+        "Trained lifeguards were posted at Panambur in 2025 (Deccan Herald). Home guards are also posted from June to September.",
+        "During the 2026 monsoon the district barred water sports, boating and jet skiing and issued a high alert for Panambur, Tannirbhavi and Someshwara (News Karnataka, 18 Jun 2026)."
       ],
       "mapQuery": "Panambur Beach, Mangaluru",
       "sources": [
@@ -340,11 +363,19 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Panambur Beach",
+          "https://karnatakatourism.org/en/attractions/panambur-beach/"
+        ],
+        [
+          "Deccan Herald, 20 May 2025, lifeguards at beaches",
+          "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Darshan timings",
@@ -377,7 +408,7 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "In Mangaluru city (Kadri)",
+      "fromHq": "≈5 km from central Mangaluru (Karnataka Tourism)",
       "reach": "City bus or auto within Mangaluru. Mangaluru Central station is the nearest main station (distance not confirmed).",
       "tips": [
         "Remove footwear and dress modestly.",
@@ -397,6 +428,10 @@ KA.add({
         [
           "Wikipedia, Dakshina Kannada district",
           "https://en.wikipedia.org/wiki/Dakshina_Kannada_district"
+        ],
+        [
+          "Karnataka Tourism, Kadri Manjunatha Temple",
+          "https://karnatakatourism.org/en/attractions/kadri-manjunatha-temple/"
         ]
       ]
     },
@@ -508,7 +543,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Year built",
@@ -537,8 +572,8 @@ KA.add({
         "Moscheni's wall and ceiling paintings"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9:30 am to 1 pm and 3 pm to 5:30 pm, all days (Karnataka Tourism)",
+      "entry": "Not confirmed. No fee is mentioned by Karnataka Tourism.",
       "best": "Year round",
       "effort": "Easy",
       "fromHq": "In the city centre",
@@ -556,15 +591,19 @@ KA.add({
         [
           "Wikipedia, Tourist attractions in Mangalore",
           "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mangalore"
+        ],
+        [
+          "Karnataka Tourism, St Aloysius Chapel",
+          "https://karnatakatourism.org/en/attractions/st-aloysius-chapel/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
-          "Timings",
-          "Not confirmed."
+          "Visiting hours",
+          "Karnataka Tourism lists mass times: weekdays 6 am, 7 am, 6 pm (Konkani); Saturday 4 pm and 5 pm; Sunday 6, 7, 8:15 (English), 9:30 am and 5 pm. General visiting hours are not confirmed."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -603,6 +642,10 @@ KA.add({
         [
           "Wikipedia, Dakshina Kannada district",
           "https://en.wikipedia.org/wiki/Dakshina_Kannada_district"
+        ],
+        [
+          "Karnataka Tourism, Milagres Church",
+          "https://karnatakatourism.org/en/attractions/milagres-church/"
         ]
       ]
     },
@@ -657,7 +700,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Tree park fee and hours",
@@ -689,12 +732,14 @@ KA.add({
       "entry": "Beach free. Tree park ₹20 per person (blog, not confirmed).",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "Not confirmed. The airport is about 9 km away (Karnataka Tourism).",
+      "fromHq": "About 9 km from Mangaluru airport (Karnataka Tourism). A ferry links the beach with Sultan Battery.",
       "reach": "By road, or by ferry across the Gurupura river from Sultan Battery. Ferry frequency and fare are not confirmed.",
       "tips": [
         "Swim only with the lifeguards on duty.",
         "Facilities are basic. Carry water.",
-        "Quieter on weekdays."
+        "Quieter on weekdays.",
+        "Lifeguards are on duty in the day (Karnataka Tourism). The 2025 Deccan Herald report says the Blue Flag stretch and main beach have lifeguards.",
+        "Water sports and the floating bridge were suspended through the 2026 monsoon (News Karnataka, 18 Jun 2026)."
       ],
       "mapQuery": "Tannirbhavi Beach, Mangaluru",
       "sources": [
@@ -709,11 +754,19 @@ KA.add({
         [
           "eNidhi, Tannirubhavi Tree Park",
           "https://www.enidhi.net/2021/01/tannirubhavi-tree-park-mangaluru.html?m=0"
+        ],
+        [
+          "Karnataka Tourism, Tannirbhavi Beach",
+          "https://karnatakatourism.org/en/attractions/tannirbhavi-beach/"
+        ],
+        [
+          "Deccan Herald, 20 May 2025, lifeguards at beaches",
+          "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Safety and access",
@@ -744,12 +797,13 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "Ullal is joined to Mangaluru city (Wikipedia). Distance not confirmed.",
+      "fromHq": "≈5 km from Ullal; Mangaluru Central station ≈15 km (Karnataka Tourism)",
       "reach": "City buses and autos from Mangaluru to Ullal.",
       "tips": [
         "Do not swim here.",
         "The rocks are slippery.",
-        "Dress modestly if visiting the temple."
+        "Dress modestly if visiting the temple.",
+        "Karnataka Tourism says the sea here has strong currents and is better for photographs than swimming. Home guards are posted from June to September (Deccan Herald)."
       ],
       "mapQuery": "Someshwara Beach, Ullal, Mangaluru",
       "sources": [
@@ -764,11 +818,15 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Someshwara Beach",
+          "https://karnatakatourism.org/en/attractions/someshwara-beach/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Facilities, safety, timings",
@@ -799,11 +857,12 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "North of Mangaluru. Distance not confirmed.",
+      "fromHq": "≈23 km north of Mangaluru city centre (Karnataka Tourism)",
       "reach": "City bus 2 or 2A from State Bank bus stand, or non-express bus to Mukka and then an auto (Wikipedia).",
       "tips": [
         "Currents at river mouths can be strong. Do not swim without local advice.",
-        "Facilities are not confirmed."
+        "Facilities are not confirmed.",
+        "Lifeguards were deployed at Sasihithlu in 2025 (Deccan Herald)."
       ],
       "mapQuery": "Sasihithlu Beach, Mangaluru",
       "sources": [
@@ -818,11 +877,19 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Sasihithlu Beach",
+          "https://karnatakatourism.org/en/attractions/sasihithlu-beach-mangaluru/"
+        ],
+        [
+          "Deccan Herald, 20 May 2025, lifeguards at beaches",
+          "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism)",
       "checkFirst": [
         [
           "Lighthouse visiting",
@@ -851,11 +918,12 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "North of Mangaluru. Distance not confirmed.",
+      "fromHq": "≈25 km from Mangaluru airport; Surathkal station ≈5 km (Karnataka Tourism)",
       "reach": "Surathkal railway station, buses on NH 66.",
       "tips": [
         "Do not swim. Wikivoyage warns about strong currents on these beaches.",
-        "Confirm whether the lighthouse is open to visitors."
+        "Confirm whether the lighthouse is open to visitors.",
+        "Lighthouse visits are usually 4 pm to 5 pm only (Karnataka Tourism). Check before climbing."
       ],
       "mapQuery": "Surathkal Beach, Mangaluru",
       "sources": [
@@ -870,6 +938,10 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Surathkal Beach",
+          "https://karnatakatourism.org/en/attractions/surathkal-beach-mangaluru/"
         ]
       ]
     },
@@ -1131,7 +1203,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈312 km to Nadu, the village 4 km from the fort (Karnataka Tourism)",
       "checkFirst": [
         [
           "Elevation",
@@ -1166,7 +1238,7 @@ KA.add({
       "entry": "₹40 per person (Karnataka.com, not confirmed elsewhere)",
       "best": "Dec-May (Karnataka.com)",
       "effort": "Moderate",
-      "fromHq": "≈65 km from Mangaluru (Wikipedia)",
+      "fromHq": "Nadu is ≈64 km from Mangaluru; the nearest rail station is Kabaka, Puttur (≈44 km) (Karnataka Tourism)",
       "reach": "Belthangady is about 65 km from Mangaluru. Buses go on to Manjotti where the trek begins, per Karnataka.com.",
       "tips": [
         "Carry water and food. None on top.",
@@ -1186,19 +1258,27 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Jamalabad Fort",
+          "https://karnatakatourism.org/en/attractions/jamalabad-fort/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Mangaluru is commonly quoted at about 350 km by road; add the local distance",
+      "fromBlr": "≈280 km to Kukke Subramanya (Karnataka Tourism)",
       "checkFirst": [
         [
-          "2026 rules, quota, fee and booking portal",
-          "One news report (Asianet, 13 Mar 2026). Karnataka Tourism says easy to medium and two days, which is older. Check Aranya Vihaara or the forest office."
+          "2026 rules, quota and fee",
+          "Asianet (13 Mar 2026) says a cap of 150 trekkers a day, online booking only, 5:30 am start and no overnight stay. Deccan Herald (Oct 2024) said 300 a day when the portal launched. Check the Aranya Vihaara site for the current cap and fee."
         ],
         [
           "Season closures",
-          "Asianet gives no exact months. Wikipedia says closed June to September."
+          "Asianet says closed in the monsoon and in summer for fire risk, with no exact dates. Wikipedia says June to September."
+        ],
+        [
+          "Refund rule",
+          "Deccan Herald (Oct 2024): 100% refund if cancelled 7 days before, 50% for 7 to 2 days, none after."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -1222,10 +1302,10 @@ KA.add({
       ],
       "time": "Full day",
       "timings": "Start 5:30 am (Asianet, Mar 2026); entry not allowed after 10 am per an MLA quoted there",
-      "entry": "Not confirmed. The booking site and fee were not stated in the pages opened.",
+      "entry": "Paid online ticket on the forest department site aranyavihaara.karnataka.gov.in; the 2026 fee was not stated in news reports. Up to 10 tickets per booking (Deccan Herald, Oct 2024).",
       "best": "Nov-Feb (Wikipedia)",
       "effort": "Hard",
-      "fromHq": "Trailhead at Kukke Subramanya. Distance from Mangaluru not confirmed.",
+      "fromHq": "≈105 km from Mangaluru airport. Subramanya Road station ≈12 km (Karnataka Tourism).",
       "reach": "Reach Kukke Subramanya by road or by train to Subrahmanya Road, then the forest check post near Battara Mane.",
       "tips": [
         "Book online before you travel. Walk-ups are not allowed.",
@@ -1246,6 +1326,14 @@ KA.add({
         [
           "Karnataka Tourism, Kumara Parvatha",
           "https://karnatakatourism.org/en/attractions/kumara-parvatha"
+        ],
+        [
+          "Deccan Herald, 3 Oct 2024, trekking resumes with online booking",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Ftrekking-resumes-in-karnataka-with-strict-rules-against-plastic-pollution-3218192"
+        ],
+        [
+          "Karnataka Tourism, Kumara Parvatha",
+          "https://karnatakatourism.org/en/attractions/kumara-parvatha/"
         ]
       ]
     },
@@ -1280,17 +1368,19 @@ KA.add({
         "The falls",
         "Forest trek"
       ],
-      "time": "Full day (7-8 hrs trek)",
+      "time": "7-8 hrs return",
       "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Karnataka Tourism says it can only be reached by trekking (Ballalarayana Durga route). Forest permission may apply.",
       "best": "Sep-Feb (Karnataka Tourism)",
       "effort": "Hard",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈78 km from Mangaluru and ≈57 km from Belthangady (Karnataka Tourism)",
       "reach": "By road to Ujire, then about 25 km to Kadirudyavara, then on foot (Wikipedia).",
       "tips": [
         "Get forest permission first.",
         "Go with an authorised guide.",
-        "Leeches and slush in monsoon."
+        "Leeches and slush in monsoon.",
+        "Karnataka Tourism: a moderate 6-7 km trek, about 7-8 hours return, with about 2 hours to Ballalarayana Durga fort first.",
+        "Dakshina Kannada barred trekking and water activities in the monsoon in earlier years (Udayavani, South First). Check for a current ban before going."
       ],
       "mapQuery": "Bandaje Falls, Belthangady",
       "sources": [
@@ -1305,6 +1395,10 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "Karnataka Tourism, Bandaje Falls",
+          "https://karnatakatourism.org/en/attractions/bandaje-falls/"
         ]
       ]
     },
@@ -1405,6 +1499,167 @@ KA.add({
           "https://en.wikipedia.org/wiki/Dakshina_Kannada_district"
         ]
       ]
+    },
+    {
+      "id": "ullal-sayyid-madani-dargah",
+      "name": "Ullal Sayyid Madani Dargah",
+      "cat": "worship",
+      "tags": [
+        "dargah",
+        "urs",
+        "ullal"
+      ],
+      "area": "Ullal, Mangaluru",
+      "tagline": "A well-known dargah on the Ullal coast that draws pilgrims of all faiths, famous for its Urs festival.",
+      "about": [
+        "Deccan Herald describes the Saint Sayyid Mohammed Shareeful Madani Dargah as standing on the coast of Ullal and known widely for its Uroos (Urs). The dargah is the shrine of a Sufi saint and visitors of all faiths come to pray.",
+        "The Urs is held at intervals of years, with a quinquennial Urs reported by Coastal Digest. The dargah is close to Ullal beach, so it fits a short trip with Someshwara Beach."
+      ],
+      "highlights": [
+        "The dargah and mosque complex",
+        "Urs festival",
+        "Ullal beach nearby"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈350 km to Mangaluru (Karnataka Tourism). Ullal is a few km further south.",
+      "fromHq": "Ullal is joined to Mangaluru city (Wikipedia). Exact distance not confirmed.",
+      "reach": "City buses and autos run from Mangaluru to Ullal. Ullal has a railway station on the Mangaluru line.",
+      "tips": [
+        "Dress modestly and cover your head if asked.",
+        "The Urs brings very large crowds. Dates change, so check locally.",
+        "Photography rules inside are not confirmed. Ask before taking photos."
+      ],
+      "checkFirst": [
+        [
+          "Timings and Urs dates",
+          "Not found in sources opened. Check locally."
+        ]
+      ],
+      "mapQuery": "Ullal Dargah, Ullal, Mangaluru",
+      "sources": [
+        [
+          "Deccan Herald, A divine corner by the beach (2012)",
+          "https://www.deccanherald.com/archives/a-divine-corner-beach-2334796"
+        ],
+        [
+          "Coastal Digest, 20th quinquennial Urs begins at Ullal Dargah",
+          "https://www.coastaldigest.com/20th-quinquennial-urs-begins-ullal-dargah-renovated-masjid-inaugurated"
+        ],
+        [
+          "Karnataka Tourism, Ullal Beach",
+          "https://karnatakatourism.org/tour-item/ullal-beach/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "sowthadka-mahaganapathi-temple",
+      "name": "Sowthadka Mahaganapathi Temple",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "ganesha",
+        "open-air idol"
+      ],
+      "area": "Sowthadka, Belthangady taluk",
+      "tagline": "A Ganesha temple where the idol stands in the open, with no roof, between Dharmasthala and Nelyadi.",
+      "about": [
+        "TravelTriangle describes the Sowthadka Shri Mahaganapati Temple as sitting between Dharmasthala and Nelyadi. The idol is installed in the open with no roof over it, on a large stone beneath a sacred tree.",
+        "The same page says the temple is open from 6:30 am to 7:30 pm every day, with pujas at 7:15 am, 12:15 pm and 7 pm. Seva tickets and prasada are sold at a counter in the complex."
+      ],
+      "highlights": [
+        "Open-air Ganesha idol",
+        "Bells tied with red thread by devotees",
+        "Combine with Dharmasthala"
+      ],
+      "time": "1 hr",
+      "timings": "6:30 am to 7:30 pm daily (TravelTriangle). Pujas at 7:15 am, 12:15 pm and 7 pm.",
+      "entry": "Free. Paid sevas at the counter.",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed. It lies on the Dharmasthala side (Dharmasthala is ≈300-310 km from Bengaluru).",
+      "fromHq": "≈69 km from Mangaluru railway station and ≈77.5 km from Mangaluru airport (TravelTriangle)",
+      "reach": "By road on the Mangaluru to Dharmasthala route. Buses and taxis from Mangaluru or Dharmasthala.",
+      "tips": [
+        "Dress code was not confirmed. Wear modest clothes.",
+        "Weekends and festival days are busy.",
+        "Pair it with Dharmasthala and Kukke Subramanya in a loop."
+      ],
+      "checkFirst": [
+        [
+          "Timings",
+          "From one travel blog (TravelTriangle). The temple's own site was not opened."
+        ]
+      ],
+      "mapQuery": "Sowthadka Mahaganapathi Temple, Belthangady",
+      "sources": [
+        [
+          "TravelTriangle, Sowthadka Shri Mahaganapati Temple",
+          "https://traveltriangle.com/blog/sowthadka-shri-mahaganapati-temple/"
+        ],
+        [
+          "YatraDham, Sowthadka Shree Mahaganapati Temple",
+          "https://temple.yatradham.org/temple/sowthadka-shree-mahaganpati-temple-mangalore"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "karinjeshwara-temple",
+      "name": "Karinjeshwara Temple, Karinja",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "shiva",
+        "hill",
+        "steps"
+      ],
+      "area": "Karinja, Bantwal taluk",
+      "tagline": "A Shiva temple on top of Karinja hill, reached by about 600 steps, with a large mace-shaped pond at the foot.",
+      "about": [
+        "Wikipedia says the Karinjeshwara Temple is on Karinja Hill in the Kodyamale hills, in Kavalamudur village, Bantwal taluk. The hill is about 1,000 feet above sea level and the climb is about 600 steps. A Shiva shrine is on the cliff top and a Parvati and Ganesha shrine is part way up.",
+        "Deccan Herald says the hill is also called Kailasa Parvata and the temple is surrounded by Kodyamale reserve forest. At the foot is Gadha Teertha, a mace-shaped pond said to be 237 m long and 55 m deep, linked in legend to Bhima. Wikipedia notes that a monkey feeding offering happens daily after noon."
+      ],
+      "highlights": [
+        "About 600 steps up the hill",
+        "Gadha Teertha pond",
+        "Forest views from the top"
+      ],
+      "time": "2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Free (no ticket reported)",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "fromBlr": "Not confirmed. Mangaluru is ≈350 km from Bengaluru (Karnataka Tourism).",
+      "fromHq": "Not confirmed. In Bantwal taluk, inland from Mangaluru.",
+      "reach": "By road from Bantwal or Mangaluru. Last stretch by a motorable road to the foothills (Deccan Herald).",
+      "tips": [
+        "Wear shoes with grip and carry water. The steps are steep.",
+        "Monkeys live on the hill. Keep food covered.",
+        "Dress modestly for the temple."
+      ],
+      "checkFirst": [
+        [
+          "Timings and distance",
+          "Neither was given in Wikipedia or Deccan Herald. Confirm locally."
+        ]
+      ],
+      "mapQuery": "Karinjeshwara Temple, Karinja, Bantwal",
+      "sources": [
+        [
+          "Wikipedia, Karinjeshwara Temple",
+          "https://en.wikipedia.org/wiki/Karinjeshwara_Temple"
+        ],
+        [
+          "Deccan Herald, Temple on the hill beckons (2011)",
+          "https://www.deccanherald.com/content/187116/temple-hill-beckons.html"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

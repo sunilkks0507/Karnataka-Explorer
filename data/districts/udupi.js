@@ -4,14 +4,14 @@ KA.add({
   "kannada": "ಉಡುಪಿ",
   "hq": "Udupi",
   "region": "Coast",
-  "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+  "fromBlr": "≈400 km by road (Karnataka Tourism)",
   "intro": [
     "Udupi is a coastal district with about 98 km of coastline. Wikipedia lists seven taluks: Udupi, Karkala, Kundapura, Hebri, Byndoor, Brahmavara and Kaup. It is known for the Krishna Matha, beaches, Jain monuments at Karkala and Western Ghats waterfalls near Hebri.",
     "The coast is easy by road along NH 66. Karkala, Hebri and Kollur are inland day trips. Check the monsoon: ferries to St Mary's Island stop from June to September and waterfall treks can close.",
     "Not in this file: Kodachadri (shivamogga.js), Agumbe (see its own file) and Murudeshwar (Uttara Kannada)."
   ],
   "bestTime": "October to March for beaches and temples. Waterfalls are best from the monsoon to about December. St Mary's Island ferries do not run June to September.",
-  "reach": "By rail: Udupi station on the Konkan line. By air: nearest is Mangalore International (Bajpe), per Wikipedia. By road: NH 66 and NH 169A. Travel time from Bengaluru is not confirmed.",
+  "reach": "By rail: Udupi station on the Konkan line, about 3 km from the Krishna Matha (Karnataka Tourism). By air: Mangaluru airport, about 60 km (Karnataka Tourism). By road: NH 66 and NH 169A. Udupi is about 400 km from Bengaluru (Karnataka Tourism).",
   "festivals": [
     [
       "Paryaya",
@@ -30,37 +30,37 @@ KA.add({
       "Each January (Wikipedia)."
     ]
   ],
-  "food": "Not confirmed. Wikipedia lists local products such as happala (papad), pickles, spice powders and cashew. Seafood is served at the beaches, e.g. Kodi Bengre.",
+  "food": "Udupi sambar and temple meals at the Krishna Matha (Karnataka Tourism). Wikipedia lists happala (papad), pickles, spice powders and cashew. Seafood is served at the beaches, e.g. Kodi Bengre. Kundapura is known for koli saaru chicken curry (Karnataka Tourism).",
   "verified": "15 Dec 2026",
   "sources": [
     [
+      "Karnataka Tourism, Udupi Sri Krishna Temple",
+      "https://karnatakatourism.org/en/attractions/udupi-sri-krishna-temple/"
+    ],
+    [
+      "Karnataka Tourism, Mount Rosary Church (gives Udupi as 400 km from Bengaluru)",
+      "https://karnatakatourism.org/en/attractions/mount-rosary-church"
+    ],
+    [
+      "Deccan Herald, 20 May 2025, lifeguards at Dakshina Kannada and Udupi beaches",
+      "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
+    ],
+    [
       "Wikipedia, Udupi district",
       "https://en.wikipedia.org/wiki/Udupi_district"
-    ],
-    [
-      "Karnataka Tourism, Udupi",
-      "https://www.karnatakatourism.org/destinations/udupi/"
-    ],
-    [
-      "Thrillophilia, Udupi tourist places",
-      "https://www.thrillophilia.com/udupi-tourist-places"
-    ],
-    [
-      "Trawell, Udupi places to visit",
-      "https://trawell.in/karnataka/udupi/places-to-visit-things-to-do"
     ]
   ],
   "places": [
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism)",
       "checkFirst": [
         [
           "Dress code",
-          "Wikipedia cites a news headline about a ban on jeans and T-shirts from 19 Jan 2026. Confirm what is enforced."
+          "News Karnataka (20 Jan 2026) says the math now bars jeans, T-shirts, sleeveless and short clothing for men and women, and men must remove shirts inside the inner area all day (earlier only for the early Mahapuja). Confirm at the gate."
         ],
         [
           "Timings",
-          "Wikipedia and Karnataka Tourism say about 5 am to 9 pm. Thrillophilia says 4 am."
+          "Karnataka Tourism says 4:30 am to 9:30 pm. Wikipedia says about 5 am to 9 pm."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -85,16 +85,17 @@ KA.add({
         "Anantheshwara temple next door (Thrillophilia)"
       ],
       "time": "1-2 hrs",
-      "timings": "About 5 am to 9 pm (Wikipedia, Karnataka Tourism). Thrillophilia says 4 am to 9 pm.",
-      "entry": "Free. Special darshan lines ₹100 to ₹500 (Karnataka Tourism).",
+      "timings": "4:30 am to 9:30 pm daily; the queue pauses during rituals (Karnataka Tourism, 2025-26 page). Wikipedia says about 5 am to 9 pm.",
+      "entry": "Free, one queue for all (Karnataka Tourism). Free meals (Anna Prasada) are served daily.",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "In the city centre. About 4 km from Udupi railway station (Karnataka Tourism).",
+      "fromHq": "In the city centre. About 3 km from Udupi railway station (Karnataka Tourism).",
       "reach": "Udupi railway station is about 4 km away. City bus or auto to Car Street.",
       "tips": [
-        "Wikipedia says a dress code from 19 January 2026 bans jeans and T-shirts. Check at the gate.",
+        "Dress code from Jan 2026: traditional clothes. No jeans, T-shirts or sleeveless wear. Men enter the inner area without a shirt (News Karnataka, 20 Jan 2026).",
         "Queues are long on weekends and festival days.",
-        "Paryaya is every two years in even years."
+        "Paryaya is every two years in even years.",
+        "The free meal hall is popular around midday."
       ],
       "mapQuery": "Sri Krishna Matha, Udupi",
       "sources": [
@@ -109,11 +110,19 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, Udupi Sri Krishna Temple",
+          "https://karnatakatourism.org/en/attractions/udupi-sri-krishna-temple/"
+        ],
+        [
+          "News Karnataka, 20 Jan 2026, Sri Krishna Mutt dress code",
+          "https://newskarnataka.com/udupi/udupi-sri-krishna-mutt-enforces-strict-dress-code-for-devotees/20012026/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism); Malpe is ≈6 km further",
       "checkFirst": [
         [
           "Water sports",
@@ -142,7 +151,7 @@ KA.add({
         "Fishing harbour"
       ],
       "time": "1-2 hrs",
-      "timings": "Open all day (Thrillophilia)",
+      "timings": "6 am to 7 pm daily; water activities 9 am to 6 pm (Karnataka Tourism)",
       "entry": "Free",
       "best": "Oct-Mar",
       "effort": "Easy",
@@ -151,7 +160,9 @@ KA.add({
       "tips": [
         "Swim only in marked areas. Check lifeguard presence.",
         "Water sports availability and prices are not confirmed.",
-        "The harbour area smells of fish and is busy early morning."
+        "The harbour area smells of fish and is busy early morning.",
+        "Lifeguards were deployed at major Udupi beaches in 2025 (Deccan Herald). Do not go beyond the signs.",
+        "The St Mary's Island boat leaves from Malpe jetty. Karnataka Tourism lists about ₹400 to ₹600 per person return."
       ],
       "mapQuery": "Malpe Beach, Udupi",
       "sources": [
@@ -166,15 +177,23 @@ KA.add({
         [
           "Trawell, Udupi places to visit",
           "https://trawell.in/karnataka/udupi/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Malpe Beach",
+          "https://karnatakatourism.org/en/attractions/malpe-beach/"
+        ],
+        [
+          "Deccan Herald, 20 May 2025, lifeguards at beaches",
+          "https://www.deccanherald.com/india/karnataka/lifeguards-at-sea-as-visitors-breach-warnings-on-states-beaches-3548012"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism); Malpe jetty is ≈6 km further",
       "checkFirst": [
         [
           "Ferry fare and exact season dates",
-          "Not confirmed. Two sources give the June to September closure."
+          "Karnataka Tourism says ferries are seasonal (about October to May), do not run in the monsoon and depend on sea conditions. Its Malpe page says suspended from mid-May or June to September. Ask at Malpe jetty for the current schedule and fare."
         ],
         [
           "Monument year",
@@ -205,7 +224,7 @@ KA.add({
       ],
       "time": "2-3 hrs",
       "timings": "Ferry about 9 am to 5:30 pm (Wikipedia). Closed June to September.",
-      "entry": "Not confirmed. The ferry fare was not given on the pages opened.",
+      "entry": "No entry fee reported. Boat from Malpe about ₹400 to ₹600 per person return, 30-minute ride (Karnataka Tourism, Malpe Beach page).",
       "best": "Oct-May",
       "effort": "Easy",
       "fromHq": "≈15 km from Udupi railway station (Trawell). Ferry from Malpe.",
@@ -213,7 +232,8 @@ KA.add({
       "tips": [
         "Check sea conditions. Boats may stop in rough weather.",
         "There is little shade or food on the island.",
-        "Last boat back is the safety limit, so keep time."
+        "Last boat back is the safety limit, so keep time.",
+        "No overnight stay is allowed. The island is open in daylight only (Karnataka Tourism)."
       ],
       "mapQuery": "St Mary's Island, Malpe, Udupi",
       "sources": [
@@ -228,11 +248,19 @@ KA.add({
         [
           "Karnataka Tourism, Udupi",
           "https://www.karnatakatourism.org/destinations/udupi/"
+        ],
+        [
+          "Karnataka Tourism, St Mary's Island",
+          "https://karnatakatourism.org/en/attractions/st-marys-island/"
+        ],
+        [
+          "Karnataka Tourism, Malpe Beach",
+          "https://karnatakatourism.org/en/attractions/malpe-beach/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism)",
       "checkFirst": [
         [
           "Lighthouse timings",
@@ -269,7 +297,7 @@ KA.add({
       "entry": "Beach free. Lighthouse about ₹10 (Thrillophilia).",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromHq": "≈13 km south of Udupi (Wikipedia)",
+      "fromHq": "≈15 km from Udupi railway station (Karnataka Tourism)",
       "reach": "By road on NH 66. Buses between Udupi and Mangaluru stop at Kaup.",
       "tips": [
         "Check lighthouse timings locally before you go.",
@@ -293,15 +321,19 @@ KA.add({
         [
           "Trawell, Udupi places to visit",
           "https://trawell.in/karnataka/udupi/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Kapu Beach",
+          "https://karnatakatourism.org/en/attractions/kapu-beach/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈430 km (Karnataka Tourism)",
       "checkFirst": [
         [
           "Timings and dress code",
-          "Not confirmed."
+          "Karnataka Tourism says 5 am to 9 pm and advises checking the temple site before travel since timings change on festival days. Dress code was not stated."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -326,11 +358,11 @@ KA.add({
         "Gateway to Kodachadri (see shivamogga.js)"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed. Thrillophilia says open 24 hours.",
-      "entry": "Not confirmed",
+      "timings": "5 am to 9 pm daily (Karnataka Tourism). Rituals pause darshan briefly. Thrillophilia says 24 hours, which is not supported.",
+      "entry": "Free to enter (no ticket stated). Paid sevas are available.",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "≈70 km from Udupi (Thrillophilia). Trawell says 73 km.",
+      "fromHq": "Karnataka Tourism: Mookambika Road (Byndoor) station is 30 km away; Mangaluru airport 130 km.",
       "reach": "By road from Udupi or Kundapura. Mookambika Road Byndoor is the nearest rail station (Wikipedia on Byndoor).",
       "tips": [
         "Expect large crowds in Navaratri.",
@@ -350,6 +382,10 @@ KA.add({
         [
           "Trawell, Udupi places to visit",
           "https://trawell.in/karnataka/udupi/places-to-visit-things-to-do"
+        ],
+        [
+          "Karnataka Tourism, Sri Mookambika Temple",
+          "https://karnatakatourism.org/en/attractions/sri-mookambika-temple/"
         ]
       ]
     },
@@ -405,7 +441,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "Not confirmed. Karnataka Tourism says Udupi is ≈400 km and Karkala is ≈40 km from Udupi.",
       "checkFirst": [
         [
           "Timings",
@@ -434,10 +470,10 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "8 am to 6 pm (Thrillophilia, not confirmed elsewhere)",
-      "entry": "Free (Thrillophilia)",
+      "entry": "Free, donations welcome (Karnataka Tourism)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "≈38 km from Udupi (Thrillophilia)",
+      "fromHq": "≈40 km from Udupi; the basadi is 1.6 km from Karkala town (Karnataka Tourism)",
       "reach": "Same as Karkala Gomateshwara. Local autos from Karkala bus stand.",
       "tips": [
         "Remove footwear.",
@@ -452,6 +488,10 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, Chaturmukha Basadi, Karkala",
+          "https://karnatakatourism.org/en/attractions/chaturmukha-basadi/"
         ]
       ]
     },
@@ -714,7 +754,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "Not confirmed. Mookambika Temple at Kollur is ≈430 km (Karnataka Tourism) and the falls are ≈10 km from Kollur.",
       "checkFirst": [
         [
           "Permission and fee",
@@ -745,12 +785,13 @@ KA.add({
       "entry": "Not confirmed. A small forest fee applies.",
       "best": "Oct-Jan",
       "effort": "Moderate",
-      "fromHq": "Not confirmed. 8 to 10 km from Kollur.",
+      "fromHq": "≈10 km from Kollur, ≈50 km from Kundapura, ≈75 km from Udupi (Karnataka Tourism)",
       "reach": "By road from Kollur or Jadkal to the Mudoor trailhead, then on foot.",
       "tips": [
         "Take a local guide.",
         "Carry cash for the fee.",
-        "Avoid monsoon trekking."
+        "Avoid monsoon trekking.",
+        "Karnataka Tourism says the falls drop nearly 300 feet inside Mookambika Wildlife Sanctuary. The forest trail starts at Mudoor village, reached by a diversion from Jadkal."
       ],
       "mapQuery": "Belkal Theertha Falls, Mudoor",
       "sources": [
@@ -761,6 +802,10 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, Belkal Theertha",
+          "https://karnatakatourism.org/en/attractions/belkal-theertha/"
         ]
       ]
     },
@@ -865,7 +910,7 @@ KA.add({
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "Not confirmed. Mookambika Temple is ≈430 km and Maravanthe is about 39 km from it (Karnataka Tourism).",
       "checkFirst": [
         [
           "Swimming",
@@ -895,7 +940,7 @@ KA.add({
       "entry": "Free",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromHq": "≈52 km from Udupi (Trawell)",
+      "fromHq": "≈15 km from Kundapura railway station (Karnataka Tourism)",
       "reach": "By road on NH 66. Senapura is the nearest railway station (Wikipedia).",
       "tips": [
         "Park carefully. The road is a busy highway.",
@@ -914,11 +959,15 @@ KA.add({
         [
           "Karnataka Tourism, Udupi",
           "https://www.karnatakatourism.org/destinations/udupi/"
+        ],
+        [
+          "Karnataka Tourism, Maravanthe Beach",
+          "https://karnatakatourism.org/en/attractions/maravanthe-beach/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism)",
       "checkFirst": [
         [
           "Current Blue Flag status",
@@ -953,11 +1002,12 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-May",
       "effort": "Easy",
-      "fromHq": "≈24 km from Udupi (Wikipedia)",
+      "fromHq": "≈25 km from Udupi station; Mangaluru airport ≈40 km (Karnataka Tourism)",
       "reach": "Regular buses and taxis from Udupi and Mangaluru. Padubidri railway station is nearby.",
       "tips": [
         "Swim only in designated areas.",
-        "Blue Flag status is renewed each year. Confirm the current status."
+        "Blue Flag status is renewed each year. Confirm the current status.",
+        "Karnataka Tourism says Padubidri has received the Blue Flag tag. Best months October to May."
       ],
       "mapQuery": "Padubidri Beach, Udupi",
       "sources": [
@@ -972,11 +1022,15 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, Padubidri Beach",
+          "https://karnatakatourism.org/en/attractions/padubidri-beach-udupi-district/"
         ]
       ]
     },
     {
-      "fromBlr": "Not confirmed. Udupi is commonly quoted at about 400 km by road; add the local distance",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism)",
       "checkFirst": [
         [
           "Activities",
@@ -1007,7 +1061,7 @@ KA.add({
       "entry": "Free",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromHq": "≈9 km from Udupi (Wikipedia, Karnataka Tourism)",
+      "fromHq": "≈9 km from Udupi town (Karnataka Tourism)",
       "reach": "City buses from Udupi run to Kodi Bengre (Wikipedia).",
       "tips": [
         "Beware currents at the river mouth.",
@@ -1022,6 +1076,10 @@ KA.add({
         [
           "Karnataka Tourism, Kodi Beach",
           "https://karnatakatourism.org/en/attractions/kodi-beach-kundapura"
+        ],
+        [
+          "Karnataka Tourism, Delta Beach",
+          "https://karnatakatourism.org/en/attractions/delta-beach-udupi-district/"
         ]
       ]
     },
@@ -1100,11 +1158,11 @@ KA.add({
         "Hilltop darshan"
       ],
       "time": "1 hr",
-      "timings": "5:30 am to 8:30 pm (Thrillophilia)",
-      "entry": "Free (Thrillophilia)",
+      "timings": "5:30 am to 9 pm, subject to change on festival days (Karnataka Tourism). Thrillophilia says to 8:30 pm.",
+      "entry": "Free. Paid sevas and Tulabharam offerings (Karnataka Tourism).",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromHq": "≈24-25 km from Udupi",
+      "fromHq": "≈25-30 km from Udupi, ≈9 km from Kundapura (Karnataka Tourism)",
       "reach": "By road. NH 66 towards Kundapura.",
       "tips": [
         "Dress modestly.",
@@ -1119,6 +1177,10 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, Anegudde Vinayaka Temple",
+          "https://karnatakatourism.org/en/attractions/anegudde-vinayaka-temple/"
         ]
       ]
     },
@@ -1153,11 +1215,12 @@ KA.add({
       "entry": "Free",
       "best": "Jan (feast), Oct-Feb",
       "effort": "Easy",
-      "fromHq": "≈18 km from Udupi (Thrillophilia)",
+      "fromHq": "≈3 km from Karkala, ≈40 km from Udupi (Karnataka Tourism)",
       "reach": "By road near Karkala.",
       "tips": [
         "Be quiet in the church.",
-        "The feast is very crowded."
+        "The feast is very crowded.",
+        "The annual feast in January draws very large crowds. Book stays early (Karnataka Tourism)."
       ],
       "mapQuery": "St Lawrence Church, Attur, Karkala",
       "sources": [
@@ -1172,8 +1235,282 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "Karnataka Tourism, St Lawrence Church, Attur",
+          "https://karnatakatourism.org/en/attractions/st-lawrence-church-attur-karkala/"
         ]
       ]
+    },
+    {
+      "id": "uppinakudru-yakshagana-puppetry",
+      "name": "Uppinakudru island and Yakshagana puppetry",
+      "cat": "museum",
+      "tags": [
+        "puppetry",
+        "gombeyatta",
+        "island",
+        "craft"
+      ],
+      "area": "Uppinakudru, near Kundapura",
+      "tagline": "A small island village north of Kundapura, known for Gombeyatta, the Yakshagana string puppet tradition.",
+      "about": [
+        "Wikipedia says Uppinakudru is a small island in Udupi district, about 6 km north of Kundapura, with an area of 2.53 sq km and about 2,000 people. The name means salty island. Under Tipu Sultan it was an arsenal.",
+        "The village is associated with Yakshagana string puppets (Gombeyatta). Udayavani reported that Uppinakudru Yakshagana puppetry was selected for the Sri Vishweshatheertha award, and Deccan Herald has written about the puppet academy there."
+      ],
+      "highlights": [
+        "Yakshagana string puppets",
+        "Island village by the backwaters",
+        "Puppet shows if arranged"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed. Shows are usually by arrangement.",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism); the island is about 6 km north of Kundapura.",
+      "fromHq": "About 6 km north of Kundapura (Wikipedia)",
+      "reach": "Kundapura is the nearest town and railway station. Local autos and taxis go to the island area. Check road access locally.",
+      "tips": [
+        "Write or call ahead to see a puppet show. Walk-in shows are not guaranteed.",
+        "Carry cash. Facilities are basic.",
+        "Pair with Maravanthe and Kodi Bengre beaches."
+      ],
+      "checkFirst": [
+        [
+          "Show timings, fee and contact",
+          "Not found in sources opened. Arrange locally."
+        ]
+      ],
+      "mapQuery": "Uppinakudru, Kundapura",
+      "sources": [
+        [
+          "Wikipedia, Uppinakudru",
+          "https://en.wikipedia.org/wiki/Uppinakudru"
+        ],
+        [
+          "Deccan Herald, Problems galore at Gombeyata academy, Uppinakudru",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fproblems-galore-gombeyata-academy-uppinakudru-2032073"
+        ],
+        [
+          "Udayavani, Uppinakudru Yakshagana Puppetry selected for Sri Vishweshatheertha award",
+          "https://udayavani.com/english-news/uppinakudru-yakshagana-puppetry-selected-for-sri-vishweshatheertha-award"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "pajaka-kshetra",
+      "name": "Pajaka Kshetra",
+      "cat": "worship",
+      "tags": [
+        "madhvacharya",
+        "temple",
+        "birthplace"
+      ],
+      "area": "Pajaka, near Udupi",
+      "tagline": "The village where Madhvacharya, founder of the Dvaita school, was born, with his ancestral house kept as a shrine.",
+      "about": [
+        "Deccan Herald says Pajaka is about 7 km from Udupi and is the birthplace of Sri Madhvacharya, who was born around 1200 AD. His ancestral house is now a temple complex with an Ananthapadmanabha shrine and objects tied to his childhood.",
+        "The area also has the hill temple of Durga on Kunjarugiri (Durga Betta) and four tanks said to be made by Parashurama: Parashu, Dhanus, Gada and Baana teerthas."
+      ],
+      "highlights": [
+        "Ancestral house of Madhvacharya",
+        "Ananthapadmanabha shrine",
+        "Kunjarugiri Durga temple",
+        "Four teerthas"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism); Pajaka is ≈7 km from Udupi (Deccan Herald).",
+      "fromHq": "≈7 km from Udupi (Deccan Herald, 2017)",
+      "reach": "Buses and autos from Udupi. Own vehicle or auto is easiest.",
+      "tips": [
+        "Dress modestly.",
+        "Combine with the Krishna Matha and Anantheshwara temple in Udupi.",
+        "Temple timings were not confirmed. Go in the morning."
+      ],
+      "checkFirst": [
+        [
+          "Timings",
+          "Not given in the sources opened."
+        ]
+      ],
+      "mapQuery": "Pajaka Kshetra, Udupi",
+      "sources": [
+        [
+          "Deccan Herald, A philosopher's home (2017)",
+          "https://www.deccanherald.com/content/608078/a-philosophers-home.html"
+        ],
+        [
+          "Deccan Herald, A place with divine ambience (2014)",
+          "https://www.deccanherald.com/content/392646/a-place-divine-ambience.html"
+        ],
+        [
+          "Wikipedia, Pajaka",
+          "https://en.wikipedia.org/wiki/Pajaka"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "kallianpur-milagres-and-mount-rosary-churches",
+      "name": "Mount Rosary Church, Santhekatte (Kallianpur)",
+      "cat": "worship",
+      "tags": [
+        "church",
+        "1837",
+        "catholic"
+      ],
+      "area": "Santhekatte, Kallianpur, Udupi",
+      "tagline": "A Catholic church built in 1837 beside NH 66, with a high altar and stained glass, near Kallianpur.",
+      "about": [
+        "Karnataka Tourism says Mount Rosary Church was built in 1837 and sits close to NH 66 at Santhekatte, about 7 km from Udupi city centre. It can seat up to 1,200 people. The high altar has stained glass windows with Bible stories and a statue of Our Lady of Mount Rosary.",
+        "Kallianpur is also home to the Milagres Cathedral (Our Lady of Miracles), which Wikipedia lists for the Udupi diocese. Check its own timings before visiting."
+      ],
+      "highlights": [
+        "High altar and stained glass",
+        "1837 church building",
+        "Combine with Malpe Beach"
+      ],
+      "time": "30-45 min",
+      "timings": "Not confirmed for visitors. Mass: Mon to Fri 6:45 am; Sat 6:45 am and 4:30 pm; Sun 6 am, 8 am and 9:30 am (Karnataka Tourism).",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈400 km to Udupi (Karnataka Tourism)",
+      "fromHq": "≈7 km from Udupi city centre (Karnataka Tourism)",
+      "reach": "City bus or auto from Udupi. It is next to NH 66.",
+      "tips": [
+        "Dress modestly and keep quiet during mass.",
+        "Visit outside mass times for photos.",
+        "Malpe Beach and St Mary's Island are about 8 km away (Karnataka Tourism)."
+      ],
+      "checkFirst": [
+        [
+          "Visiting hours",
+          "Only mass times were found. Confirm general hours locally."
+        ]
+      ],
+      "mapQuery": "Mount Rosary Church, Santhekatte, Udupi",
+      "sources": [
+        [
+          "Karnataka Tourism, Mount Rosary Church",
+          "https://karnatakatourism.org/en/attractions/mount-rosary-church"
+        ],
+        [
+          "Wikipedia, Church of Our Lady of Rosary, Kallianpur",
+          "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Rosary,_Kallianpur"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "byndoor-someshwara-beach",
+      "name": "Byndoor Someshwara Beach",
+      "cat": "beach",
+      "tags": [
+        "beach",
+        "byndoor",
+        "sea rock"
+      ],
+      "area": "Byndoor (Baindur), Kundapura taluk",
+      "tagline": "A quiet beach at Byndoor on the Kundapura coast, close to Maravanthe and the Mookambika Road railway station.",
+      "about": [
+        "Wikipedia titles its Byndoor page Byndoor Someshwara Beach and gives the town a population of 24,986 (2011). Mookambika Road Byndoor railway station (code BYNR) opened in 1997 and 34 express and passenger trains stop there.",
+        "Karnataka Tourism lists Maravanthe Beach nearby and gives Mookambika Road, Baindur as the station 30 km from Kollur. Swimming advice was not found, so treat the sea with care."
+      ],
+      "highlights": [
+        "Quiet coast near Maravanthe",
+        "Easy rail access at Mookambika Road",
+        "Sunset views"
+      ],
+      "time": "1 hr",
+      "timings": "Open all day (no gates reported)",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed. Kollur Mookambika Temple is ≈430 km (Karnataka Tourism).",
+      "fromHq": "Not confirmed. Mookambika Road station is 30 km from Kollur (Karnataka Tourism).",
+      "reach": "Byndoor town is on NH 66. Mookambika Road Byndoor railway station is in town.",
+      "tips": [
+        "Do not swim in rough water or in the monsoon.",
+        "No lifeguards were reported here in the sources opened.",
+        "Carry water and snacks."
+      ],
+      "checkFirst": [
+        [
+          "Beach facilities",
+          "Not found in sources opened. Check locally."
+        ]
+      ],
+      "mapQuery": "Someshwara Beach, Byndoor, Udupi",
+      "sources": [
+        [
+          "Wikipedia, Byndoor",
+          "https://en.wikipedia.org/wiki/Byndoor"
+        ],
+        [
+          "Karnataka Tourism, Sri Mookambika Temple",
+          "https://karnatakatourism.org/en/attractions/sri-mookambika-temple/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "hebri-town-and-surroundings",
+      "name": "Hebri",
+      "cat": "city",
+      "tags": [
+        "hebri",
+        "western ghats",
+        "base town"
+      ],
+      "area": "Hebri taluk",
+      "tagline": "A small foothill town at the Western Ghats edge, used as a base for Someshwara sanctuary and the Kudlu and Jomlu falls.",
+      "about": [
+        "Wikipedia places Hebri in Udupi district at the foot of the Western Ghats. It is a junction for roads to Udupi, Karkala, Mangaluru, Brahmavar, Kundapura, Agumbe and Shivamogga. Hebri became a separate taluk in 2018 when it was carved out of Karkala taluk.",
+        "Wikipedia names the nearby Someshwara Wildlife Sanctuary, which has the king cobra among its species. See the separate entries for the sanctuary, Kudlu Theertha and Jomlu Theertha."
+      ],
+      "highlights": [
+        "Base for Someshwara sanctuary",
+        "Road junction to Agumbe",
+        "Falls nearby"
+      ],
+      "time": "Pass through",
+      "timings": "Not applicable",
+      "entry": "Free",
+      "best": "Jun-Dec for greenery",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed. Wikipedia lists Udupi as the nearest city.",
+      "reach": "State buses connect Hebri with Udupi, Karkala and Agumbe.",
+      "tips": [
+        "Stock up on cash and fuel here before the ghat roads.",
+        "Ghat roads are slippery in the monsoon.",
+        "Check each falls and trek for permit rules before you go."
+      ],
+      "checkFirst": [
+        [
+          "Distances",
+          "Wikipedia gives no distances. Confirm on a map."
+        ]
+      ],
+      "mapQuery": "Hebri, Udupi district",
+      "sources": [
+        [
+          "Wikipedia, Hebri",
+          "https://en.wikipedia.org/wiki/Hebri"
+        ],
+        [
+          "Wikipedia, Udupi district",
+          "https://en.wikipedia.org/wiki/Udupi_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

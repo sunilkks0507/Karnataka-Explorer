@@ -1,7 +1,7 @@
 KA.add({
   id: "bengaluru-rural",
   name: "Bengaluru North",
-  kannada: "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+  kannada: "ಬೆಂಗಳೂರು ಉತ್ತರ",
   hq: "Not confirmed",
   region: "Bengaluru region",
   fromBlr: "≈35-60 km · 1-2 hr by road",
