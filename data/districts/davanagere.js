@@ -565,6 +565,208 @@ KA.add({
           "https://en.wikipedia.org/wiki/Santhebennur_Pushkarini"
         ]
       ]
+    },
+    {
+      "effort": "Moderate",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Dates and access",
+          "Wikipedia article carries an original-research warning. Confirm locally."
+        ]
+      ],
+      "id": "channagiri-fort-bete-ranganatha",
+      "name": "Channagiri Hill Fort and Bete Ranganatha Temple",
+      "cat": "heritage",
+      "tags": [
+        "fort",
+        "hill",
+        "temple"
+      ],
+      "area": "Channagiri",
+      "tagline": "A hill fort of about 1770 above Channagiri town with a Ranganatha temple on the summit.",
+      "about": [
+        "Wikipedia says the fort was built around 1770 on a hill about 200 feet high west of the town, with two rubble walls, moats and the main gate on the north. The hill is said to have been fortified under Rani Chennamma of Keladi.",
+        "On the peak stands the Bete Ranganatha temple, showing Vishnu standing with chakra and shankha."
+      ],
+      "highlights": [
+        "Hilltop Ranganatha temple",
+        "Fort walls and gate"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈250 km · 4.5 hr (approximate)",
+      "fromHq": "Not confirmed",
+      "reach": "Channagiri town is on the Chitradurga to Shivamogga road.",
+      "tips": [
+        "Go in the morning.",
+        "Carry water."
+      ],
+      "mapQuery": "Channagiri Fort, Channagiri, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Channagiri",
+          "https://en.wikipedia.org/wiki/Channagiri"
+        ],
+        [
+          "Wikipedia, Davanagere district",
+          "https://en.wikipedia.org/wiki/Davanagere_district"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Current condition",
+          "The article is from 2017; the site may have been developed since."
+        ]
+      ],
+      "id": "hodigere-shahaji-samadhi",
+      "name": "Shahaji's Samadhi, Hodigere",
+      "cat": "heritage",
+      "tags": [
+        "samadhi",
+        "maratha",
+        "asi"
+      ],
+      "area": "Hodigere, Channagiri taluk",
+      "tagline": "The tomb of Shahaji Bhosale, father of Shivaji, in a small arecanut village in Channagiri taluk.",
+      "about": [
+        "Wikipedia says Shahaji died in 1664 and his tomb is at Hodigere near Channagiri. A Deccan Chronicle feature of 2017 says his son Vyankoji built it, it was neglected, rediscovered in 1910-12 and restored from about 1940, and that the Archaeological Survey of India now manages it.",
+        "Thousands gather each year on 23 January, the anniversary of his death. The village is about 70 km from Davanagere."
+      ],
+      "highlights": [
+        "The samadhi",
+        "Annual gathering on 23 January"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈250 km · 4.5 hr (approximate)",
+      "fromHq": "≈70 km from Davanagere (Deccan Chronicle, 2017)",
+      "reach": "Near the Chitradurga to Shivamogga highway (NH13 in the 2017 article), in Channagiri taluk.",
+      "tips": [
+        "It is a quiet memorial with few facilities.",
+        "Plan with Sulekere lake and Santebennur pushkarini."
+      ],
+      "mapQuery": "Shahaji Samadhi, Hodigere, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Shahaji",
+          "https://en.wikipedia.org/wiki/Shahaji"
+        ],
+        [
+          "Deccan Chronicle, Sunday Story: In Davangere rests a great Maratha warrior",
+          "https://www.deccanchronicle.com/amp/lifestyle/viral-and-trending/101217/sunday-story-in-davangere-rests-a-great-maratha-warrior-the-pride-of-kannadigas.html"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Dates",
+          "Aradhana dates follow the lunar calendar."
+        ]
+      ],
+      "id": "honnali-raghavendraswamy-mutt",
+      "name": "Raghavendraswamy Mutt, Honnali",
+      "cat": "worship",
+      "tags": [
+        "mutt",
+        "tungabhadra",
+        "pilgrimage"
+      ],
+      "area": "Honnali",
+      "tagline": "A riverside mutt on the Tungabhadra, once called Dwithiya Mantralaya, founded in 1674.",
+      "about": [
+        "Deccan Herald says the mutt, the town's main landmark, stands beside the Tungabhadra and was founded in 1674. It holds a three-day aradhana for the saint each year in the second week of August (Shravana Krishnapaksha), with a car festival.",
+        "On the left bank are ruins of a fort, a bastion and a palace attributed to the Nawabs."
+      ],
+      "highlights": [
+        "Riverside mutt",
+        "August aradhana",
+        "Fort ruins on the river bank"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈290 km (approximate)",
+      "fromHq": "≈40 km from Harihar (Deccan Herald)",
+      "reach": "Honnali is 40 km from Shivamogga and Harihar on the Tungabhadra.",
+      "tips": [
+        "Dress modestly.",
+        "August is very crowded."
+      ],
+      "mapQuery": "Raghavendra Swamy Mutt, Honnali, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, Town with holy, rustic charm (2014)",
+          "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+        ],
+        [
+          "Wikipedia, Honnali",
+          "https://en.wikipedia.org/wiki/Honnali"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Details",
+          "Blog claims about the spring are unverified."
+        ]
+      ],
+      "id": "thirtharameshwara-temple-honnali",
+      "name": "Thirtharameshwara Temple, Honnali",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "hill",
+        "shiva"
+      ],
+      "area": "Near Honnali",
+      "tagline": "A hilltop Shiva temple among rocky hills, said to hold a linga worshipped by Rama.",
+      "about": [
+        "Deccan Herald says Thirtharameshwara lies among rocky hillocks and has a hilltop temple with a Shivalinga worshipped by Rama. A blog says it is 22 km from Honnali via Belagutti, with a water source said to flow year-round and a mirror so deities can see Brahma's fourth face.",
+        "Wikipedia lists it as a Shiva temple near Honnali."
+      ],
+      "highlights": [
+        "Hilltop Shivalinga",
+        "Spring water",
+        "Rocky setting"
+      ],
+      "time": "1-1.5 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈290 km (approximate)",
+      "fromHq": "≈22 km from Honnali",
+      "reach": "By road via Belagutti.",
+      "tips": [
+        "Carry water.",
+        "Dress modestly."
+      ],
+      "mapQuery": "Thirtharameshwara Temple, Honnali, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, Town with holy, rustic charm (2014)",
+          "https://www.deccanherald.com/content/429806/town-holy-rustic-charm.html"
+        ],
+        [
+          "eNidhi, Thirtharameshwara temple, Honnali",
+          "https://enidhi.net/2013/11/thirtharameshwara-temple-honnali.html"
+        ]
+      ]
     }
   ]
 });

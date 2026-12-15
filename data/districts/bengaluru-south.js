@@ -312,7 +312,313 @@ KA.add({
       mapQuery: "Wonderla Amusement Park, Bidadi, Karnataka",
       verified: "15 Dec 2026",
       sources: [["Wikipedia, Wonderla", "https://en.wikipedia.org/wiki/Wonderla"], ["Wonderla official site", "https://www.wonderla.com/bangalore-park"]]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Construction date",
+          "Wikipedia: 1569 or 1712. Trawell: 1512."
+        ],
+        [
+          "Timings",
+          "Only Trawell gives them."
+        ]
+      ],
+      "id": "magadi-someshwara-temple",
+      "name": "Someshwara Temple, Magadi",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "kempe gowda",
+        "asi"
+      ],
+      "area": "Magadi",
+      "tagline": "A large Shiva temple in Magadi with a spacious courtyard, built under the Kempe Gowda chiefs.",
+      "about": [
+        "Wikipedia says the temple was built by Kempe Gowda II after 1569, though another view credits Kempavira Gowda III in 1712. Trawell gives 1512. The sources disagree on the date. The complex has a large inner courtyard with towers and mantapas, pillars carved with dancers, soldiers, birds and lions, and a small Parvati shrine. The mantapas are in poor condition.",
+        "Magadi was the birthplace of Kempe Gowda, who founded Bengaluru."
+      ],
+      "highlights": [
+        "Carved pillars",
+        "Inner prakara with towers",
+        "Parvati shrine"
+      ],
+      "time": "45 min",
+      "timings": "Weekdays 9 am to 12 pm and 6 to 8 pm; Saturday, Sunday and festival days 6 am to 8 pm (Trawell, unofficial)",
+      "entry": "Not confirmed",
+      "fromBlr": "≈45 km · 1.5 hr",
+      "fromHq": "≈30 km from Ramanagara (approximate)",
+      "reach": "Magadi is on the Magadi road west of Bengaluru. Trawell says the temple is 2 km from Magadi bus station.",
+      "tips": [
+        "Dress modestly.",
+        "Combine with the Ranganatha temple."
+      ],
+      "mapQuery": "Someshwara Temple, Magadi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Group of temples at Magadi, Karnataka",
+          "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka"
+        ],
+        [
+          "Trawell, Someshwara Temple Magadi",
+          "https://www.trawell.in/karnataka/bangalore/someshwara-temple-magadi"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings and fee",
+          "Not found in the sources read."
+        ]
+      ],
+      "id": "magadi-ranganatha-temple",
+      "name": "Ranganatha Swamy Temple, Magadi",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "vishnu",
+        "vijayanagara"
+      ],
+      "area": "Magadi",
+      "tagline": "A hill-side Vishnu temple at Tirumale in Magadi with gopuras dated to 1524.",
+      "about": [
+        "The deity is Vishnu standing and facing west, like the one at Tirupati, so the temple is also called Paschima Venkatachalapathi. Wikipedia says the sanctum was first consecrated in the early 12th century by a Chola ruler. An inscription on the Garuda pillar dates the tall gopuras to Krishnadevaraya in 1524.",
+        "Contributions were also made by Tipu Sultan and Jayachamaraja Wodeyar. A small Ranganatha image on the wall is believed to grow each year."
+      ],
+      "highlights": [
+        "Gopuras",
+        "Garuda pillar",
+        "Several shrines in the complex"
+      ],
+      "time": "45 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈45 km · 1.5 hr",
+      "fromHq": "≈30 km from Ramanagara (approximate)",
+      "reach": "Trawell says it is 2 km from Magadi bus station.",
+      "tips": [
+        "Dress modestly.",
+        "Visit with the Someshwara temple."
+      ],
+      "mapQuery": "Ranganatha Swamy Temple, Magadi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Group of temples at Magadi, Karnataka",
+          "https://en.wikipedia.org/wiki/Group_of_temples_at_Magadi,_Karnataka"
+        ],
+        [
+          "Trawell, Ranganatha Swamy Temple Magadi",
+          "https://www.trawell.in/karnataka/bangalore/ranganatha-swamy-temple-magadi"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Visiting hours and rules",
+          "Not found. Ask locally before travelling."
+        ]
+      ],
+      "id": "ramanagara-silk-cocoon-market",
+      "name": "Ramanagara Silk Cocoon Market",
+      "cat": "city",
+      "tags": [
+        "silk",
+        "market",
+        "sericulture"
+      ],
+      "area": "Ramanagara",
+      "tagline": "A government cocoon market that Wikipedia calls the largest in Asia, handling tonnes of cocoons each day.",
+      "about": [
+        "Ramanagara is nicknamed the Silk City. Wikipedia says it is the largest market for silk cocoons in Asia, with about 50 tonnes arriving daily. Outlook Traveller describes the Government Cocoon Market as covering over two acres and selling 40,000 to 50,000 kg daily, about 50 km from Bengaluru.",
+        "The silk feeds the Mysore silk trade. It is a working trade market, not a tourist site."
+      ],
+      "highlights": [
+        "Cocoon auction floor",
+        "Sericulture trade in action"
+      ],
+      "time": "30-45 min",
+      "timings": "Not confirmed. No source gives hours or visitor rules.",
+      "entry": "Not confirmed",
+      "fromBlr": "≈50 km · 1-1.5 hr",
+      "fromHq": "In Ramanagara",
+      "reach": "Ramanagara is on the Bengaluru to Mysuru highway and railway.",
+      "tips": [
+        "It is a working market. Ask permission before photographing.",
+        "Go in the morning; trading hours are not confirmed."
+      ],
+      "mapQuery": "Government Silk Cocoon Market, Ramanagara, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Ramanagara",
+          "https://en.wikipedia.org/wiki/Ramanagara"
+        ],
+        [
+          "Outlook Traveller, Ramanagara cocoon market",
+          "https://www.outlooktraveller.com/destinations/india/ramanagara-largest-cocoon-market-in-asia-and-filming-location-sholay"
+        ]
+      ]
+    },
+    {
+      "effort": "Moderate",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings, fee, trek rules",
+          "Not found in the sources read."
+        ]
+      ],
+      "id": "revanasiddeshwara-betta",
+      "name": "Revanasiddeshwara Betta (SRS Betta)",
+      "cat": "hills",
+      "tags": [
+        "hill",
+        "temple",
+        "trek"
+      ],
+      "area": "Avverahalli, near Ramanagara",
+      "tagline": "A 935 m hill with a cave temple of Revana Siddeshwara at the top, about 15 km from Ramanagara.",
+      "about": [
+        "Wikipedia gives the height as 3,066 feet (935 m) and says there are three temples: Revanasiddeshwara at the top, Bheemeshwari midway and Renukamba at the base. It is about 60 km from Bengaluru.",
+        "Deccan Herald describes a cave temple on a notch of a monolithic rock at the summit, a small tower at the pinnacle, a Galimantapa, and views over surrounding hills and water bodies. It is popular with devotees and trekkers."
+      ],
+      "highlights": [
+        "Summit cave temple",
+        "Bheemeshwari shrine",
+        "Panoramic views"
+      ],
+      "time": "2-3 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈60 km · 1.5-2 hr",
+      "fromHq": "≈15 km from Ramanagara",
+      "reach": "At Avverahalli, 15 km from Ramanagara.",
+      "tips": [
+        "Climb early. The rock is exposed to sun.",
+        "Carry water."
+      ],
+      "mapQuery": "Revanasiddeshwara Betta, Avverahalli, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Revanasiddeshwara Betta",
+          "https://en.wikipedia.org/wiki/Revanasiddeshwara_Betta"
+        ],
+        [
+          "Deccan Herald, Adventures around SRS Betta",
+          "https://deccanherald.com/india/karnataka/adventures-around-srs-betta-3043780"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Sep-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access rules and fee",
+          "Not found. Ask locally."
+        ]
+      ],
+      "id": "manchanabele-dam",
+      "name": "Manchanabele Dam",
+      "cat": "water",
+      "tags": [
+        "dam",
+        "birds",
+        "picnic"
+      ],
+      "area": "Manchanabele, Magadi taluk",
+      "tagline": "A reservoir on the Arkavathi near Savandurga, with a serious drowning risk in the water.",
+      "about": [
+        "The dam is across the Arkavathi, 21 km from Magadi and 14 km from Bidadi. NativePlanet says it is about 40 km from Bengaluru via Magadi road and suits picnics and birdwatching, best September to February.",
+        "Wikipedia warns that the reservoir bed has sudden drops, boulders and deep slush, and says more than 200 people drowned between 2006 and 2011. Do not swim."
+      ],
+      "highlights": [
+        "Reservoir views",
+        "Savandurga in view",
+        "Birdwatching"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈40 km · 1.5 hr",
+      "fromHq": "≈22 km from Ramanagara",
+      "reach": "By road via Magadi road or Dabbaguli village. No public transport details found.",
+      "tips": [
+        "Never swim or wade in. Wikipedia reports more than 200 drownings from 2006 to 2011.",
+        "Carry water and snacks."
+      ],
+      "mapQuery": "Manchanabele Dam, Magadi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Manchanabele",
+          "https://en.wikipedia.org/wiki/Manchanabele"
+        ],
+        [
+          "NativePlanet, Manchinbele Dam",
+          "https://www.nativeplanet.com/savandurga/attractions/manchinbele-dam/"
+        ]
+      ]
+    },
+    {
+      "effort": "Easy",
+      "best": "Oct-Feb",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Public access",
+          "Not stated in any source read."
+        ]
+      ],
+      "id": "thippagondanahalli-reservoir",
+      "name": "Thippagondanahalli Reservoir (TG Halli)",
+      "cat": "water",
+      "tags": [
+        "reservoir",
+        "arkavathi"
+      ],
+      "area": "Magadi road, near Nelamangala",
+      "tagline": "A 1933 reservoir at the meeting of the Arkavathi and Kumudavathi, a drinking water source for western Bengaluru.",
+      "about": [
+        "Wikipedia says the dam, also called Chamarajasagara, is 35 km west of Bengaluru and was inaugurated in 1933 under M. Visvesvaraya. It supplies Bengaluru and is also a recreation spot, mainly in summer.",
+        "Deccan Herald reports water pollution and treatment works in the catchment. Access for visitors is not confirmed, as it is a water supply source."
+      ],
+      "highlights": [
+        "Reservoir views",
+        "Arkavathi catchment"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "≈35 km · 1 hr",
+      "fromHq": "Not confirmed",
+      "reach": "On Magadi road.",
+      "tips": [
+        "Check access first. It is a drinking-water source.",
+        "Avoid going in the water."
+      ],
+      "mapQuery": "Thippagondanahalli Reservoir, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Thippagondanahalli Reservoir",
+          "https://en.wikipedia.org/wiki/Thippagondanahalli_Reservoir"
+        ],
+        [
+          "Deccan Herald, TG Halli reservoir faces threat",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fbengaluru-amid-water-crisis-tg-halli-reservoir-faces-threat-3026221"
+        ]
+      ]
     }
-
   ]
 });
