@@ -43,3 +43,9 @@ for people new to Karnataka (a sister site to "Bangalore Explorer"). Today is 15
   are not duplicated.
 - When done, reply with at most 120 words: file(s) written, number of places, and any
   important current issues you found (closures, bans). No other output.
+
+## Save as you go
+Create your file early (district fields + empty places) and append places in batches of
+3-5 as you finish them, running the validator each time. If you are interrupted, the
+finished places must already be saved. Keep research efficient: 2-4 searches per place
+is usually enough; use WebFetch only when a search snippet is not enough.

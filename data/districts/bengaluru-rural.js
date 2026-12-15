@@ -1,0 +1,192 @@
+KA.add({
+  id: "bengaluru-rural",
+  name: "Bengaluru Rural",
+  kannada: "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+  hq: "Not confirmed",
+  region: "Bengaluru region",
+  fromBlr: "≈35-60 km · 1-2 hr by road",
+  intro: [
+    "Bengaluru Rural is the ring of towns and farmland north and west of the city. It has four taluks: Devanahalli, Doddaballapura, Hosakote and Nelamangala. The district was formed in 1986 when Bengaluru was split in two. In 2007 four southern taluks (Kanakapura, Ramanagara, Magadi and Channapatna) left to form Ramanagara district, now called Bengaluru South.",
+    "The best-known sights are Devanahalli Fort, where Tipu Sultan was born, the Ghati Subramanya temple, the Makalidurga hill fort and the Shivagange hill. Most can be done as day trips. Hesaraghatta is not covered here because it lies in Bengaluru Urban district, and Nandi Hills is in Chikkaballapura district.",
+    "This file is a first pass. Several smaller places named by Karnataka Tourism, such as Nijagal hill, Chikka Madhure, Avathi and Sugganahalli, still need two-source research and are not listed yet."
+  ],
+  bestTime: "October to February. The hill climbs are hot and shadeless from March to May.",
+  reach: "Road: Devanahalli is on the Bengaluru airport road (about 40 km). Doddaballapura and Nelamangala are reached by the Bengaluru-Tumakuru and Doddaballapura roads. Air: Kempegowda International Airport lies inside the district. Rail: Makalidurga and Doddaballapura have railway stations.",
+  festivals: [
+    ["Ghati Subramanya fair", "A well-known fair with a cattle fair held in December at Ghati Subramanya (Wikipedia). Exact dates follow the temple calendar."],
+    ["Shivagange cattle fair", "A month-long cattle fair around January each year, per Wikipedia."]
+  ],
+  food: "Not researched. Highway eateries on the Tumakuru and airport roads are the easiest stops.",
+  verified: "15 Dec 2026",
+  sources: [
+    ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"],
+    ["Bengaluru Rural district website, About district", "https://bangalorerural.nic.in/en/about-disttrict/"],
+    ["Bengaluru Rural district website, Shivagange", "https://bangalorerural.nic.in/en/tourist-place/shivagange"]
+  ],
+  places: [
+    {
+      id: "devanahalli-fort",
+      name: "Devanahalli Fort",
+      cat: "heritage",
+      top: true,
+      tags: ["fort", "tipu sultan", "asi"],
+      area: "Devanahalli",
+      tagline: "A granite fort on the airport road where Hyder Ali and Tipu Sultan lived, with a Vijayanagara-era temple inside.",
+      about: [
+        "The fort covers about 20 acres and has 12 semi-circular bastions. Wikipedia says Malla Baire built a mud fort here in 1501. Hyder Ali later rebuilt it in stone, and Lord Cornwallis captured it in 1791 before it was complete. It is an ASI-protected monument.",
+        "The house where Tipu Sultan was born is inside the fort. Inside the walls you can also see the Venugopalaswamy temple and several smaller shrines."
+      ],
+      highlights: ["Gateways with cut-plaster decoration", "Venugopalaswamy temple", "Tipu Sultan's birthplace and memorial", "Khas Bagh, Tipu's former private garden"],
+      time: "1-1.5 hrs",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈35-40 km · 1-1.5 hr",
+      fromHq: "In Devanahalli town",
+      reach: "Devanahalli is on the road to Kempegowda International Airport, about 5 km from the airport. Buses run from Bengaluru to Devanahalli town.",
+      tips: [
+        "Combine it with the Tipu birthplace memorial and the temple, which are close together.",
+        "Dress modestly for the temple.",
+        "Carry water. Shade inside the fort is limited."
+      ],
+      checkFirst: [["Timings and fee", "No timing or fee was found in the sources read. Ask locally or check ASI Bengaluru Circle."]],
+      mapQuery: "Devanahalli Fort, Devanahalli, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Devanahalli", "https://en.wikipedia.org/wiki/Devanahalli"], ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"]]
+    },
+    {
+      id: "tipu-sultan-birthplace-devanahalli",
+      name: "Tipu Sultan Birthplace Memorial",
+      cat: "heritage",
+      tags: ["tipu sultan", "memorial"],
+      area: "Devanahalli",
+      tagline: "A small memorial with a stone tablet marks where Tipu Sultan was born, a short way outside Devanahalli Fort.",
+      about: [
+        "Wikipedia says Tipu was born in the fort where Hyder Ali and he lived. A memorial about six feet tall with a pillared enclosure and a stone tablet stands a little outside the fort wall.",
+        "Nearby is Khas Bagh, once Tipu's private park. It now has tamarind and mango trees and a small dried pond."
+      ],
+      highlights: ["Memorial pillar and tablet", "Khas Bagh"],
+      time: "30 min",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈35-40 km · 1-1.5 hr",
+      fromHq: "In Devanahalli town",
+      reach: "Same as Devanahalli Fort. Ask for the Tipu Sultan birthplace in town.",
+      tips: ["It is a small stop. Visit it with the fort.", "Do not expect facilities."],
+      checkFirst: [["Exact location and opening", "Only one source described the memorial. Confirm the spot locally."]],
+      mapQuery: "Tipu Sultan birthplace, Devanahalli, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Devanahalli", "https://en.wikipedia.org/wiki/Devanahalli"], ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"]]
+    },
+    {
+      id: "devanahalli-venugopalaswamy-temple",
+      name: "Venugopalaswamy Temple, Devanahalli",
+      cat: "worship",
+      tags: ["temple", "vijayanagara", "carvings"],
+      area: "Devanahalli",
+      tagline: "A Dravidian-style Vishnu temple inside Devanahalli Fort, known for carvings of Ramayana and Krishna scenes.",
+      about: [
+        "Wikipedia calls it the oldest structure in the fort and the most visited. It has a Garuda pillar and black-stone pillars with figures such as Hayagriva and a Kinnara.",
+        "Karnataka Tourism describes it as a Vijayanagara-era temple with Ramayana and Krishna carvings."
+      ],
+      highlights: ["Garuda pillar", "Ramayana and Krishna carvings", "Black-stone pillars"],
+      time: "30-45 min",
+      timings: "Not confirmed",
+      entry: "Free (not confirmed)",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈35-40 km · 1-1.5 hr",
+      fromHq: "In Devanahalli town",
+      reach: "Inside Devanahalli Fort. See the fort entry.",
+      tips: ["Remove footwear at the entrance.", "Dress modestly."],
+      checkFirst: [["Darshan timings", "Not found in sources. Ask at the temple."]],
+      mapQuery: "Venugopalaswamy Temple, Devanahalli, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Devanahalli", "https://en.wikipedia.org/wiki/Devanahalli"], ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"]]
+    },
+    {
+      id: "ghati-subramanya-temple",
+      name: "Ghati Subramanya Temple",
+      cat: "worship",
+      top: true,
+      tags: ["temple", "serpent worship", "fair"],
+      area: "Doddaballapura taluk",
+      tagline: "A 600-year-old temple of Subramanya with a seven-headed cobra image, known for serpent worship and a big December fair.",
+      about: [
+        "Wikipedia gives the temple a recorded history of more than 600 years and says the Ghorpade rulers of Sandur developed it. The main image of Karthikeya (Subramanya) has a seven-headed cobra and is called self-emerged. Narasimha is on the back side, facing west. A large mirror in the sanctum lets devotees see both.",
+        "A well-known fair with a cattle fair is held in December. The Brahmarathotsava chariot festival falls on Pushya Shudda Shashti."
+      ],
+      highlights: ["Subramanya and Narasimha images", "Serpent stones", "December fair"],
+      time: "1-1.5 hrs",
+      timings: "Not confirmed",
+      entry: "Free (not confirmed)",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈60 km · 1.5-2 hr",
+      fromHq: "Not confirmed",
+      reach: "Near Tubagere, off the Doddaballapura road. Wikipedia gives about 60 km from Bengaluru. Road is the practical option.",
+      tips: ["Weekends and the December fair are crowded.", "Dress modestly and remove footwear."],
+      checkFirst: [["Timings", "No timings found in the sources. Check with the temple."]],
+      mapQuery: "Ghati Subramanya Temple, Doddaballapura, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Ghati Subramanya Temple", "https://en.wikipedia.org/wiki/Ghati_Subramanya_Temple"], ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"]]
+    },
+    {
+      id: "makalidurga",
+      name: "Makalidurga Hill Fort",
+      cat: "hills",
+      top: true,
+      tags: ["trek", "fort", "railway"],
+      area: "Doddaballapura taluk",
+      tagline: "A 4 km hill-fort trek beginning at a railway station, with a booking needed from the forest department.",
+      about: [
+        "Wikipedia places Makalidurga about 60 km north of Bengaluru, 10 km past Doddaballapura on the Gauribidanur road. The fort at the summit is at 1,117 m. The summit has fort ruins and an old Shiva temple.",
+        "The route is about 4 km and takes roughly 3 hours. It is rated medium to difficult. The trail begins with a 2 km walk along the railway track from Makalidurga station."
+      ],
+      highlights: ["Fort ruins and Shiva temple at the top", "Views of passing trains"],
+      time: "4-5 hrs",
+      timings: "Trekking 6 am to 5 pm, per Wikipedia. Night trekking is not allowed.",
+      entry: "₹250 per adult including guide (Wikipedia; not confirmed for 2026)",
+      best: "Oct-Feb",
+      effort: "Hard",
+      fromBlr: "≈60 km · 1.5-2 hr",
+      fromHq: "≈10 km from Doddaballapura",
+      reach: "Drive via Doddaballapura towards Gauribidanur. A railway station is at Makalidurga.",
+      tips: ["Book online first. Trekking without a booking is prohibited.", "Carry water. There is little shade.", "Start early."],
+      checkFirst: [["Booking fee and slots", "Wikipedia says ₹250 via Karnataka Tourism. NammaTrip lists Makalidurga on the Aranya Vihara booking system with fees of ₹250-500. Check the live booking page."]],
+      mapQuery: "Makalidurga Hill, Doddaballapura, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Makalidurga", "https://en.wikipedia.org/wiki/Makalidurga"], ["NammaTrip, How to book trek permits in Aranya Vihara", "https://nammatrip.in/blogs/how-to-book-trek-permits-in-aranya-vihara"]]
+    },
+    {
+      id: "shivagange-hill",
+      name: "Shivagange Hill",
+      cat: "hills",
+      top: true,
+      tags: ["pilgrimage", "trek", "temple"],
+      area: "Nelamangala taluk",
+      tagline: "A pilgrimage hill of about 1,368 m with temples, sacred springs and a stepped path, near Dobbaspet.",
+      about: [
+        "The district website says Shivagange is a 1,368 m hill near Nelamangala. The peak looks like a shivalinga and it is also called Dakshina Kashi. Wikipedia lists the Gangadhareshwara and Honnammadevi temples and several sacred pools on the hill.",
+        "Wikipedia gives the path to the top as about 6 km from the foothills, with stone steps, rest stops and safety rails on the steep last section. Monkeys are common."
+      ],
+      highlights: ["Gangadhareshwara temple and Honnammadevi temple", "Sacred springs", "Stepped climb with views"],
+      time: "3-4 hrs",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Moderate",
+      fromBlr: "≈54 km · 1.5 hr",
+      fromHq: "Near Dobbaspet",
+      reach: "Near Dobbaspet off NH48. Wikipedia gives 54 km from Bengaluru and 25 km from Tumakuru.",
+      tips: ["Hold food bags tightly. Monkeys snatch them.", "Go early. Weekends and Mondays during festivals are crowded.", "Carry water."],
+      checkFirst: [["Timings and any trek booking", "Not found. Karnataka Tourism lists the hill but gives no booking details."]],
+      mapQuery: "Shivagange Hill, Dobbaspet, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Bengaluru Rural district website, Shivagange", "https://bangalorerural.nic.in/en/tourist-place/shivagange"], ["Wikipedia, Shivagange", "https://en.wikipedia.org/wiki/Shivagange"]]
+    }
+  ]
+});

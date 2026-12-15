@@ -322,7 +322,8 @@
     if (guide) secs.push(["guide", "Deep guide"]);
     secs.push(["sources", "Sources"]);
 
-    var chips = [CAT_LABEL[p.cat], p.time, has(p.entry) ? "Entry: " + p.entry : "", has(p.effort) ? p.effort + " effort" : ""].filter(has);
+    function short(s) { s = String(s); var m = s.match(/^[^.;(]{1,40}/); var t = m ? m[0].trim() : s; return t.length < s.length ? t + "…" : t; }
+    var chips = [CAT_LABEL[p.cat], p.time, has(p.entry) ? "Entry: " + short(p.entry) : "", has(p.effort) ? p.effort + " effort" : ""].filter(has);
     var h =
       '<header class="hero">' + art(placeArt(p), "art", "Illustration for " + p.name) +
       '<div class="hero-text">' + crumbs([["Home", "#home"], [name, "#d/" + d.id], [p.name]]) +
