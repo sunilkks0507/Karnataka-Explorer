@@ -688,6 +688,111 @@ KA.add({
           "https://www.deccanherald.com/content/74037/forlorn-forsaken-budikote.html"
         ]
       ]
-    }
+    },
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "markandeya-hill-vokkaleri",
+  "name": "Markandeya Hill and Markandeshwara Temple, Vokkaleri",
+  "cat": "hills",
+  "tags": [
+    "hill",
+    "shiva",
+    "reservoir"
+  ],
+  "area": "Vokkaleri, Kolar taluk",
+  "tagline": "A forested hill with a Shiva temple and a reservoir, near Vokkaleri town in Kolar district.",
+  "about": [
+    "Wikipedia describes Markandeya Hill as a hill near Vokkaleri town, named after the sage Markandeya. It is surrounded by thick forest and has a reservoir of the same name.",
+    "The deity at the temple on top is Shiva as Markandeshwara. Wikipedia says the temple has a 15th-century Ganga monument, and also idols of Bhairaveshwara and Nandi."
+  ],
+  "highlights": [
+    "Markandeshwara temple on the hill",
+    "Forest around the hill",
+    "Markandeya reservoir"
+  ],
+  "time": "2-3 hrs",
+  "timings": "Not confirmed",
+  "entry": "Not confirmed",
+  "fromBlr": "Not confirmed",
+  "fromHq": "Not confirmed",
+  "reach": "Vokkaleri is in Kolar district. Reach it by road via Kolar; local transport details were not confirmed.",
+  "tips": [
+    "Carry water and wear shoes with grip if you climb.",
+    "Go early in the day; shade is limited.",
+    "Check road access with locals, as official details were not found."
+  ],
+  "checkFirst": [
+    [
+      "Timings, fee, distance",
+      "None of these were found in the sources read. Confirm locally before travelling."
+    ]
+  ],
+  "mapQuery": "Markandeya Hill, Vokkaleri, Kolar, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Markandeya Hill",
+      "https://en.wikipedia.org/wiki/Markandeya_Hill"
+    ],
+    [
+      "Wikipedia, Kolar district",
+      "https://en.wikipedia.org/wiki/Kolar_district"
+    ]
+  ]
+},
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "mulbagal-anjaneya-sripadaraja-mutt",
+  "name": "Mulbagal: Anjaneya Temple and Sripadaraja Mutt",
+  "cat": "worship",
+  "tags": [
+    "hanuman",
+    "mutt",
+    "vaishnava"
+  ],
+  "area": "Mulbagal town",
+  "tagline": "Two old religious sites in Mulbagal: a Hanuman temple tied to a local Arjuna legend, and the Sripadaraja Mutt.",
+  "about": [
+    "Wikipedia records a local legend that the Hanuman temple at Mulbagal was built by Arjuna after the Mahabharata war, and that the sage Vasishta made the idols of Srinivasa, Padmavati and Rama, Sita and Lakshmana. It is a legend, not a dated fact.",
+    "The Sripadaraja Mutt, of the Madhwacharya lineage, holds the moola brindavana of the 14th-century saint Sripadaraja. Wikipedia says the complex also has a Yoga Narasimha temple and a victory pillar of Akshobhya Teertha."
+  ],
+  "highlights": [
+    "Hanuman temple",
+    "Sripadaraja brindavana",
+    "Yoga Narasimha shrine",
+    "Victory pillar"
+  ],
+  "time": "1-2 hrs",
+  "timings": "Not confirmed",
+  "entry": "Free (not confirmed)",
+  "fromBlr": "≈110 km · 2.5 hr (Wikipedia gives about 110 km on NH75 to the Nangali border; Mulbagal itself is nearer)",
+  "fromHq": "≈25 km from Kolar (not confirmed)",
+  "reach": "Mulbagal is on NH75 (the Bengaluru to Chennai road). Buses and trains stop at Mulbagal; temples are inside town.",
+  "tips": [
+    "Dress modestly and remove footwear.",
+    "Mulbagal dosa is a popular stop on the highway.",
+    "Confirm darshan timings locally."
+  ],
+  "checkFirst": [
+    [
+      "Timings and distances",
+      "Only Wikipedia was found; no official timings or exact distances."
+    ]
+  ],
+  "mapQuery": "Sripadaraja Mutt, Mulbagal, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Mulbagal",
+      "https://en.wikipedia.org/wiki/Mulbagal"
+    ],
+    [
+      "Wikipedia, Kolar district",
+      "https://en.wikipedia.org/wiki/Kolar_district"
+    ]
+  ]
+}
   ]
 });

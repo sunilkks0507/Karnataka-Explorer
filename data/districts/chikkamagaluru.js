@@ -4,14 +4,14 @@ KA.add({
   "kannada": "ಚಿಕ್ಕಮಗಳೂರು",
   "hq": "Chikkamagaluru",
   "region": "Malnad",
-  "fromBlr": "≈245 km · 5 hr by road",
+  "fromBlr": "≈245 km · 5 hr by road (Karnataka Tourism gives 246 km to Kemmangundi and 265 km to Mullayanagiri)",
   "intro": [
     "Chikkamagaluru is a Malnad district of coffee hills, peaks and temple towns. It has the highest peak in Karnataka, Mullayanagiri, and the Kudremukh and Netravathi treks.",
     "Most visitors base themselves in Chikkamagaluru town or Kemmangundi, and add Sringeri, Horanadu and Kalasa for temples. Roads in the hills are narrow, and rain and fog are heavy in the monsoon.",
-    "Forest treks need online permits and are closed at times. Many details here are marked Not confirmed because detail pages could not be opened in this research round."
+    "Forest treks need online permits and are closed at times. The Kudremukh Wildlife Division banned its trails from 14 Jan 2026 for fire risk (Deccan Herald) and reopened Kudremukh, Netravathi, Gangadikal and Kurinjal on 1 June 2026 with mandatory advance booking (Asianet News). Mullayanagiri and Baba Budangiri need an online vehicle booking."
   ],
   "bestTime": "October to February. The rains bring waterfalls and leeches, and trek closures.",
-  "reach": "Road: about 245 km from Bengaluru via Hassan or Tumakuru (distance not confirmed against a source). Rail: Birur and Kadur are the main junctions. Air: nearest major airports are Mangaluru and Bengaluru.",
+  "reach": "Road: about 245-265 km from Bengaluru via Hassan and Belur, or via Tumakuru, Arsikere and Kadur (Karnataka Tourism). Rail: Kadur Junction is about 50 km from Baba Budangiri and Tarikere is the station for Kemmangundi (Karnataka Tourism); Birur is also used. Air: Mangaluru is the nearest airport for most sights, and Shivamogga airport is about 65-70 km from Kemmangundi.",
   "festivals": [
     [
       "Dattajayanthi and Urs at Baba Budangiri",
@@ -20,9 +20,13 @@ KA.add({
     [
       "Kalhatti fair",
       "March or April at Kalhatti Falls, per the district website."
+    ],
+    [
+      "Navaratri and Akshaya Tritiya",
+      "Horanadu sees its biggest crowds at these times (Karnataka Tourism)."
     ]
   ],
-  "food": "Coffee is the local product. Try malnad-style meals in Chikkamagaluru town. Food near remote sights is limited.",
+  "food": "Coffee is the local product, and Karnataka Tourism calls the district the birthplace of Indian coffee. Try malnad-style meals in Chikkamagaluru town. Food near remote sights is limited. Horanadu temple serves free meals three times a day (Karnataka Tourism).",
   "verified": "15 Dec 2026",
   "sources": [
     [
@@ -36,6 +40,18 @@ KA.add({
     [
       "Wikipedia, Chikkamagaluru district",
       "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+    ],
+    [
+      "Karnataka Tourism, Chikkamagaluru destination page",
+      "https://karnatakatourism.org/en/destinations/chikkamagalur/"
+    ],
+    [
+      "Deccan Herald, Trekking temporarily banned in Kudremukh Wildlife Division (15 Jan 2026)",
+      "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929"
+    ],
+    [
+      "Asianet News, Kudremukh trekking reopens June 1 (1 Jun 2026)",
+      "https://newsable.asianetnews.com/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
     ]
   ],
   "places": [
@@ -62,11 +78,11 @@ KA.add({
         "Short steep climb up steps"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Online-booked slots: 6 am to 12 noon and 1 pm to 6 pm, daily (Deccan Herald, Aug 2025)",
+      "entry": "Free to climb (Karnataka Tourism). Vehicle booking fee: ₹50 bike, ₹100 car, ₹150 motor vehicle, ₹200 Tempo Traveller (Deccan Herald, Aug 2025).",
       "best": "Oct-Feb",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈265 km · 5-6 hr (Karnataka Tourism)",
       "fromHq": "≈24 km from Chikkamagaluru town",
       "reach": "Road from Chikkamagaluru town, about 24 km per the district website. Whether private cars can drive up changes with the season and the order of the district administration.",
       "tips": [
@@ -78,15 +94,15 @@ KA.add({
       "checkFirst": [
         [
           "Vehicle access and booking",
-          "2025 news reports (Deccan Herald, The Week, Asianet) describe limits on private vehicles and an online booking system. The current 2026 rule was not confirmed."
+          "Deccan Herald (30 Aug 2025) says online booking at chikkamagaluru.nic.in/en/tourism has been required since 1 Sept 2025, with two daily slots and the fees above. Locals are exempt. Confirm the 2026 system and fees before you go."
+        ],
+        [
+          "Distance from town",
+          "Karnataka Tourism says 12 km from Chikkamagaluru town. The district website says about 24 km. Karnataka Tourism says the trek from Sarpadhari is 3 to 4 km one way."
         ],
         [
           "Height",
-          "The district website says 6,330 ft. Wikipedia gives 1,926 m in the text and 1,925 m in the infobox."
-        ],
-        [
-          "Fees and timings",
-          "Not confirmed"
+          "The district website says 6,330 ft. Karnataka Tourism says 1,930 m. Wikipedia gives 1,926 m in the text and 1,925 m in the infobox."
         ]
       ],
       "mapQuery": "Mullayanagiri Peak, Chikkamagaluru, Karnataka",
@@ -103,9 +119,31 @@ KA.add({
         [
           "Deccan Herald, Online booking must for visitors to Mullayyanagiri",
           "https://www.deccanherald.com/india/karnataka/online-booking-must-for-devotees-visiting-mullayyanagiri-dc-3634001"
+        ],
+        [
+          "Karnataka Tourism, Mullayyanagiri Peak",
+          "https://karnatakatourism.org/en/attractions/mullayyanagiri-peak/"
+        ],
+        [
+          "Deccan Herald, Online booking for Mullayyanagiri, Bababudangiri from Sept 1",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fonline-booking-for-mullayyanagiri-bababudangiri-from-sept-1-3703974"
         ]
       ],
-      "top": true
+      "top": true,
+      "setCheck": [
+        [
+          "Vehicle access and booking",
+          "Deccan Herald (30 Aug 2025) says online booking at chikkamagaluru.nic.in/en/tourism has been required since 1 Sept 2025, with two daily slots and the fees above. Locals are exempt. Confirm the 2026 system and fees before you go."
+        ],
+        [
+          "Distance from town",
+          "Karnataka Tourism says 12 km from Chikkamagaluru town. The district website says about 24 km. Karnataka Tourism says the trek from Sarpadhari is 3 to 4 km one way."
+        ],
+        [
+          "Height",
+          "The district website says 6,330 ft. Karnataka Tourism says 1,930 m. Wikipedia gives 1,926 m in the text and 1,925 m in the infobox."
+        ]
+      ]
     },
     {
       "id": "kudremukh-peak",
@@ -135,7 +173,7 @@ KA.add({
       "best": "Oct-Feb, subject to closures",
       "effort": "Hard",
       "fromBlr": "≈330 km · 7-8 hr",
-      "fromHq": "Not confirmed",
+      "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia). Trailhead is beyond Kalasa.",
       "reach": "Overnight bus or drive from Bengaluru to Kalasa, then a jeep to Mullodi checkpost, where the trek starts.",
       "tips": [
         "Book the permit online in advance. No permits are issued on the spot.",
@@ -147,6 +185,10 @@ KA.add({
         [
           "Current trek status",
           "The Kudremukh guide on this site was last checked on 29 Nov 2026. Closures for fire risk and heavy rain happen every year, so check the Aranya Vihaara portal before you travel."
+        ],
+        [
+          "2026 status",
+          "Trails were banned from 14 Jan 2026 until further notice for fire risk (Deccan Herald, 15 Jan 2026). Asianet News (1 Jun 2026) says Kudremukh, Gangadikal, Netravathi and Kurinjal reopened with mandatory advance booking on Aranya Vihaara, under a new state SOP, and 300 local guides were trained. More hills may open after 15 June. Confirm the current status on the portal."
         ]
       ],
       "mapQuery": "Kudremukh Peak Trek, Mullodi, Chikkamagaluru, Karnataka",
@@ -163,6 +205,18 @@ KA.add({
         [
           "Asianet Newsable, Kudremukh trekking reopens June 1",
           "https://newsable.asianetnews.com/amp/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
+        ],
+        [
+          "Deccan Herald, Trekking banned in Kudremukh Wildlife Division (15 Jan 2026)",
+          "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929"
+        ],
+        [
+          "Asianet News, Kudremukh trekking reopens June 1 (1 Jun 2026)",
+          "https://newsable.asianetnews.com/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
+        ],
+        [
+          "Karnataka Tourism, Kudremukh trek",
+          "https://karnatakatourism.org/en/experiences/kudremukh-trek/"
         ]
       ],
       "top": true,
@@ -196,7 +250,7 @@ KA.add({
       "best": "Oct-Feb, subject to closures",
       "effort": "Moderate",
       "fromBlr": "≈320-330 km · 7-8 hr",
-      "fromHq": "Not confirmed",
+      "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia). Samse is further on.",
       "reach": "Drive or take a bus to Kalasa, then Samse (about 14 km), then a jeep to the trail start.",
       "tips": [
         "Book the permit online first. Check whether your operator includes it.",
@@ -212,6 +266,10 @@ KA.add({
         [
           "District",
           "The peak sits on the Chikkamagaluru and Dakshina Kannada border. The trek starts on the Chikkamagaluru side near Samse, so it is listed here."
+        ],
+        [
+          "2026 status",
+          "Same closure and reopening as Kudremukh: banned from 14 Jan 2026 (Deccan Herald), reopened 1 June 2026 with mandatory online booking (Asianet News). Confirm on Aranya Vihaara."
         ]
       ],
       "mapQuery": "Netravathi Peak Trek, Samse, Karnataka",
@@ -228,6 +286,14 @@ KA.add({
         [
           "Asianet Newsable, Kudremukh trekking reopens June 1",
           "https://newsable.asianetnews.com/amp/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
+        ],
+        [
+          "Deccan Herald, Trekking banned in Kudremukh Wildlife Division (15 Jan 2026)",
+          "https://www.deccanherald.com/india/karnataka/trekking-temporarily-banned-in-kudremukh-wildlife-division-to-prevent-forest-fires-3862929"
+        ],
+        [
+          "Asianet News, Kudremukh trekking reopens June 1 (1 Jun 2026)",
+          "https://newsable.asianetnews.com/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
         ]
       ],
       "top": true,
@@ -256,12 +322,12 @@ KA.add({
         "Link to early coffee growing"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "8 am to 5 pm (Karnataka Tourism). Booking slots: 6 am to 12 noon and 1 pm to 6 pm (Deccan Herald).",
+      "entry": "Free (Karnataka Tourism). Vehicle booking fee: ₹50 bike, ₹100 car, ₹150 motor vehicle, ₹200 Tempo Traveller (Deccan Herald, Aug 2025).",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "North of Chikkamagaluru town (distance Not confirmed)",
+      "fromBlr": "≈250 km · about 6 hr (Karnataka Tourism)",
+      "fromHq": "≈36 km from Chikkamagaluru (Karnataka Tourism)",
       "reach": "By road from Chikkamagaluru town. Hill roads are narrow and steep in places.",
       "tips": [
         "Expect large crowds during Dattajayanthi and the Urs.",
@@ -270,12 +336,12 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Timings and fees",
-          "Not confirmed"
+          "Vehicle booking",
+          "Deccan Herald (30 Aug 2025): visitors to Mullayanagiri and Baba Budangiri must book online from 1 Sept 2025. DC said devotees to the dargah and Seethalayyana temple also need to book. Confirm the 2026 system."
         ],
         [
-          "Festival dates",
-          "The district website names the Urs and Dattajayanthi but gives no dates."
+          "Name and management",
+          "Karnataka Tourism says officials designate the shrine as Inam Dattatreya Peetha and the endowment department lists it as Sri Guru Dattatreya Bababudan Swamy Dargah. Both Hindus and Muslims worship here."
         ]
       ],
       "mapQuery": "Baba Budangiri, Chikkamagaluru, Karnataka",
@@ -292,9 +358,27 @@ KA.add({
         [
           "Thrillophilia, Places to visit in Chikmagalur",
           "https://www.thrillophilia.com/places-to-visit-in-chikmagalur"
+        ],
+        [
+          "Karnataka Tourism, Baba Budangiri",
+          "https://karnatakatourism.org/en/experiences/baba-budangiri-experience/"
+        ],
+        [
+          "Deccan Herald, Online booking for Mullayyanagiri, Bababudangiri from Sept 1",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fonline-booking-for-mullayyanagiri-bababudangiri-from-sept-1-3703974"
         ]
       ],
-      "top": true
+      "top": true,
+      "setCheck": [
+        [
+          "Vehicle booking",
+          "Deccan Herald (30 Aug 2025): visitors to Mullayanagiri and Baba Budangiri must book online from 1 Sept 2025. DC said devotees to the dargah and Seethalayyana temple also need to book. Confirm the 2026 system."
+        ],
+        [
+          "Name and management",
+          "Karnataka Tourism says officials designate the shrine as Inam Dattatreya Peetha and the endowment department lists it as Sri Guru Dattatreya Bababudan Swamy Dargah. Both Hindus and Muslims worship here."
+        ]
+      ]
     },
     {
       "id": "kemmangundi",
@@ -317,12 +401,12 @@ KA.add({
         "Base for Hebbe and Kalhatti falls"
       ],
       "time": "Half a day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 6 pm (Karnataka Tourism)",
+      "entry": "Free (Karnataka Tourism)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈55 km from Chikkamagaluru town",
+      "fromBlr": "≈246 km (Karnataka Tourism)",
+      "fromHq": "≈60 km from Chikkamagaluru (Karnataka Tourism)",
       "reach": "By road via Tarikere or from Chikkamagaluru town. Last stretches have steep bends.",
       "tips": [
         "Fill fuel and carry food. Options are limited.",
@@ -330,8 +414,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Garden timings and entry fee",
-          "Not confirmed"
+          "Rules and gardens",
+          "Karnataka Tourism says entry is free and the hours are 6 am to 6 pm. Closing times for the gardens may differ. Confirm locally."
         ]
       ],
       "mapQuery": "Kemmangundi, Tarikere, Chikkamagaluru, Karnataka",
@@ -348,6 +432,20 @@ KA.add({
         [
           "Karnataka Tourism, Chikkamagaluru",
           "https://karnatakatourism.org/tour-item/chikkamagaluru/"
+        ],
+        [
+          "Karnataka Tourism, Kemmanagundi",
+          "https://karnatakatourism.org/en/destinations/kemmanagundi/"
+        ],
+        [
+          "Wikipedia, Kemmannugundi",
+          "https://en.wikipedia.org/wiki/Kemmannugundi"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Rules and gardens",
+          "Karnataka Tourism says entry is free and the hours are 6 am to 6 pm. Closing times for the gardens may differ. Confirm locally."
         ]
       ]
     },
@@ -372,22 +470,27 @@ KA.add({
         "Walk through coffee estates"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
-      "best": "Aug-Dec",
+      "timings": "Daylight hours. Not confirmed.",
+      "entry": "Not confirmed. Jeep hire is extra.",
+      "best": "Aug-Jan (Karnataka Tourism)",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈8 km from Kemmangundi",
+      "fromBlr": "≈278 km (Karnataka Tourism)",
+      "fromHq": "≈65 km from Chikkamagaluru (Karnataka Tourism)",
       "reach": "From Kemmangundi by jeep or on foot. Road conditions vary.",
       "tips": [
-        "Wear shoes with grip, since rocks near the water are slippery.",
-        "Do not swim in the pool below the falls.",
-        "Carry cash for jeep fares."
+        "Karnataka Tourism says to avoid the monsoon because of slippery rocks, heavy rain and leeches.",
+        "The last 7 km from Kemmangundi is on foot or by local 4x4 jeep.",
+        "Extra hiking is needed to reach the upper fall.",
+        "A small pool at the base is used for a dip and a short swim. Take care."
       ],
       "checkFirst": [
         [
-          "Jeep fare, entry fee and timings",
-          "Not confirmed"
+          "Jeep fares and entry",
+          "Not confirmed. Karnataka Tourism says the last 7 km from Kemmangundi is on foot or by local 4x4 jeep."
+        ],
+        [
+          "Height",
+          "The district website says 554 ft in two stages. Karnataka Tourism says 168 m."
         ]
       ],
       "mapQuery": "Hebbe Falls, Kemmangundi, Karnataka",
@@ -404,6 +507,20 @@ KA.add({
         [
           "Thrillophilia, Places to visit in Chikmagalur",
           "https://www.thrillophilia.com/places-to-visit-in-chikmagalur"
+        ],
+        [
+          "Karnataka Tourism, Hebbe Falls",
+          "https://karnatakatourism.org/en/attractions/hebbe-falls/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Jeep fares and entry",
+          "Not confirmed. Karnataka Tourism says the last 7 km from Kemmangundi is on foot or by local 4x4 jeep."
+        ],
+        [
+          "Height",
+          "The district website says 554 ft in two stages. Karnataka Tourism says 168 m."
         ]
       ]
     },
@@ -428,12 +545,12 @@ KA.add({
         "Santaveri trek route"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Daylight hours. Not confirmed.",
       "entry": "Not confirmed",
       "best": "Aug-Dec",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈10 km from Kemmangundi",
+      "fromBlr": "≈265 km (Karnataka Tourism)",
+      "fromHq": "≈53 km from Chikkamagaluru (Karnataka Tourism)",
       "reach": "By road towards Tarikere from Kemmangundi, then a short walk.",
       "tips": [
         "Respect temple rules.",
@@ -441,12 +558,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Fees and timings",
-          "Not confirmed"
-        ],
-        [
-          "Overnight accommodation",
-          "The district website mentions it. Booking details were not confirmed."
+          "Height and entry",
+          "Karnataka Tourism says 45 m. The district website says 403 ft. No fee was found."
         ]
       ],
       "mapQuery": "Kalhatti Falls, Chikkamagaluru, Karnataka",
@@ -459,6 +572,16 @@ KA.add({
         [
           "Karnataka Tourism, Chikkamagaluru",
           "https://karnatakatourism.org/tour-item/chikkamagaluru/"
+        ],
+        [
+          "Karnataka Tourism, Kalhatti Falls",
+          "https://karnatakatourism.org/en/attractions/kalhatti-falls/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Height and entry",
+          "Karnataka Tourism says 45 m. The district website says 403 ft. No fee was found."
         ]
       ]
     },
@@ -478,9 +601,10 @@ KA.add({
         "Safari seats and stays are booked through the Forest Department. A 2025 Deccan Herald report mentioned plans for more safari trips at Bhadra. Current slots and fees were not confirmed."
       ],
       "highlights": [
-        "Vehicle safari",
-        "Forest camp stay",
-        "Birds, deer, elephants and a chance of big cats"
+        "Jeep safari",
+        "Forest camp stay (Jungle Lodges River Tern Lodge on the reservoir edge)",
+        "More than 250 bird species (Karnataka Tourism)",
+        "Bhadra reservoir boating"
       ],
       "time": "3-4 hrs for a safari",
       "timings": "Not confirmed",
@@ -498,7 +622,7 @@ KA.add({
       "checkFirst": [
         [
           "Safari timings, fees and booking",
-          "Not confirmed. Check bhadratigerreserve.in announcements."
+          "Not confirmed. Check the official Bhadra Tiger Reserve announcements. Wikipedia says the reserve covers about 892 sq km. Karnataka Tourism says over 30 tigers and 20 leopards live there."
         ]
       ],
       "mapQuery": "Muthodi Bhadra Tiger Reserve, Chikkamagaluru, Karnataka",
@@ -515,9 +639,23 @@ KA.add({
         [
           "Deccan Herald, safari trips at Nagarahole and Bhadra",
           "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fgreens-worried-over-more-safari-trips-in-nagarahole-bhadra-tiger-reserves-3596010"
+        ],
+        [
+          "Karnataka Tourism, Bhadra Wildlife Sanctuary and Tiger Reserve",
+          "https://karnatakatourism.org/en/attractions/bhadra-wildlife-sanctuary-and-tiger-reserve/"
+        ],
+        [
+          "Wikipedia, Bhadra Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Bhadra_Wildlife_Sanctuary"
         ]
       ],
-      "top": true
+      "top": true,
+      "setCheck": [
+        [
+          "Safari timings, fees and booking",
+          "Not confirmed. Check the official Bhadra Tiger Reserve announcements. Wikipedia says the reserve covers about 892 sq km. Karnataka Tourism says over 30 tigers and 20 leopards live there."
+        ]
+      ]
     },
     {
       "id": "sringeri-sharada-peetha",
@@ -546,7 +684,7 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈315 km (Karnataka Tourism)",
       "fromHq": "≈100 km from Chikkamagaluru town",
       "reach": "By road from Chikkamagaluru town, Mangaluru or Shivamogga.",
       "tips": [
@@ -556,7 +694,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings",
-          "Not confirmed"
+          "Not confirmed. Karnataka Tourism says it is a 1,200-year-old monastery founded by Adi Shankaracharya and that the Vidyashankara temple mixes Hoysala and Vijayanagara styles."
         ]
       ],
       "mapQuery": "Sringeri Sharada Peetham, Sringeri, Karnataka",
@@ -573,9 +711,19 @@ KA.add({
         [
           "Tripadvisor, Things to do in Chikkamagaluru District",
           "https://www.tripadvisor.in/Attractions-g12393032-Activities-Chikkamagaluru_District_Karnataka.html"
+        ],
+        [
+          "Karnataka Tourism, Sringeri Sharada Peetham",
+          "https://karnatakatourism.org/en/attractions/sringeri-sharada-peetham/"
         ]
       ],
-      "top": true
+      "top": true,
+      "setCheck": [
+        [
+          "Timings",
+          "Not confirmed. Karnataka Tourism says it is a 1,200-year-old monastery founded by Adi Shankaracharya and that the Vidyashankara temple mixes Hoysala and Vijayanagara styles."
+        ]
+      ]
     },
     {
       "id": "horanadu-annapoorneshwari-temple",
@@ -602,17 +750,18 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈320 km (Karnataka Tourism, by the airport distance)",
+      "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia). Horanadu is ≈10 km further.",
       "reach": "By road from Kalasa, about 10 km.",
       "tips": [
-        "Dress modestly.",
-        "Weekends and holidays are crowded."
+        "Dress modestly. Karnataka Tourism says to expect big crowds at Navaratri and Akshaya Tritiya.",
+        "Free meals are served to all visitors three times a day (Karnataka Tourism).",
+        "The temple has basic dharmashala rooms for devotees."
       ],
       "checkFirst": [
         [
           "Timings and meal hours",
-          "Not confirmed"
+          "Not confirmed. Karnataka Tourism says free meals (annaprasadam) are served three times a day."
         ]
       ],
       "mapQuery": "Horanadu Annapoorneshwari Temple, Karnataka",
@@ -625,9 +774,19 @@ KA.add({
         [
           "Wikipedia, Chikkamagaluru district",
           "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+        ],
+        [
+          "Karnataka Tourism, Horanadu Sri Annapoorneshwari Devi",
+          "https://karnatakatourism.org/en/attractions/horanadu-sri-annapoorneshwari-devi/"
         ]
       ],
-      "top": true
+      "top": true,
+      "setCheck": [
+        [
+          "Timings and meal hours",
+          "Not confirmed. Karnataka Tourism says free meals (annaprasadam) are served three times a day."
+        ]
+      ]
     },
     {
       "id": "kalasa-kalaseshwara-temple",
@@ -654,7 +813,7 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈310 km (Wikipedia)",
       "fromHq": "≈90 km from Chikkamagaluru town",
       "reach": "By road via Mudigere. Buses from Bengaluru serve Kalasa.",
       "tips": [
@@ -663,8 +822,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Timings",
-          "Not confirmed"
+          "Timings and entry",
+          "Not confirmed. Wikipedia puts Kalasa 85 km from Chikmagalur and 310 km from Bengaluru, with Horanadu 9 km and Kudremukh National Park 23 km away."
         ]
       ],
       "mapQuery": "Kalaseshwara Temple, Kalasa, Karnataka",
@@ -677,6 +836,20 @@ KA.add({
         [
           "Wikipedia, Chikkamagaluru district",
           "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+        ],
+        [
+          "Karnataka Tourism, Kalasa",
+          "https://karnatakatourism.org/en/destinations/kalasa/"
+        ],
+        [
+          "Wikipedia, Kalasa",
+          "https://en.wikipedia.org/wiki/Kalasa"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and entry",
+          "Not confirmed. Wikipedia puts Kalasa 85 km from Chikmagalur and 310 km from Bengaluru, with Horanadu 9 km and Kudremukh National Park 23 km away."
         ]
       ]
     },
@@ -755,8 +928,8 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "Not confirmed. 50 km from Shivamogga on NH 206 (Wikipedia).",
+      "fromHq": "≈67 km from Chikkamagaluru (Wikipedia)",
       "reach": "By road from Tarikere, about 8 km.",
       "tips": [
         "Combine with Kemmangundi or Bhadra."
@@ -764,7 +937,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings and entry",
-          "Not confirmed"
+          "Not confirmed. Wikipedia says the temple was built in 1196 CE in Hoysala style and is 110 km from Hassan."
         ]
       ],
       "mapQuery": "Amrutheshwara Temple, Amruthapura, Karnataka",
@@ -777,6 +950,16 @@ KA.add({
         [
           "Wikipedia, Chikkamagaluru district",
           "https://en.wikipedia.org/wiki/Chikkamagaluru_district"
+        ],
+        [
+          "Wikipedia, Amruthapura",
+          "https://en.wikipedia.org/wiki/Amruthapura"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and entry",
+          "Not confirmed. Wikipedia says the temple was built in 1196 CE in Hoysala style and is 110 km from Hassan."
         ]
       ]
     },
@@ -948,19 +1131,15 @@ KA.add({
       "best": "All year",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "≈2 km from Chikkamagaluru town",
+      "fromHq": "≈3 km from Chikkamagaluru town (Wikipedia)",
       "reach": "Short drive from Chikkamagaluru town.",
       "tips": [
         "Dress modestly."
       ],
       "checkFirst": [
         [
-          "Claim of being the first Rama temple in South India",
-          "Only the district website says this."
-        ],
-        [
-          "Timings",
-          "Not confirmed"
+          "Timings and entry",
+          "Not confirmed."
         ]
       ],
       "mapQuery": "Kodandarama Swamy Temple, Hiremagalur, Chikkamagaluru",
@@ -973,6 +1152,16 @@ KA.add({
         [
           "Tripadvisor, Things to do in Chikkamagaluru District",
           "https://www.tripadvisor.in/Attractions-g12393032-Activities-Chikkamagaluru_District_Karnataka.html"
+        ],
+        [
+          "Wikipedia, Hiremagalur",
+          "https://en.wikipedia.org/wiki/Hiremagalur"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and entry",
+          "Not confirmed."
         ]
       ]
     },
@@ -1197,15 +1386,15 @@ KA.add({
       "best": "Aug-Jan",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈18 km from Chikkamagaluru (Wikipedia)",
       "reach": "By road from Chikkamagaluru town.",
       "tips": [
         "Check road and water level in the dry months."
       ],
       "checkFirst": [
         [
-          "Location, size and rules",
-          "Not confirmed. Wikipedia names it only as a lake."
+          "Facilities",
+          "Wikipedia says the lake irrigates about 1,560 hectares and that the lack of facilities puts tourists off. Timings and entry not confirmed."
         ]
       ],
       "mapQuery": "Ayyanakere Lake, Chikkamagaluru, Karnataka",
@@ -1218,6 +1407,16 @@ KA.add({
         [
           "Thrillophilia, Places to visit in Chikmagalur",
           "https://www.thrillophilia.com/places-to-visit-in-chikmagalur"
+        ],
+        [
+          "Wikipedia, Ayyanakere",
+          "https://en.wikipedia.org/wiki/Ayyanakere"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Facilities",
+          "Wikipedia says the lake irrigates about 1,560 hectares and that the lack of facilities puts tourists off. Timings and entry not confirmed."
         ]
       ]
     },
@@ -1232,26 +1431,29 @@ KA.add({
       "area": "Near Kemmangundi",
       "tagline": "A viewpoint and short walk named for the Z shape of the trail, listed in travel guides.",
       "about": [
-        "Z Point is listed in travel guides to Chikkamagaluru. It was not on the district website or Wikipedia. Its exact location and rules could not be confirmed here."
+        "Z Point is a viewpoint at Kemmangundi. Karnataka Tourism describes a 3 km trek that starts near Raj Bhavan, winds through forest and ends at a viewpoint with deep valleys on every side. It gets steep near the end.",
+        "Karnataka Tourism also lists Z Point as a sunset spot. Timings and any forest fee were not confirmed."
       ],
       "highlights": [
-        "Viewpoint"
+        "3 km walk through forest",
+        "Valley views",
+        "Sunset"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Kemmangundi gardens are open 6 am to 6 pm (Karnataka Tourism). Trail hours not confirmed.",
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
-      "reach": "Not confirmed.",
+      "fromBlr": "Kemmangundi is ≈246 km from Bengaluru (Karnataka Tourism).",
+      "fromHq": "Kemmangundi is ≈60 km from Chikkamagaluru (Karnataka Tourism).",
+      "reach": "On foot from Raj Bhavan at Kemmangundi, a trek of about 3 km (Karnataka Tourism).",
       "tips": [
         "Ask locally before going, since access rules were not confirmed."
       ],
       "checkFirst": [
         [
-          "Everything",
-          "Only travel listings were found, so treat all details as unverified."
+          "Trail rules",
+          "Not confirmed. Karnataka Tourism says the trail is steep near the end, so wear proper shoes and carry water."
         ]
       ],
       "mapQuery": "Z Point, Kemmangundi, Karnataka",
@@ -1264,6 +1466,16 @@ KA.add({
         [
           "Tripadvisor, Things to do in Chikkamagaluru District",
           "https://www.tripadvisor.in/Attractions-g12393032-Activities-Chikkamagaluru_District_Karnataka.html"
+        ],
+        [
+          "Karnataka Tourism, Kemmanagundi",
+          "https://karnatakatourism.org/en/destinations/kemmanagundi/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Trail rules",
+          "Not confirmed. Karnataka Tourism says the trail is steep near the end, so wear proper shoes and carry water."
         ]
       ]
     },
@@ -1312,6 +1524,400 @@ KA.add({
           "https://www.tripadvisor.in/Attractions-g12393032-Activities-Chikkamagaluru_District_Karnataka.html"
         ]
       ]
+    },
+    {
+      "effort": "Easy",
+      "checkFirst": [
+        [
+          "Everything",
+          "Only one Karnataka Tourism line was found. Confirm on the ground."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "hirekolale-lake",
+      "name": "Hirekolale Lake",
+      "cat": "water",
+      "tags": [
+        "lake",
+        "boating"
+      ],
+      "area": "Near Chikkamagaluru town",
+      "tagline": "A scenic lake near Chikkamagaluru with boating, listed by Karnataka Tourism among places near Mullayanagiri.",
+      "about": [
+        "Karnataka Tourism lists Hirekolale Lake among the places to visit around Mullayanagiri, describing it as a scenic lake with boating facilities.",
+        "No Wikipedia page exists for it, and its timings, boating fees and exact distance were not found in sources opened. Treat all details as unconfirmed."
+      ],
+      "highlights": [
+        "Lake views",
+        "Boating (Karnataka Tourism)"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Chikkamagaluru town. Exact route not confirmed.",
+      "tips": [
+        "Ask locally about boating hours before you go."
+      ],
+      "mapQuery": "Hirekolale Lake, Chikkamagaluru, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Mullayyanagiri Peak (lists Hirekolale Lake)",
+          "https://karnatakatourism.org/en/attractions/mullayyanagiri-peak-2/"
+        ],
+        [
+          "Karnataka Tourism, Chikkamagaluru",
+          "https://karnatakatourism.org/en/destinations/chikkamagalur/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Hard",
+      "checkFirst": [
+        [
+          "Permits and rules",
+          "Only Trawell was opened. Whether a forest permit is needed was not confirmed."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "ballalarayana-durga",
+      "name": "Ballalarayana Durga Fort",
+      "cat": "heritage",
+      "tags": [
+        "fort",
+        "trek",
+        "Hoysala",
+        "ruins"
+      ],
+      "area": "Durgadahalli, Mudigere taluk",
+      "tagline": "A ruined Hoysala-era hill fort reached by a short but difficult trek from Kalabhairaveshwara temple at Durgadahalli.",
+      "about": [
+        "Trawell says the fort, now in ruins, was built in the 12th century by the wife of the Hoysala king Veera Ballala I. The trail starts at the Kalabhairaveshwara temple at Durgadahalli and the fort is about 3 km away, roughly 1.5 hours on foot.",
+        "Trawell rates the trek difficult and advises against the rainy season because of slippery rock, leeches and hard-to-cross streams. Bandaje Falls, often combined with it, is in Dakshina Kannada, not here, so it is not listed in this district."
+      ],
+      "highlights": [
+        "Ruined fort walls on a hill",
+        "Views over the Western Ghats",
+        "Trek from Durgadahalli"
+      ],
+      "time": "Half a day",
+      "timings": "6 am to 6 pm (Trawell)",
+      "entry": "Free (Trawell)",
+      "best": "Nov-May (Trawell)",
+      "fromHq": "≈72 km from Chikkamagaluru (Trawell)",
+      "reach": "By road to Durgadahalli (Mudigere taluk). Jeeps and SUVs can go about 1 km up a mud road toward the trailhead (Trawell).",
+      "tips": [
+        "Carry water. Avoid the monsoon.",
+        "Start early so you are down before dark.",
+        "Wear shoes with grip."
+      ],
+      "mapQuery": "Ballalarayana Durga Fort, Durgadahalli, Mudigere",
+      "sources": [
+        [
+          "Trawell, Ballarayana Durga Fort Trek",
+          "https://trawell.in/karnataka/chikmagalur/ballarayana-durga-fort-trek"
+        ],
+        [
+          "Wikipedia, Mudigere",
+          "https://en.wikipedia.org/wiki/Mudigere"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Easy",
+      "checkFirst": [
+        [
+          "Timings",
+          "Only Trawell was opened. Confirm at the temple."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "devaramane-kalabhairaveshwara",
+      "name": "Devaramane (Kalabhairaveshwara Temple)",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "viewpoint",
+        "hill"
+      ],
+      "area": "Devaramane, Mudigere taluk",
+      "tagline": "A hilltop Kalabhairaveshwara temple with a pond and a nearby viewpoint. It is in Chikkamagaluru district, not Hassan.",
+      "about": [
+        "Wikipedia places the village of Devaramane in Mudigere taluk of Chikkamagaluru district. Trawell lists the Kalabhairaveshwara temple on a hill with a pond in front, and a viewpoint about 200 m away.",
+        "Trawell gives timings of 6 am to 6 pm and free entry. Nearby trekking options include the Ettinabhuja hill and the Kapila fishing camp (about 15 km away)."
+      ],
+      "highlights": [
+        "Hilltop temple and pond",
+        "Viewpoint nearby",
+        "Trek options nearby"
+      ],
+      "time": "1-2 hrs",
+      "timings": "6 am to 6 pm (Trawell)",
+      "entry": "Free (Trawell)",
+      "best": "Oct-Feb",
+      "fromHq": "≈52 km from Chikkamagaluru (Trawell)",
+      "reach": "By road in Mudigere taluk. Exact route not confirmed.",
+      "tips": [
+        "Roads in the ghats are narrow, and mist is common in the monsoon.",
+        "Ask locally about temple timings."
+      ],
+      "mapQuery": "Devaramane Kalabhairaveshwara Temple, Mudigere",
+      "sources": [
+        [
+          "Wikipedia, Devaramane",
+          "https://en.wikipedia.org/wiki/Devaramane"
+        ],
+        [
+          "Trawell, Devaramane",
+          "https://trawell.in/karnataka/chikmagalur/devaramane"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Easy",
+      "checkFirst": [
+        [
+          "Everything",
+          "Only one Karnataka Tourism line was found."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "duggappan-katte-kalasa",
+      "name": "Duggappan Katte (Kalasa viewpoint)",
+      "cat": "hills",
+      "tags": [
+        "viewpoint",
+        "Kalasa"
+      ],
+      "area": "Kalasa",
+      "tagline": "A viewpoint over Kalasa town and the valley, listed by Karnataka Tourism.",
+      "about": [
+        "Karnataka Tourism lists Duggappan Katte as a scenic viewpoint overlooking the whole of Kalasa town and valley.",
+        "Timings, fee and the exact route were not found in sources opened."
+      ],
+      "highlights": [
+        "View over Kalasa town and valley"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia)",
+      "reach": "In Kalasa town. Route not confirmed.",
+      "tips": [
+        "Combine with the Kalaseshwara temple."
+      ],
+      "mapQuery": "Duggappan Katte, Kalasa, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Kalasa",
+          "https://karnatakatourism.org/en/destinations/kalasa/"
+        ],
+        [
+          "Wikipedia, Kalasa",
+          "https://en.wikipedia.org/wiki/Kalasa"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Easy",
+      "checkFirst": [
+        [
+          "Garden hours",
+          "Not separately confirmed."
+        ]
+      ],
+      "fromBlr": "≈246 km (Karnataka Tourism)",
+      "id": "raj-bhavan-rock-garden-kemmangundi",
+      "name": "Raj Bhavan and Rock Garden, Kemmangundi",
+      "cat": "garden",
+      "tags": [
+        "garden",
+        "viewpoint",
+        "sunset"
+      ],
+      "area": "Kemmangundi",
+      "tagline": "The former Governor's summer residence and a horticulture department rock garden, with sunset views.",
+      "about": [
+        "Karnataka Tourism says Raj Bhavan once served as the Governor's summer residence and now gives visitors sweeping hill views, especially at sunset. Next to it the Horticulture Department maintains a Rock Garden with rock-cut paths and seasonal flowers.",
+        "Kemmangundi is open 6 am to 6 pm with free entry per Karnataka Tourism. The garden's own hours were not separately confirmed."
+      ],
+      "highlights": [
+        "Sunset views",
+        "Rock Garden paths and flowers",
+        "Start of the Z Point walk"
+      ],
+      "time": "1 hr",
+      "timings": "Kemmangundi: 6 am to 6 pm (Karnataka Tourism)",
+      "entry": "Free (Karnataka Tourism, for Kemmangundi)",
+      "best": "Sep-May",
+      "fromHq": "≈60 km from Chikkamagaluru (Karnataka Tourism)",
+      "reach": "At Kemmangundi, by road from Tarikere or Birur.",
+      "tips": [
+        "Go late afternoon for sunset.",
+        "Check garden hours with the horticulture department."
+      ],
+      "mapQuery": "Raj Bhavan Kemmangundi, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Kemmanagundi",
+          "https://karnatakatourism.org/en/destinations/kemmanagundi/"
+        ],
+        [
+          "Wikipedia, Kemmannugundi",
+          "https://en.wikipedia.org/wiki/Kemmannugundi"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Easy",
+      "checkFirst": [
+        [
+          "Timings",
+          "Not confirmed."
+        ]
+      ],
+      "fromBlr": "≈315 km (Karnataka Tourism, Sringeri)",
+      "id": "vidyashankara-temple-sringeri",
+      "name": "Vidyashankara Temple, Sringeri",
+      "cat": "heritage",
+      "tags": [
+        "temple",
+        "Vijayanagara",
+        "Hoysala",
+        "zodiac"
+      ],
+      "area": "Sringeri",
+      "tagline": "A 14th-century temple at Sringeri that mixes Hoysala and Vijayanagara styles, known for zodiac pillars.",
+      "about": [
+        "Karnataka Tourism says the Vidyashankara temple in Sringeri was built in the 14th century and blends Hoysala and Vijayanagara styles. It is known for zodiac carvings.",
+        "It stands inside the Sringeri Sharada Peetham complex. Timings and fees were not found in sources opened; the Peetham sets temple hours."
+      ],
+      "highlights": [
+        "Zodiac pillars",
+        "Mixed Hoysala and Vijayanagara architecture"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Free (not confirmed)",
+      "best": "Oct-Feb",
+      "fromHq": "≈100 km from Chikkamagaluru (district page, existing entry)",
+      "reach": "In Sringeri town, next to the Sharada Peetha.",
+      "tips": [
+        "Dress modestly and remove footwear."
+      ],
+      "mapQuery": "Vidyashankara Temple, Sringeri",
+      "sources": [
+        [
+          "Karnataka Tourism, Sringeri",
+          "https://karnatakatourism.org/en/destinations/sringeri/"
+        ],
+        [
+          "Karnataka Tourism, Sringeri Sharada Peetham",
+          "https://karnatakatourism.org/en/attractions/sringeri-sharada-peetham/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Moderate",
+      "checkFirst": [
+        [
+          "Everything",
+          "Only brief Karnataka Tourism mentions were found."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "sirimane-falls-sringeri",
+      "name": "Sirimane Falls",
+      "cat": "falls",
+      "tags": [
+        "waterfall",
+        "Sringeri"
+      ],
+      "area": "Near Sringeri",
+      "tagline": "A cascade near Sringeri that Karnataka Tourism lists as a peaceful stop in green forest.",
+      "about": [
+        "Karnataka Tourism lists Sirimane Falls near Sringeri and, on its Barkana Falls page, puts it about 48 km from Barkana.",
+        "Height, fee and timings were not found in sources opened."
+      ],
+      "highlights": [
+        "Forest waterfall near Sringeri"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Jul-Dec",
+      "fromHq": "Not confirmed",
+      "reach": "By road near Sringeri.",
+      "tips": [
+        "Avoid it in heavy rain, since paths are slippery."
+      ],
+      "mapQuery": "Sirimane Falls, Sringeri",
+      "sources": [
+        [
+          "Karnataka Tourism, Sringeri",
+          "https://karnatakatourism.org/en/destinations/sringeri/"
+        ],
+        [
+          "Karnataka Tourism, Barkana Falls",
+          "https://karnatakatourism.org/en/attractions/barkana-falls/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "effort": "Moderate",
+      "checkFirst": [
+        [
+          "Access",
+          "Not confirmed."
+        ]
+      ],
+      "fromBlr": "Not confirmed",
+      "id": "hanuman-gundi-falls",
+      "name": "Hanuman Gundi Falls",
+      "cat": "falls",
+      "tags": [
+        "waterfall",
+        "Kudremukh"
+      ],
+      "area": "Kudremukh region",
+      "tagline": "A waterfall in the Kudremukh area that Karnataka Tourism suggests as a stop after the peak trek.",
+      "about": [
+        "Karnataka Tourism lists Hanuman Gundi Falls as a popular waterfall in the Kudremukh region, and suggests visiting it after the trek.",
+        "Height, entry fee, timings and the road to it were not found in sources opened. Check whether the route is open, since Kudremukh National Park rules apply."
+      ],
+      "highlights": [
+        "Waterfall in Kudremukh forest"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Jul-Dec",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Kalasa. Route not confirmed.",
+      "tips": [
+        "Ask the forest department about access in the monsoon."
+      ],
+      "mapQuery": "Hanuman Gundi Falls, Kudremukh",
+      "sources": [
+        [
+          "Karnataka Tourism, Kudremukh Hills",
+          "https://karnatakatourism.org/en/attractions/kudremukh-hills/"
+        ],
+        [
+          "Karnataka Tourism, Kudremukh trek",
+          "https://karnatakatourism.org/en/experiences/kudremukh-trek/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

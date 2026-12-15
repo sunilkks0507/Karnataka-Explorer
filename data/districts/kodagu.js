@@ -4,21 +4,25 @@ KA.add({
   "kannada": "ಕೊಡಗು",
   "hq": "Madikeri",
   "region": "Malnad",
-  "fromBlr": "≈250 km · 5-6 hr by road (Madikeri; hours not confirmed)",
+  "fromBlr": "≈250 km · 5-6 hr by road (Madikeri; Karnataka Tourism gives about 250 km)",
   "intro": [
     "Kodagu (Coorg) is a hill district with coffee estates, waterfalls and forests. Wikipedia lists five taluks: Madikeri, Virajpet, Somwarpet, Ponnampet and Kushalanagar. Madikeri is the district HQ.",
     "Most sights are near Madikeri or Kushalnagar. Waterfalls are at their best in and just after the monsoon. Many trek and forest rules have changed recently, so check before you plan treks.",
-    "Namdroling Monastery at Bylakuppe is in Mysuru district and is listed there."
+    "Namdroling Monastery at Bylakuppe is in Mysuru district and is listed there. Nagarahole safaris were suspended on 7 Nov 2025 and resumed in phases in 2026 with fewer vehicles and shorter hours (Deccan Herald, 19 Feb 2026)."
   ],
   "bestTime": "October to March for treks and views. July to November for waterfalls.",
-  "reach": "Road is the practical way. Madikeri is about 248 km from Bengaluru (one source). Mysuru Junction is the nearest major rail station (Karnataka Tourism cites it); the nearest airport is not confirmed.",
+  "reach": "Road is the practical way. Madikeri is about 250 km from Bengaluru and about 140 km from Mangaluru (Karnataka Tourism). Kannur airport in Kerala is about 90 km from Madikeri, with Mangaluru (about 140 km) and Mysuru (about 120 km) as other options. Train links are limited: Karnataka Tourism names Sakleshpur (about 100 km) and Subramanya Road (about 86 km) as the nearest stations, and Mysuru Junction is the main rail hub. Madikeri has good bus service from Bengaluru and Mysuru.",
   "festivals": [
     [
-      "Kaveri Sankramana",
-      "Annual festival at Talacauvery. Date not confirmed."
+      "Kaveri Sankramana (Tula Sankramana)",
+      "Held at Talacauvery to mark the birth of the Kaveri. Karnataka Tourism lists it with no date. It usually falls in mid-October, but check the date each year."
+    ],
+    [
+      "Kailpodh",
+      "Annual Kodava festival where weapons and guns are worshipped (Karnataka Tourism, Coorg page). Dates not confirmed."
     ]
   ],
-  "food": "Not confirmed.",
+  "food": "Kodava food is meat-heavy and uses roasted spices, coconut, tamarind and Kodagu black pepper. Karnataka Tourism describes Korri Gassi (Coorg chicken curry) as the signature dish, found in Madikeri homestays and Coorgi restaurants such as Coorg Cuisine in Madikeri. Coorg coffee is the local drink.",
   "verified": "15 Dec 2026",
   "sources": [
     [
@@ -32,6 +36,14 @@ KA.add({
     [
       "Yatradham, places to visit in Madikeri",
       "https://blog.yatradham.org/best-places-to-visit-in-madikeri/"
+    ],
+    [
+      "Karnataka Tourism, Coorg destination page",
+      "https://karnatakatourism.org/en/destinations/coorg/"
+    ],
+    [
+      "Deccan Herald, Safaris to resume with reduced duration, vehicle numbers (19 Feb 2026)",
+      "https://www.deccanherald.com/india/karnataka/safaris-to-resume-with-reduced-duration-vehicle-numbers-3903768"
     ]
   ],
   "places": [
@@ -285,11 +297,11 @@ KA.add({
       "entry": "Free",
       "best": "Oct-Mar. Avoid heavy rain.",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed (Madikeri is about 250 km from Bengaluru)",
       "checkFirst": [
         [
-          "Distance",
-          "Not found in the sources opened. Check a map."
+          "Distance from Bengaluru",
+          "No source gave a direct figure. Add about 48 km to the Madikeri distance."
         ],
         [
           "Festival date",
@@ -312,7 +324,7 @@ KA.add({
         "Temple",
         "Hill steps and views"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "≈48 km from Madikeri, ≈8 km from Bhagamandala (Wikipedia)",
       "reach": "By road. Usually combined with Bhagamandala. Taxis from Madikeri are the practical option.",
       "tips": [
         "Roads can be foggy in the monsoon.",
@@ -331,6 +343,20 @@ KA.add({
         [
           "India Guide, Coorg timings and fees",
           "https://india-guide.in/destinations/coorg/timings"
+        ],
+        [
+          "Wikipedia, Talakaveri",
+          "https://en.wikipedia.org/wiki/Talakaveri"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Distance from Bengaluru",
+          "No source gave a direct figure. Add about 48 km to the Madikeri distance."
+        ],
+        [
+          "Festival date",
+          "Kaveri Sankramana is named by Karnataka Tourism with no date."
         ]
       ]
     },
@@ -341,15 +367,15 @@ KA.add({
         "Kaveri"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Temple hours not confirmed. The sangama is an open riverside spot.",
       "entry": "Free (not confirmed)",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. About 33 km beyond Madikeri, which is about 250 km from Bengaluru.",
       "checkFirst": [
         [
-          "Timings, fees, road access",
-          "Not found in sources. Ask locally."
+          "Temple timings and fees",
+          "No source opened gave temple hours. Ask locally."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -360,13 +386,14 @@ KA.add({
       "tagline": "The meeting point of the Kaveri, Kannika and a third river said to flow underground. A temple town.",
       "about": [
         "Wikipedia says the Kaveri and Kannika meet at Bhagamandala. A third river, the Sujyothi, is believed to join underground, so the spot is called Triveni Sangama.",
-        "It is on the way to Talacauvery."
+        "It is on the way to Talacauvery.",
+        "Wikipedia says the Kaveri is joined here by the Kannike and the mythical Sujyothi river. The Bhagandeshwara temple is a short distance from the sangama and is built in the coastal (Karavali) style. Bhagamandala is connected by paved roads and by government and private buses from Madikeri and Virajpet."
       ],
       "highlights": [
         "The sangama",
         "The temple"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "≈33 km from Madikeri (Wikipedia)",
       "reach": "By road, usually combined with Talacauvery.",
       "tips": [
         "Check road conditions in the monsoon."
@@ -380,6 +407,16 @@ KA.add({
         [
           "Yatradham, places to visit in Madikeri",
           "https://blog.yatradham.org/best-places-to-visit-in-madikeri/"
+        ],
+        [
+          "Wikipedia, Bhagamandala",
+          "https://en.wikipedia.org/wiki/Bhagamandala"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Temple timings and fees",
+          "No source opened gave temple hours. Ask locally."
         ]
       ]
     },
@@ -394,7 +431,7 @@ KA.add({
       "entry": "Varies by source. See Check first.",
       "best": "Oct-May",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. Kushalnagar is about 95 km from Mysuru (Wikipedia).",
       "checkFirst": [
         [
           "Entry fee",
@@ -444,6 +481,20 @@ KA.add({
         [
           "Yatradham, places to visit in Madikeri",
           "https://blog.yatradham.org/best-places-to-visit-in-madikeri/"
+        ],
+        [
+          "Wikipedia, Dubare",
+          "https://en.wikipedia.org/wiki/Dubare"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Entry fee",
+          "Karnataka Tourism: ₹20 entry, activities ₹500 to ₹800. India Guide (Coorg page): ₹90 Indians, ₹1,437 foreigners. India Guide (Madikeri page): ₹900 / ₹1,800. Yatradham: ₹1,310 day visit, ₹670 activities. Confirm at the gate."
+        ],
+        [
+          "Timings",
+          "Yatradham lists 10 am to 12 pm and 4 pm to 5 pm. Others list 9 to 11 am and 4:30 to 5:30 pm."
         ]
       ]
     },
@@ -454,15 +505,15 @@ KA.add({
         "bamboo"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm, daily (TravelTriangle)",
+      "entry": "About ₹10 (TravelTriangle). Boating and elephant rides cost extra.",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. About 95 km from Mysuru and 30 km from Madikeri (Wikipedia).",
       "checkFirst": [
         [
           "Timings and fees",
-          "Not confirmed. Check before visiting."
+          "TravelTriangle gives 9 am to 5 pm and about ₹10. No official page opened. Confirm at the gate."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -477,9 +528,12 @@ KA.add({
       ],
       "highlights": [
         "The island park",
-        "Riverside walks"
+        "Riverside walks",
+        "Shallow, safe bathing points along the river (Wikipedia)",
+        "Boating and elephant rides",
+        "Forest department guest house and treetop bamboo cottages (Wikipedia)"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "≈30 km from Madikeri, ≈3 km from Kushalnagar (Wikipedia)",
       "reach": "By road near Kushalnagar. Close to Dubare, so often combined.",
       "tips": [
         "Combine with Dubare Elephant Camp."
@@ -493,6 +547,20 @@ KA.add({
         [
           "Trawell, Cauvery Nisargadhama",
           "https://www.trawell.in/karnataka/coorg/cauvery-nisargadhama"
+        ],
+        [
+          "Wikipedia, Nisargadhama",
+          "https://en.wikipedia.org/wiki/Nisargadhama"
+        ],
+        [
+          "TravelTriangle, Chiklihole Reservoir and nearby attractions",
+          "https://traveltriangle.com/blog/chiklihole-reservoir"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and fees",
+          "TravelTriangle gives 9 am to 5 pm and about ₹10. No official page opened. Confirm at the gate."
         ]
       ]
     },
@@ -503,15 +571,15 @@ KA.add({
         "Brahmagiri"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Open year-round (Karnataka Tourism). Hours not confirmed.",
       "entry": "Not confirmed",
-      "best": "Not confirmed",
+      "best": "Jun-Nov. Thin in Dec-Feb (Karnataka Tourism)",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Timings, fee, road",
-          "Not confirmed."
+          "Timings and fee",
+          "Karnataka Tourism says the falls are open year-round but gives no hours or fee. Confirm at the gate."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -528,10 +596,12 @@ KA.add({
         "The falls",
         "Rameshwara temple"
       ],
-      "fromHq": "Not confirmed",
-      "reach": "By road in South Kodagu. Exact access not confirmed.",
+      "fromHq": "Not confirmed. South Kodagu, near Srimangala.",
+      "reach": "By road in South Kodagu. Karnataka Tourism says a forest trail of about 1 km each way leads to the falls. Brahmagiri sanctuary's nearest town is Srimangala (Karnataka Tourism).",
       "tips": [
-        "Do not enter fast water."
+        "Do not enter fast water. Karnataka Tourism advises against swimming because of strong currents and sudden drop-offs.",
+        "The trail is a walk of about 1 km each way through forest and can be slippery.",
+        "The Rameshwara temple on the path draws crowds at Shivaratri."
       ],
       "mapQuery": "Iruppu Falls, Kodagu",
       "sources": [
@@ -542,6 +612,16 @@ KA.add({
         [
           "Wikipedia, Kodagu district",
           "https://en.wikipedia.org/wiki/Kodagu_district"
+        ],
+        [
+          "Karnataka Tourism, Iruppu Falls",
+          "https://karnatakatourism.org/en/attractions/iruppu-falls/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and fee",
+          "Karnataka Tourism says the falls are open year-round but gives no hours or fee. Confirm at the gate."
         ]
       ]
     },
@@ -552,19 +632,19 @@ KA.add({
         "highest peak"
       ],
       "time": "Half a day",
-      "timings": "Not confirmed",
+      "timings": "Day trek only. Camping is not allowed, so return before sunset (Karnataka Tourism).",
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈260 km (Karnataka Tourism)",
       "checkFirst": [
         [
           "Permit, fee and whether the trek is open",
-          "Not confirmed. Ask Kodagu forest department."
+          "Not confirmed for 2026. Check with the Kodagu forest department before you go."
         ],
         [
-          "Height",
-          "1,748 m (Karnataka Tourism) vs 1,750 m (Wikipedia)."
+          "Height and rank",
+          "Karnataka Tourism gives 1,748 m. Its attraction page says second highest in Karnataka, while its Coorg page says third highest. Wikipedia gives 1,750 m."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -582,10 +662,12 @@ KA.add({
         "Shola forest",
         "Nalaknad Palace"
       ],
-      "fromHq": "Not confirmed",
-      "reach": "By road to Kakkabe, then the trailhead. Not confirmed.",
+      "fromHq": "≈43 km from Madikeri (Karnataka Tourism)",
+      "reach": "By road to Napoklu (public transport reaches here, about 20 km from the peak), then hire a jeep to Nalaknad Palace, the start of the trek (Karnataka Tourism). The trail is about 7 km one way and rated Easy.",
       "tips": [
-        "Carry water and start early."
+        "Carry water and start early. Camping is not allowed, so you must be back before sunset.",
+        "Most people hire a jeep from Napoklu to Nalaknad Palace, the trailhead.",
+        "The trail is about 7 km one way on grassy slopes and through shola forest."
       ],
       "mapQuery": "Tadiandamol Peak, Kodagu",
       "sources": [
@@ -596,6 +678,20 @@ KA.add({
         [
           "Wikipedia, Kodagu district",
           "https://en.wikipedia.org/wiki/Kodagu_district"
+        ],
+        [
+          "Karnataka Tourism, Tadiandamol",
+          "https://karnatakatourism.org/en/attractions/tadiandamol/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Permit, fee and whether the trek is open",
+          "Not confirmed for 2026. Check with the Kodagu forest department before you go."
+        ],
+        [
+          "Height and rank",
+          "Karnataka Tourism gives 1,748 m. Its attraction page says second highest in Karnataka, while its Coorg page says third highest. Wikipedia gives 1,750 m."
         ]
       ]
     },
@@ -605,16 +701,20 @@ KA.add({
         "forest",
         "trek"
       ],
-      "time": "Not confirmed",
-      "timings": "Not confirmed",
+      "time": "Half a day to a full day",
+      "timings": "Sunrise to sunset, with prior permit for trekking (Karnataka Tourism)",
       "entry": "Not confirmed",
-      "best": "Oct-Mar",
+      "best": "Oct-May (Karnataka Tourism)",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Entry and trek rules",
-          "Not confirmed."
+          "Entry fee and trek rules",
+          "Karnataka Tourism says a permit is needed for trekking but gives no fee. Ask the forest department."
+        ],
+        [
+          "Peak height",
+          "Karnataka Tourism gives the Brahmagiri peak as 1,608 m."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -628,11 +728,13 @@ KA.add({
         "Entry rules, trek access and booking are not confirmed."
       ],
       "highlights": [
-        "Forest and grassland",
-        "Wildlife"
+        "Evergreen forest, shola grassland and streams",
+        "Brahmagiri peak at about 1,608 m",
+        "Trek from Iruppu Falls to Brahmagiri peak (Karnataka Tourism)",
+        "Elephants, tigers, gaur and wild dogs live here, though sightings are not guaranteed"
       ],
-      "fromHq": "Not confirmed",
-      "reach": "By road in South Kodagu. Not confirmed.",
+      "fromHq": "Not confirmed. Nearest town is Srimangala.",
+      "reach": "Via Virajpet and Gonikoppal; nearest town Srimangala. Kannur airport is about 90 km, Mangaluru about 180 km, Mysuru rail about 110 km (Karnataka Tourism).",
       "tips": [
         "Ask the forest department about trek rules before going."
       ],
@@ -645,6 +747,20 @@ KA.add({
         [
           "Wikipedia, Kodagu district",
           "https://en.wikipedia.org/wiki/Kodagu_district"
+        ],
+        [
+          "Karnataka Tourism, Brahmagiri Wildlife Sanctuary",
+          "https://karnatakatourism.org/en/experiences/brahmagiri-wildlife-sanctuary-experience/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Entry fee and trek rules",
+          "Karnataka Tourism says a permit is needed for trekking but gives no fee. Ask the forest department."
+        ],
+        [
+          "Peak height",
+          "Karnataka Tourism gives the Brahmagiri peak as 1,608 m."
         ]
       ]
     },
@@ -654,16 +770,20 @@ KA.add({
         "peak",
         "booking"
       ],
-      "time": "Full day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
-      "best": "Oct-Feb",
+      "time": "Full day (Karnataka Tourism says about 25-28 km, usually over two days)",
+      "timings": "Start at 5:30 am (Kukke Subramanya side, per March 2026 report). Kodagu side hours not confirmed.",
+      "entry": "Fee not confirmed. Online booking is mandatory on the Kukke Subramanya side.",
+      "best": "Oct-May (Karnataka Tourism)",
       "effort": "Hard",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. Kukke Subramanya is ≈280 km from Bengaluru (Karnataka Tourism).",
       "checkFirst": [
         [
-          "Whether the trek is open, booking and overnight rules",
-          "Headlines say booking is mandatory and overnight stays are banned. Not confirmed for the Kodagu side. Check news and forest department."
+          "Which side is open and booking rules",
+          "A March 2026 report (Asianet News) says the Kukke Subramanya route now needs online booking, with 150 trekkers a day and no overnight stays inside the sanctuary. It is not confirmed whether the Kodagu (Somwarpet) side follows the same rules. Check Aranya Vihaara."
+        ],
+        [
+          "Trek length",
+          "Karnataka Tourism says about 25-28 km, usually over two days. The 2026 no-overnight rule may force a single long day."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -677,14 +797,17 @@ KA.add({
         "I could not open these articles, so the exact current rules for the Kodagu side (Somwarpet / Pushpagiri) are not confirmed. Do not travel without checking."
       ],
       "highlights": [
-        "Summit grassland",
-        "Long ridge walk"
+        "Summit grassland and the Pushpagiri peak",
+        "Long ridge walk",
+        "Bhattara Mane and Girigadde viewpoints (Karnataka Tourism)"
       ],
       "fromHq": "Not confirmed",
-      "reach": "By road to the Somwarpet side trailhead. Not confirmed.",
+      "reach": "By road to Somwarpet side trailheads (Bhattara Mane, Girigadde). Details not confirmed. Karnataka Tourism lists Kukke Subramanya (≈280 km from Bengaluru) as the common base.",
       "tips": [
-        "Book online with the Karnataka Forest Department (Aranya Vihaara) if available.",
-        "Carry water and food. Expect no shops on the trail."
+        "Book online with the Karnataka Forest Department (Aranya Vihaara) before going.",
+        "Overnight stays inside the sanctuary were banned in March 2026, and daily numbers are capped at 150 on the Subramanya side.",
+        "Carry water and food. Expect no shops on the trail.",
+        "The trail is closed in monsoon and in summer fire season, per the March 2026 report."
       ],
       "mapQuery": "Kumara Parvatha trek, Somwarpet, Kodagu",
       "sources": [
@@ -695,6 +818,24 @@ KA.add({
         [
           "Down To Earth, Karnataka trekking trails off limits",
           "https://www.downtoearth.org.in/forests/karnataka-s-trekking-trails-in-eco-sensitive-western-ghats-off-limits-till-october-94204"
+        ],
+        [
+          "Karnataka Tourism, Kumara Parvatha",
+          "https://karnatakatourism.org/en/attractions/kumara-parvatha"
+        ],
+        [
+          "Asianet News, Kumara Parvatha trek now requires online booking (13 Mar 2026)",
+          "https://newsable.asianetnews.com/karnataka-news/kumara-parvatha-trek-from-kukke-subramanya-now-requires-online-booking-overnight-stays-banned-articleshow-cdgrnes"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Which side is open and booking rules",
+          "A March 2026 report (Asianet News) says the Kukke Subramanya route now needs online booking, with 150 trekkers a day and no overnight stays inside the sanctuary. It is not confirmed whether the Kodagu (Somwarpet) side follows the same rules. Check Aranya Vihaara."
+        ],
+        [
+          "Trek length",
+          "Karnataka Tourism says about 25-28 km, usually over two days. The 2026 no-overnight rule may force a single long day."
         ]
       ]
     },
@@ -709,7 +850,7 @@ KA.add({
       "entry": "₹25 per person. Jeep hire ₹1,500 (Yatradham) or ₹3,000 (India Guide).",
       "best": "Nov-Jan",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. Madikeri is about 250 km from Bengaluru.",
       "checkFirst": [
         [
           "Jeep price",
@@ -762,7 +903,7 @@ KA.add({
       "entry": "Free (India Guide)",
       "best": "Oct-Mar",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. On the edge of Madikeri, about 250 km from Bengaluru.",
       "checkFirst": [
         [
           "History and timings",
@@ -812,8 +953,12 @@ KA.add({
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Safari access, booking, fees",
-          "India Guide figures look like entry, not safari fees. Confirm with the forest department."
+          "Safari status",
+          "Safaris at Nagarahole and Bandipur were suspended from 7 Nov 2025 after fatal tiger attacks. Deccan Herald (19 Feb 2026) says they resume in phases, with Nagarahole limited to four hours a day and 50 percent of earlier vehicles. Check current status and book in advance."
+        ],
+        [
+          "Fees",
+          "India Guide figures (₹150 Indians, ₹1,500 foreigners) look like entry, not safari fees. Confirm with the forest department."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -829,10 +974,12 @@ KA.add({
       "highlights": [
         "Safari"
       ],
-      "fromHq": "Not confirmed",
-      "reach": "By road. Not confirmed.",
+      "fromHq": "Not confirmed. South-east Kodagu.",
+      "reach": "By road from Virajpet or Gonikoppal toward the Nanchi gate (Kutta). Safaris run from Nanchi (Kutta) and Veeranahosalli gates (Karnataka Tourism).",
       "tips": [
-        "Sightings are not guaranteed."
+        "Sightings are not guaranteed.",
+        "Safari numbers and hours were cut in 2026. Book ahead and check the current schedule.",
+        "Karnataka Tourism says safaris used to run 6 to 8 am and 3 to 5 pm. Hours are shorter under the 2026 phased rules."
       ],
       "mapQuery": "Nagarahole National Park, Kodagu",
       "sources": [
@@ -847,6 +994,24 @@ KA.add({
         [
           "India Guide, Coorg timings and fees",
           "https://india-guide.in/destinations/coorg/timings"
+        ],
+        [
+          "Deccan Herald, Safaris to resume with reduced duration, vehicle numbers (19 Feb 2026)",
+          "https://www.deccanherald.com/india/karnataka/safaris-to-resume-with-reduced-duration-vehicle-numbers-3903768"
+        ],
+        [
+          "Karnataka Tourism, Nagarahole National Park",
+          "https://karnatakatourism.org/en/attractions/nagarahole-national-park/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Safari status",
+          "Safaris at Nagarahole and Bandipur were suspended from 7 Nov 2025 after fatal tiger attacks. Deccan Herald (19 Feb 2026) says they resume in phases, with Nagarahole limited to four hours a day and 50 percent of earlier vehicles. Check current status and book in advance."
+        ],
+        [
+          "Fees",
+          "India Guide figures (₹150 Indians, ₹1,500 foreigners) look like entry, not safari fees. Confirm with the forest department."
         ]
       ]
     },
@@ -857,14 +1022,18 @@ KA.add({
       ],
       "time": "Full day",
       "timings": "6 am to 6 pm (Yatradham)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Forest entry may apply.",
       "best": "Oct-Mar",
       "effort": "Hard",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "Not confirmed. About 15 km from Madikeri, which is about 250 km from Bengaluru.",
       "checkFirst": [
         [
           "Permits and access",
-          "Not confirmed."
+          "Not confirmed. Karnataka Tourism says it is a moderate trek. Ask locally about forest permission."
+        ],
+        [
+          "Height",
+          "Karnataka Tourism gives 1,620 m."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -881,10 +1050,12 @@ KA.add({
         "Summit temple",
         "Trek"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "≈15 km from Madikeri (Karnataka Tourism)",
       "reach": "Starting point Hattihole (per Yatradham).",
       "tips": [
-        "Carry a torch, shoes and repellent (Yatradham)."
+        "Carry a torch, shoes and repellent (Yatradham).",
+        "Karnataka Tourism says the slope is not steep. It is best in autumn or spring: hot in summer and slippery in the monsoon.",
+        "The wooden-plank Hattihole bridge is a few minutes away."
       ],
       "mapQuery": "Kote Betta, Kodagu",
       "sources": [
@@ -895,6 +1066,20 @@ KA.add({
         [
           "Wikipedia, Kodagu district",
           "https://en.wikipedia.org/wiki/Kodagu_district"
+        ],
+        [
+          "Karnataka Tourism, Kote Betta",
+          "https://karnatakatourism.org/en/attractions/kote-betta/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Permits and access",
+          "Not confirmed. Karnataka Tourism says it is a moderate trek. Ask locally about forest permission."
+        ],
+        [
+          "Height",
+          "Karnataka Tourism gives 1,620 m."
         ]
       ]
     },
@@ -903,15 +1088,19 @@ KA.add({
         "waterfall"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Any time of day (Karnataka Tourism)",
       "entry": "Not confirmed",
       "best": "Jul-Nov",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈260 km (Karnataka Tourism)",
       "checkFirst": [
         [
-          "Access and fee",
-          "Not confirmed."
+          "Entry fee",
+          "No fee found in sources. Ask locally."
+        ],
+        [
+          "Safety",
+          "Karnataka Tourism says the pool is about 100 m deep with an unpredictable rock bottom, so bathing is unsafe."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -927,10 +1116,12 @@ KA.add({
       "highlights": [
         "Falls"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "≈37 km from Madikeri (Karnataka Tourism)",
       "reach": "By road from Madikeri.",
       "tips": [
-        "Do not swim."
+        "Do not bathe or swim. Karnataka Tourism calls it unsafe.",
+        "Nalaknad Palace is about 13 km away and can be combined.",
+        "Public transport reaches Virajpet, 21 km away. Hire a jeep or taxi from there."
       ],
       "mapQuery": "Chelavara Falls, Kodagu",
       "sources": [
@@ -941,6 +1132,20 @@ KA.add({
         [
           "Karnataka Tourism, Chelavara Falls",
           "https://karnatakatourism.org/tour-item/chelavara-falls"
+        ],
+        [
+          "Karnataka Tourism, Chelavara Falls",
+          "https://karnatakatourism.org/en/attractions/chelavara-falls/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Entry fee",
+          "No fee found in sources. Ask locally."
+        ],
+        [
+          "Safety",
+          "Karnataka Tourism says the pool is about 100 m deep with an unpredictable rock bottom, so bathing is unsafe."
         ]
       ]
     },
@@ -958,7 +1163,7 @@ KA.add({
       "checkFirst": [
         [
           "Access and fee",
-          "Not confirmed."
+          "Not confirmed. Karnataka Tourism's Kote Betta page also names Mallalli Falls as a nearby sight."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -988,6 +1193,16 @@ KA.add({
         [
           "Wikipedia, Mallalli Falls",
           "https://www.wikipedia.org/wiki/Mallalli_falls"
+        ],
+        [
+          "Karnataka Tourism, Kote Betta",
+          "https://karnatakatourism.org/en/attractions/kote-betta/"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Access and fee",
+          "Not confirmed. Karnataka Tourism's Kote Betta page also names Mallalli Falls as a nearby sight."
         ]
       ]
     },
@@ -997,15 +1212,15 @@ KA.add({
         "reservoir"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "8 am to 6 pm, daily (TravelTriangle)",
+      "entry": "Free (TravelTriangle). Parking charges apply.",
       "best": "Aug-Dec",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Everything",
-          "Not confirmed."
+          "Timings and fee",
+          "TravelTriangle gives 8 am to 6 pm and free entry. Dam access can be restricted when water levels are high. Confirm locally."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -1018,9 +1233,10 @@ KA.add({
         "Harangi Dam has pages on Wikipedia, Coorg Tourism and Trawell. I could not open them, so details are not confirmed."
       ],
       "highlights": [
-        "Dam and reservoir"
+        "Masonry dam 164 ft high and 2,775 ft long on the Harangi river (Wikipedia)",
+        "Reservoir of about 20 sq km"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "Not confirmed. About 9 km from Kushalnagar (Wikipedia).",
       "reach": "By road from Kushalnagar.",
       "tips": [
         "Check if the dam area is open."
@@ -1034,6 +1250,16 @@ KA.add({
         [
           "Coorg Tourism, Harangi Dam",
           "https://coorgtourism.co.in/harangi-dam-coorg"
+        ],
+        [
+          "TravelTriangle, Chiklihole Reservoir and nearby attractions",
+          "https://traveltriangle.com/blog/chiklihole-reservoir"
+        ]
+      ],
+      "setCheck": [
+        [
+          "Timings and fee",
+          "TravelTriangle gives 8 am to 6 pm and free entry. Dam access can be restricted when water levels are high. Confirm locally."
         ]
       ]
     },
@@ -1050,8 +1276,8 @@ KA.add({
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Everything",
-          "Not confirmed."
+          "Timings and fees",
+          "Not confirmed. Wikipedia places it at Doddamalthe near Sulimalthe, 6 km from Somwarpet, and says a few homestays are nearby."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -1064,9 +1290,11 @@ KA.add({
         "Wikipedia has a page for Honnamana Kere and lists it under Kodagu. Details of access and fees are not confirmed."
       ],
       "highlights": [
-        "The lake"
+        "The biggest lake in Kodagu (Wikipedia)",
+        "Hills, cliffs and coffee plantations around it",
+        "A Gowri festival is held at the lake once a year (Wikipedia)"
       ],
-      "fromHq": "Not confirmed",
+      "fromHq": "6 km from Somwarpet (Wikipedia). Distance from Madikeri not confirmed.",
       "reach": "By road near Sulimalthe, Somwarpet taluk.",
       "tips": [
         "Carry water and food."
@@ -1081,7 +1309,267 @@ KA.add({
           "Native Planet, Honnamana Kere",
           "https://www.nativeplanet.com/travel-guide/all-you-need-to-know-about-honnamana-kere-in-karnataka-004863.html"
         ]
+      ],
+      "setCheck": [
+        [
+          "Timings and fees",
+          "Not confirmed. Wikipedia places it at Doddamalthe near Sulimalthe, 6 km from Somwarpet, and says a few homestays are nearby."
+        ]
       ]
+    },
+    {
+      "id": "nalknad-palace-kakkabe",
+      "name": "Nalaknad Palace (Nalknad Aramane)",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "Kakkabe",
+        "trek start"
+      ],
+      "area": "Near Kakkabe, South Kodagu",
+      "tagline": "A two-storey Kerala-style wooden palace built in the 1790s by a Kodagu king. It is also the start of the Tadiandamol trek.",
+      "about": [
+        "Karnataka Tourism says Nalknad Palace was built between 1792 and 1794 by Dodda Vira Rajendra while he was resisting Tipu Sultan. Another Karnataka Tourism page says it was built in the late 1790s as a safe house for Chikka Veera Rajendra. The sources disagree on which king.",
+        "It is a two-storey building in Kerala style with wooden work, set in dense forest. It is a protected monument looked after by the Karnataka Directorate of Archaeology, Museums and Heritage, and amenities are limited."
+      ],
+      "highlights": [
+        "Wooden Kerala-style palace",
+        "Forest setting",
+        "Start of the Tadiandamol trek"
+      ],
+      "time": "1 hr (more if you trek)",
+      "timings": "Generally 9 am to 6 pm (Karnataka Tourism). Not confirmed.",
+      "entry": "Varies locally (Karnataka Tourism). Not confirmed.",
+      "best": "Oct-Mar",
+      "effort": "Easy",
+      "fromBlr": "≈260 km (Tadiandamol is 260 km, Karnataka Tourism)",
+      "fromHq": "Not confirmed. Tadiandamol is 43 km from Madikeri (Karnataka Tourism).",
+      "reach": "Near Yavakapadi village. Public transport reaches Napoklu, then hire a jeep.",
+      "tips": [
+        "Combine with the Tadiandamol trek or Chelavara Falls (about 13 km).",
+        "Facilities are limited, so carry water."
+      ],
+      "checkFirst": [
+        [
+          "Founder and timings",
+          "Karnataka Tourism pages differ on which king built it. Hours and fee are not confirmed."
+        ]
+      ],
+      "mapQuery": "Nalknad Palace, Yavakapadi, Kodagu",
+      "sources": [
+        [
+          "Karnataka Tourism, Nalknad Palace",
+          "https://karnatakatourism.org/en/experiences/nalknad-palace-kodagu/"
+        ],
+        [
+          "Karnataka Tourism, Tadiandamol",
+          "https://karnatakatourism.org/en/attractions/tadiandamol/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "padi-igguthappa-temple",
+      "name": "Padi Igguthappa Temple",
+      "cat": "worship",
+      "tags": [
+        "Kodava",
+        "temple",
+        "Kakkabe"
+      ],
+      "area": "Padi, near Kakkabe, South Kodagu",
+      "tagline": "A temple to Igguthappa, the main deity of the Kodava people, who is worshipped as the giver of grain.",
+      "about": [
+        "Karnataka Tourism names the Padi Igguthappa temple as a major attraction near Tadiandamol. It says Igguthappa is the main deity of the native Kodavas and is worshipped as the giver of grain.",
+        "Wikipedia describes Igguthappa as the Kodava god, one of seven celestial siblings who in legend came from Kerala. Dates, timings and fees for the temple were not found in the sources opened."
+      ],
+      "highlights": [
+        "Kodava temple and rituals",
+        "Close to Tadiandamol and Nalaknad Palace"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Free (not confirmed)",
+      "best": "Oct-Mar",
+      "effort": "Easy",
+      "fromBlr": "≈260 km (nearby Tadiandamol, Karnataka Tourism)",
+      "fromHq": "Not confirmed (near Tadiandamol, 43 km from Madikeri)",
+      "reach": "By road near Kakkabe and Napoklu. Exact route not confirmed.",
+      "tips": [
+        "Dress modestly and remove footwear.",
+        "Combine with Nalaknad Palace and Tadiandamol."
+      ],
+      "checkFirst": [
+        [
+          "Timings, festival dates and distances",
+          "Not found in sources opened. Ask locally."
+        ]
+      ],
+      "mapQuery": "Padi Igguthappa Temple, Kodagu",
+      "sources": [
+        [
+          "Karnataka Tourism, Tadiandamol",
+          "https://karnatakatourism.org/en/attractions/tadiandamol/"
+        ],
+        [
+          "Wikipedia, Igguthappa",
+          "https://en.wikipedia.org/wiki/Igguthappa"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "pushpagiri-wildlife-sanctuary",
+      "name": "Pushpagiri Wildlife Sanctuary",
+      "cat": "wildlife",
+      "tags": [
+        "sanctuary",
+        "shola",
+        "trek"
+      ],
+      "area": "Somwarpet taluk",
+      "tagline": "A 102 sq km sanctuary in Somwarpet taluk. Pushpagiri (Kumara Parvatha) is its highest peak.",
+      "about": [
+        "Wikipedia says the sanctuary covers about 102 sq km in Somwarpet taluk. It includes the Kadamakkal reserve forest, adjoins Bisle reserve forest to the north and the Kukke Subramanya forest range to the west, and is home to rare and endangered birdlife.",
+        "Most visitors come for the Kumara Parvatha trek or the Mandalpatti jeep route. Thrillophilia lists an entry of ₹75 at the check post and says the forest closes in summer to prevent fires. Treat this as a single-source figure."
+      ],
+      "highlights": [
+        "Shola forest and grassland",
+        "Kumara Parvatha (Pushpagiri) peak",
+        "Birdlife"
+      ],
+      "time": "Half a day to a full day",
+      "timings": "5:30 am to 5 pm (Thrillophilia, single source)",
+      "entry": "₹75 at the check post (Thrillophilia, single source)",
+      "best": "Oct-Mar",
+      "effort": "Hard",
+      "fromBlr": "Not confirmed",
+      "fromHq": "About 25 km from Madikeri by one section of Thrillophilia, 74 km by another. Not confirmed.",
+      "reach": "By road via Somwarpet or the Madikeri-Mandalpatti road. Jeep tracks are rough.",
+      "tips": [
+        "Get written permission from forest officials before trekking.",
+        "No food shops or medical help inside, and mobile coverage is poor.",
+        "Carry all plastic out."
+      ],
+      "checkFirst": [
+        [
+          "Fee, timings and permits",
+          "Only Thrillophilia gives figures. Kumara Parvatha trek rules changed in March 2026; see that entry."
+        ]
+      ],
+      "mapQuery": "Pushpagiri Wildlife Sanctuary, Kodagu",
+      "sources": [
+        [
+          "Wikipedia, Pushpagiri Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Pushpagiri_Wildlife_Sanctuary"
+        ],
+        [
+          "Thrillophilia, Pushpagiri Wildlife Sanctuary",
+          "https://www.thrillophilia.com/attractions/pushpagiri-wildlife-sanctuary"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "chiklihole-reservoir",
+      "name": "Chiklihole Reservoir",
+      "cat": "water",
+      "tags": [
+        "reservoir",
+        "picnic",
+        "birds"
+      ],
+      "area": "Near Kushalnagar and Madikeri",
+      "tagline": "A quiet reservoir in Kodagu hills used for walks, picnics and birdwatching. Official visitor details were not found.",
+      "about": [
+        "TravelTriangle describes Chiklihole as a reservoir in Kodagu surrounded by hills, valleys and forest, where visitors can walk, picnic, fish and watch birds. It lists November to February as the best months.",
+        "No official fee, timings or distance figures were found in the sources opened, and no Wikipedia page exists. Treat all access details as unconfirmed."
+      ],
+      "highlights": [
+        "Reservoir views",
+        "Birdwatching",
+        "Walks"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Nov-Feb (TravelTriangle)",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "By road. Exact route not confirmed.",
+      "tips": [
+        "Ask locally about access and any forest or irrigation department rules.",
+        "Do not enter the water."
+      ],
+      "checkFirst": [
+        [
+          "Everything about access",
+          "No official source found."
+        ]
+      ],
+      "mapQuery": "Chiklihole Reservoir, Kodagu",
+      "sources": [
+        [
+          "TravelTriangle, Chiklihole Reservoir",
+          "https://traveltriangle.com/blog/chiklihole-reservoir"
+        ],
+        [
+          "Wikipedia, Kodagu district",
+          "https://en.wikipedia.org/wiki/Kodagu_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "barapole-river-rafting",
+      "name": "Barapole River Rafting (South Kodagu)",
+      "cat": "city",
+      "tags": [
+        "rafting",
+        "adventure",
+        "monsoon"
+      ],
+      "area": "T. Shettigeri, South Kodagu",
+      "tagline": "A short white-water rafting stretch with Class III to IV rapids, run in and just after the monsoon.",
+      "about": [
+        "Karnataka Tourism says the Upper Barapole stretch near T. Shettigeri, close to the Kerala border, offers Class III to Class IV rapids over about 3 to 4 km. Rafting runs mainly from July to October when the river is high.",
+        "It is run by certified adventure operators and advance booking is recommended. Prices were not confirmed. Dubare also offers rafting on the Kaveri."
+      ],
+      "highlights": [
+        "Rapids with names like Morning Coffee and Big Bang",
+        "Forest and coffee estate setting"
+      ],
+      "time": "2-3 hrs including briefing",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed. Pay the operator.",
+      "best": "Jul-Oct",
+      "effort": "Moderate",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "By road near T. Shettigeri, near Nagarahole and Iruppu Falls.",
+      "tips": [
+        "Book ahead with a certified operator.",
+        "Follow the guide's safety briefing and wear the gear provided."
+      ],
+      "checkFirst": [
+        [
+          "Operators, price and river levels",
+          "Not confirmed. Check availability for the year."
+        ]
+      ],
+      "mapQuery": "Barapole river rafting, T. Shettigeri, Kodagu",
+      "sources": [
+        [
+          "Karnataka Tourism, Rafting in Coorg",
+          "https://karnatakatourism.org/en/experiences/rafting-in-coorg/"
+        ],
+        [
+          "Karnataka Tourism, Coorg",
+          "https://karnatakatourism.org/en/destinations/coorg/"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

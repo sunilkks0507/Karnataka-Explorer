@@ -67,3 +67,11 @@ First test: `curl -s -o /dev/null -w "%{http_code}" https://en.wikipedia.org/wik
 If it prints 200, read pages from allowed hosts with
 `node scripts/fetch-text.js <url>` (prints readable text) instead of WebFetch: it has no
 hourly cap. Use WebFetch only for hosts that curl cannot reach.
+
+## Direct reads now work (15 Dec, 08:45 UTC)
+These hosts are reachable with no hourly cap through `node scripts/fetch-text.js <url> [maxChars]`:
+en.wikipedia.org, karnatakatourism.org (use https://karnatakatourism.org/en/tour-item/<slug>/),
+www.deccanherald.com, www.thehindu.com, asi.nic.in. Prefer them over WebFetch.
+For Wikipedia, the cleanest text is the API:
+`node scripts/fetch-text.js "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&titles=Gol_Gumbaz"`
+Use WebFetch (capped) only for other hosts.

@@ -676,6 +676,105 @@ KA.add({
           "https://en.wikipedia.org/wiki/Ishvara_Temple,_Arasikere"
         ]
       ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Mar",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "checkFirst": [
+        [
+          "Timings and entry",
+          "Not confirmed in the sources used. Hoysala temples are usually active, so ask locally."
+        ]
+      ],
+      "id": "nuggehalli-lakshmi-narasimha-temple",
+      "name": "Lakshmi Narasimha Temple, Nuggehalli",
+      "cat": "worship",
+      "tags": [
+        "Hoysala",
+        "Vishnu",
+        "ASI"
+      ],
+      "area": "Nuggehalli, Channarayapatna taluk",
+      "tagline": "A three-shrine Hoysala temple from 1246 CE dedicated to Keshava, Lakshmi Narasimha and Venugopala.",
+      "about": [
+        "Wikipedia says the temple was built in 1246 CE by Bommanna Dandanayaka, a commander under the Hoysala king Vira Someshwara. It is a three-shrine Vaishnava complex.",
+        "It is noted for Vaishnava, Shaiva and Shakti reliefs, including Harihara, Dakshinamurti, Durga Mahishasuramardini and dancing Lakshmi and Saraswati. Visiting hours were not confirmed."
+      ],
+      "highlights": [
+        "Three shrines in one complex",
+        "Sculpted reliefs of many deities",
+        "Hoysala architecture"
+      ],
+      "reach": "Nuggehalli village, Hassan district. Reach by road from Hassan or Channarayapatna.",
+      "tips": [
+        "Combine with Shravanabelagola, which is in the same taluk.",
+        "Dress modestly."
+      ],
+      "mapQuery": "Lakshmi Narasimha Temple, Nuggehalli, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Lakshmi Narasimha Temple, Nuggehalli",
+          "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Nuggehalli"
+        ],
+        [
+          "Wikipedia, Hassan district",
+          "https://en.wikipedia.org/wiki/Hassan_district"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Mar",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "checkFirst": [
+        [
+          "Timings and entry",
+          "Not confirmed in the sources used. Hoysala temples are usually active, so ask locally."
+        ]
+      ],
+      "id": "javagal-lakshminarasimha-temple",
+      "name": "Lakshminarasimha Temple, Javagal",
+      "cat": "worship",
+      "tags": [
+        "Hoysala",
+        "Vishnu"
+      ],
+      "area": "Javagal, Arsikere taluk",
+      "tagline": "A Hoysala temple of about 1250 CE in Javagal town, on NH-73 in Arsikere taluk.",
+      "about": [
+        "Wikipedia calls the Lakshminarasimha temple, built in 1250 CE, an important Hoysala architectural showpiece in Javagal. Javagal is a town in Arsikere taluk at about 811 m elevation, on NH-73.",
+        "The nearest major railway station is Arsikere Junction. No visiting hours or fees were found in the sources used."
+      ],
+      "highlights": [
+        "Hoysala architecture",
+        "Combines with Arsikere Ishvara temple"
+      ],
+      "reach": "On NH-73. Nearest major railway station is Arsikere Junction.",
+      "tips": [
+        "Combine with the Ishvara Temple in Arsikere."
+      ],
+      "mapQuery": "Lakshminarasimha Temple, Javagal, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Javagal",
+          "https://en.wikipedia.org/wiki/Javagal"
+        ],
+        [
+          "Wikipedia, Hosaholalu (comparison with Hoysala temples)",
+          "https://en.wikipedia.org/wiki/Hosaholalu"
+        ]
+      ]
     }
   ]
 });

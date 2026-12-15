@@ -643,6 +643,105 @@ KA.add({
         ["The Print, Save a 230-year-old stud farm or stay congested", "https://theprint.in/ground-reports/bengaluru-has-a-difficult-choice-save-a-230-year-old-stud-farm-or-stay-congested/2006253"],
         ["Deccan Herald, Township plan may relegate Kunigal stud farm to history", "https://www.deccanherald.com/india/karnataka/township-plan-may-relegate-kunigal-stud-farm-to-history-pages-2830908"]
       ]
-    }
+    },
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "gubbi-gosala-channabasaveshwara-temple",
+  "name": "Gosala Channabasaveshwara Temple, Gubbi",
+  "cat": "worship",
+  "tags": [
+    "veerashaiva",
+    "temple"
+  ],
+  "area": "Gubbi town",
+  "tagline": "The best-known temple of Gubbi, a Veerashaiva shrine on BH Road.",
+  "about": [
+    "Wikipedia says Gubbi, formerly Amaragonda, is famous for the Gosala Sri Channabasaveshwara Swamy Temple of the Veerashaiva sect and for Sri Chidambarashrama.",
+    "Gubbi lies 20 km from Tumakuru and 90 km from Bengaluru on NH-206 (BH Road)."
+  ],
+  "highlights": [
+    "Veerashaiva temple",
+    "Sri Chidambarashrama nearby"
+  ],
+  "time": "1 hr",
+  "timings": "Not confirmed",
+  "entry": "Free (not confirmed)",
+  "fromBlr": "≈90 km · 2 hr",
+  "fromHq": "≈20 km from Tumakuru",
+  "reach": "Gubbi is on BH Road between Tumakuru and Tiptur. Buses run often.",
+  "tips": [
+    "Dress modestly and remove footwear.",
+    "Combine with the church in Gubbi."
+  ],
+  "checkFirst": [
+    [
+      "Timings",
+      "Not found in sources read."
+    ]
+  ],
+  "mapQuery": "Gosala Channabasaveshwara Temple, Gubbi, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Gubbi",
+      "https://en.wikipedia.org/wiki/Gubbi"
+    ],
+    [
+      "Wikipedia, Tumakuru district",
+      "https://en.wikipedia.org/wiki/Tumkur_district"
+    ]
+  ]
+},
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "gubbi-william-arthur-memorial-church",
+  "name": "William Arthur Memorial Church, Gubbi",
+  "cat": "worship",
+  "tags": [
+    "church",
+    "gothic"
+  ],
+  "area": "Gubbi town",
+  "tagline": "A turquoise Gothic-style church of 1904 named after an Irish Wesleyan missionary.",
+  "about": [
+    "Wikipedia says the church is on the Bangalore-Honavar Road in Gubbi, about 80 km from Bengaluru. It is named after William Arthur, an Irish Wesleyan missionary and Canarese scholar who served in Gubbi.",
+    "The church is painted turquoise blue and built in Gothic style. It was completed in 1904 and replaced the old Gubbi Chapel; Thomas Hodson and William Arthur built it."
+  ],
+  "highlights": [
+    "Gothic exterior",
+    "Turquoise paint",
+    "Missionary history"
+  ],
+  "time": "30-45 min",
+  "timings": "Not confirmed",
+  "entry": "Free (not confirmed)",
+  "fromBlr": "≈80-90 km · 2 hr (Wikipedia gives about 80 km)",
+  "fromHq": "≈20 km from Tumakuru",
+  "reach": "On BH Road in Gubbi town.",
+  "tips": [
+    "Ask permission before photographing inside.",
+    "Visit outside service hours."
+  ],
+  "checkFirst": [
+    [
+      "Visiting hours",
+      "Not found."
+    ]
+  ],
+  "mapQuery": "William Arthur Memorial Church, Gubbi, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Gubbi",
+      "https://en.wikipedia.org/wiki/Gubbi"
+    ],
+    [
+      "Wikipedia, Tumakuru district",
+      "https://en.wikipedia.org/wiki/Tumkur_district"
+    ]
+  ]
+}
   ]
 });

@@ -1385,6 +1385,161 @@ KA.add({
           "https://wanderon.in/blogs/historical-places-in-kolar"
         ]
       ]
-    }
+    },
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "kere-thonnur-lake",
+  "name": "Kere Thonnur (Thonnur) Lake",
+  "cat": "water",
+  "tags": [
+    "lake",
+    "village",
+    "temples"
+  ],
+  "area": "Kere Thonnur, Pandavapura taluk",
+  "tagline": "A village with twin lakes, paddy fields and old temples, about 10 km north of Pandavapura.",
+  "about": [
+    "Wikipedia says Kere Thonnur lies 10.3 km north of Pandavapura town on the road to Narayanapura. It is known for green paddy fields, ancient temples and twin lakes.",
+    "Many Kannada films were shot here and in nearby Shingapoore. A hero stone stands on the lake bank."
+  ],
+  "highlights": [
+    "Twin lakes",
+    "Lakeside temple",
+    "Paddy fields"
+  ],
+  "time": "1-2 hrs",
+  "timings": "Open all day (village setting; not officially confirmed)",
+  "entry": "Free (not confirmed)",
+  "fromBlr": "Not confirmed",
+  "fromHq": "≈10 km north of Pandavapura",
+  "reach": "By road from Pandavapura towards Narayanapura. Own vehicle is easiest.",
+  "tips": [
+    "Bring your own food and water; there is little nearby.",
+    "Respect the village and temples.",
+    "The lake level is low in summer."
+  ],
+  "checkFirst": [
+    [
+      "Timings and distance",
+      "Wikipedia is the main source found. The Mandya district site lists Tonnuru Lake but could not be opened here."
+    ]
+  ],
+  "mapQuery": "Thonnur Lake, Pandavapura, Mandya, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Kere Thonnur",
+      "https://en.wikipedia.org/wiki/Kere_Thonnur"
+    ],
+    [
+      "Mandya district website, Tonnuru Lake",
+      "https://mandya.nic.in/en/tourist-place/tonnuru-lake/"
+    ]
+  ]
+},
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "basaralu-mallikarjuna-temple",
+  "name": "Mallikarjuna Temple, Basaralu",
+  "cat": "heritage",
+  "tags": [
+    "hoysala",
+    "shiva",
+    "temple"
+  ],
+  "area": "Basaralu, Mandya taluk",
+  "tagline": "A Hoysala temple built in 1234 with two shrines and carved wall friezes.",
+  "about": [
+    "Wikipedia says the Mallikarjuna temple at Basaralu was built in 1234 by Harihara Nayaka, a commander under the Hoysala king Vira Narasimha II. It is a Shiva temple.",
+    "The complex has two shrines, to Mallikarjuna and Chandikeshwara. The Mallikarjuna shrine has a Balahari linga and a lotus carving on the ceiling. The base has bands of elephants, horses with riders, the Hoysala emblem, crocodiles and swans. A 20-foot pillar stands opposite."
+  ],
+  "highlights": [
+    "Two Hoysala shrines",
+    "Lotus ceiling carving",
+    "Wall friezes",
+    "20-foot pillar"
+  ],
+  "time": "1 hr",
+  "timings": "Not confirmed",
+  "entry": "Not confirmed",
+  "fromBlr": "Not confirmed",
+  "fromHq": "Not confirmed",
+  "reach": "Basaralu is a village in Mandya district. Reach by road from Mandya town; details not confirmed.",
+  "tips": [
+    "Go in daylight for the carvings.",
+    "Local priest or caretaker may hold the key; ask in the village."
+  ],
+  "checkFirst": [
+    [
+      "Timings, fee, distances",
+      "Not found in sources read."
+    ]
+  ],
+  "mapQuery": "Mallikarjuna Temple, Basaralu, Mandya, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Basaralu",
+      "https://en.wikipedia.org/wiki/Basaralu"
+    ],
+    [
+      "Wikipedia, Mandya district",
+      "https://en.wikipedia.org/wiki/Mandya_district"
+    ]
+  ]
+},
+{
+  "verified": "15 Dec 2026",
+  "effort": "Easy",
+  "best": "Oct-Feb",
+  "id": "arthipura-bahubali-basadi",
+  "name": "Arthipura Bahubali statues and basadis",
+  "cat": "heritage",
+  "tags": [
+    "jain",
+    "bahubali",
+    "excavation"
+  ],
+  "area": "Arthipura, near K.M. Doddi",
+  "tagline": "A Jain site where ASI excavated two ancient Bahubali statues.",
+  "about": [
+    "Wikipedia says ASI excavated an 8th-century Bahubali statue at Arthipura, near Chandragiri Shravanappa Betta, K.M. Doddi. It is 3 ft wide and 3.5 ft tall.",
+    "In 2016 ASI excavated another Bahubali statue, 13 ft tall, on a hillock opposite the basadis. Wikipedia dates it loosely to the 3rd to 9th centuries and expected work to finish by 2018. Current access rules were not found."
+  ],
+  "highlights": [
+    "Excavated Bahubali statues",
+    "Jain basadis",
+    "Hillock site"
+  ],
+  "time": "1 hr",
+  "timings": "Not confirmed",
+  "entry": "Not confirmed",
+  "fromBlr": "Not confirmed",
+  "fromHq": "Not confirmed",
+  "reach": "Near K.M. Doddi, Maddur taluk. Own vehicle recommended.",
+  "tips": [
+    "Wikipedia places it in both Maddur and Malavalli taluk; ask locally.",
+    "Carry water; facilities are few."
+  ],
+  "checkFirst": [
+    [
+      "Location and access",
+      "Taluk is stated inconsistently; excavation status after 2018 not confirmed."
+    ]
+  ],
+  "mapQuery": "Arthipura, K.M. Doddi, Mandya, Karnataka",
+  "sources": [
+    [
+      "Wikipedia, Tourist attractions in Mandya",
+      "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mandya"
+    ],
+    [
+      "Wikipedia, Mandya district",
+      "https://en.wikipedia.org/wiki/Mandya_district"
+    ]
+  ]
+}
   ]
 });

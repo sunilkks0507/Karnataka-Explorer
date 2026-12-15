@@ -451,6 +451,112 @@ KA.add({
         ["Wikipedia, Kollegal", "https://en.wikipedia.org/wiki/Kollegal"],
         ["Bangalore Orbit, Gundal Reservoir", "https://bangaloreorbit.com/dams-in-karnataka/gundal-reservoir/gundal-reservoir.html"]
       ]
+    },
+    {
+      "time": "Half day or more",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Dec-Mar",
+      "effort": "Moderate",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈180-200 km · 4-5 hr",
+      "fromHq": "Not confirmed",
+      "checkFirst": [
+        [
+          "Visitor access and fees",
+          "Wikipedia does not describe public entry. Ask the Forest Department."
+        ],
+        [
+          "Hogenakkal",
+          "Wikipedia places Hogenakkal on the Tamil Nadu border, 199 km from Chamarajanagar. Karnataka-side access not confirmed, so not listed separately."
+        ]
+      ],
+      "id": "cauvery-wildlife-sanctuary-hanur-side",
+      "name": "Cauvery Wildlife Sanctuary (Hanur and Cowdally ranges)",
+      "cat": "wildlife",
+      "tags": [
+        "sanctuary",
+        "elephants",
+        "Cauvery"
+      ],
+      "area": "Hanur and Kollegal taluks",
+      "tagline": "A 1,027 sq km sanctuary spread over Mandya, Chamarajanagar and Bengaluru South districts, run through four ranges including Hanur, Cowdally and MM Hills.",
+      "about": [
+        "Wikipedia says the sanctuary was set up on 14 January 1987 and now covers about 1,027.53 sq km in three districts, with the Cauvery river through its middle. It is managed through four wildlife ranges: Kanakapura, Hanur, Cowdally and MM Hills. Only the Hanur, Cowdally and MM Hills parts lie in Chamarajanagar.",
+        "Wikipedia lists tigers, elephants, leopards, sloth bear and dhole, plus mugger crocodiles and the hump-backed mahseer in the river. It records 280 bird species in a 2014 survey. The forest is mostly dry deciduous. Public safari or entry arrangements are not described in the sources used."
+      ],
+      "highlights": [
+        "Elephants, tigers and leopards (rarely seen)",
+        "Cauvery river stretch with mugger crocodile",
+        "Birdwatching, 280 species recorded in 2014"
+      ],
+      "reach": "Through Hanur or Kollegal taluk. MM Hills is the usual gateway on the Chamarajanagar side.",
+      "tips": [
+        "Entry inside forest areas needs Forest Department permission. Not confirmed here.",
+        "Do not leave vehicles on forest roads.",
+        "Combine with Male Mahadeshwara Hills."
+      ],
+      "mapQuery": "Cauvery Wildlife Sanctuary, Hanur, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Cauvery Wildlife Sanctuary",
+          "https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary"
+        ],
+        [
+          "Wikipedia, Hogenakkal Falls",
+          "https://en.wikipedia.org/wiki/Hogenakkal_Falls"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈180-200 km · 4-5 hr",
+      "fromHq": "Not confirmed",
+      "checkFirst": [
+        [
+          "Timings, entry and access",
+          "Not confirmed in the sources used."
+        ]
+      ],
+      "id": "kollegal-silk-town",
+      "name": "Kollegal silk handloom town",
+      "cat": "city",
+      "tags": [
+        "silk",
+        "handloom",
+        "town"
+      ],
+      "area": "Kollegal",
+      "tagline": "A taluk town called the Silk City, known for its handloom silk saree industry that draws traders from across the state.",
+      "about": [
+        "Wikipedia says Kollegal is well known for silk, which attracts traders from all over Karnataka, and calls it the Silk City for its handloom silk sarees. The name comes from two sages, Kauhala and Galava. Until 1956 it was part of Coimbatore district in the Madras Presidency.",
+        "The sources used do not name specific shops, weaving centres or visiting hours. Ask locally if you want to see weaving."
+      ],
+      "highlights": [
+        "Handloom silk sarees",
+        "Silk trading town"
+      ],
+      "reach": "On the road between Mysuru and the Cauvery stretch to Hanur. Buses run from Mysuru and Chamarajanagar.",
+      "tips": [
+        "Buy from established shops and ask about silk marks.",
+        "No factory visit arrangement is confirmed."
+      ],
+      "mapQuery": "Kollegal silk sarees, Kollegal, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Kollegal",
+          "https://en.wikipedia.org/wiki/Kollegal"
+        ],
+        [
+          "Wikipedia, Chamarajanagar district",
+          "https://en.wikipedia.org/wiki/Chamarajanagar_district"
+        ]
+      ]
     }
   ]
 });

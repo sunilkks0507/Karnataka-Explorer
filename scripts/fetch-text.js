@@ -5,7 +5,7 @@ const { execFileSync } = require("child_process");
 const url = process.argv[2], max = +process.argv[3] || 40000;
 if (!/^https:\/\//.test(url || "")) { console.error("usage: fetch-text.js https://..."); process.exit(2); }
 let html = "";
-try { html = execFileSync("curl", ["-sL", "--max-time", "30", "-A", "Mozilla/5.0 (research)", url], { maxBuffer: 2e7 }).toString(); }
+try { html = execFileSync("curl", ["-sL", "--max-time", "30", "-A", "KarnatakaExplorerResearch/1.0 (static travel guide research)", url], { maxBuffer: 2e7 }).toString(); }
 catch (e) { console.error("fetch failed"); process.exit(1); }
 const txt = html.replace(/<(script|style|noscript|svg|nav|footer|header)[\s\S]*?<\/\1>/gi, " ")
   .replace(/<br\s*\/?>|<\/(p|div|li|h\d|tr|table|section)>/gi, "\n").replace(/<[^>]+>/g, " ")

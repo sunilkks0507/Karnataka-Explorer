@@ -161,6 +161,304 @@ KA.add({
         ["Wikipedia, Mudukuthore", "https://en.wikipedia.org/wiki/Mudukuthore"],
         ["Wikipedia, Mysore district", "https://en.wikipedia.org/wiki/Mysore_district"]
       ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Lashkar Mohalla, Mysuru",
+      "fromHq": "In the city",
+      "checkFirst": [
+        [
+          "Timings, entry and condition",
+          "Not confirmed in the sources used. Check locally."
+        ]
+      ],
+      "id": "st-bartholomews-church-mysuru",
+      "name": "St Bartholomew's Church",
+      "cat": "worship",
+      "tags": [
+        "church",
+        "Anglican",
+        "colonial"
+      ],
+      "tagline": "An Anglican church from 1830-32, built for East India Company troops stationed in Mysore, on Nilgiri Road.",
+      "about": [
+        "Wikipedia says the church grounds were consecrated on 29 November 1830 by Bishop Turner of Calcutta and the building was completed in 1832. It was built by the Madras Government for East India Company troops and stands in Lashkar Mohalla, on Nilgiri Road near the suburban bus stand.",
+        "Services are held in English. Wikipedia's Mysore tourism page adds that the land was donated by Krishnaraja Wodeyar III."
+      ],
+      "highlights": [
+        "Colonial-era church building",
+        "Quiet compound near the bus stand"
+      ],
+      "reach": "Nilgiri Road, Lashkar Mohalla, near the Mysuru suburban bus stand. Autos reach it easily.",
+      "tips": [
+        "Visiting hours are not confirmed. Services are in English, so visit outside service times.",
+        "Dress modestly and keep quiet inside."
+      ],
+      "mapQuery": "St. Bartholomew's Church, Mysuru, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, St. Bartholomew's Church, Mysore",
+          "https://en.wikipedia.org/wiki/St._Bartholomew%27s_Church,_Mysore"
+        ],
+        [
+          "Wikipedia, Tourist attractions in Mysore",
+          "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mysore"
+        ]
+      ]
+    },
+    {
+      "time": "1-1.5 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Mysuru city",
+      "fromHq": "In the city",
+      "checkFirst": [
+        [
+          "Timings, entry and condition",
+          "Not confirmed in the sources used. Check locally."
+        ]
+      ],
+      "id": "melody-world-wax-museum-mysuru",
+      "name": "Melody World Wax Museum",
+      "cat": "museum",
+      "tags": [
+        "wax",
+        "music",
+        "instruments"
+      ],
+      "tagline": "A music-themed wax museum with over 100 life-size wax figures and about 1,500 musical instruments, opened in October 2010.",
+      "about": [
+        "Wikipedia's Mysore attractions page describes it as based on music and musical instruments. It lists over 100 life-size wax statues and over 1,500 instruments, arranged by genre from Indian classical to jazz, rock and Middle Eastern music, and says it was established in October 2010.",
+        "It is a private attraction. Current timings and ticket price were not confirmed."
+      ],
+      "highlights": [
+        "Life-size wax figures of musicians",
+        "Instruments from the Stone Age to modern times",
+        "Genre-wise stage settings"
+      ],
+      "reach": "In Mysuru city. Use an auto or cab.",
+      "tips": [
+        "Call ahead to confirm opening hours and price.",
+        "Combine with other city sights in one day."
+      ],
+      "mapQuery": "Melody World Wax Museum, Mysuru, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Tourist attractions in Mysore",
+          "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mysore"
+        ],
+        [
+          "Wikipedia, Mysore",
+          "https://en.wikipedia.org/wiki/Mysore"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Mysuru city",
+      "fromHq": "In the city",
+      "checkFirst": [
+        [
+          "Timings, entry and condition",
+          "Not confirmed in the sources used. Check locally."
+        ]
+      ],
+      "id": "happy-man-park-mysuru",
+      "name": "Happy Man Park",
+      "cat": "garden",
+      "tags": [
+        "park",
+        "children",
+        "mini zoo"
+      ],
+      "tagline": "A small city park about 3 km from the railway station, with a mini zoo and a pot-bellied Happy Man statue.",
+      "about": [
+        "Wikipedia says the park is near Kamakshi Hospital, about three km from the railway station, and is popular with children and parents. It has a stream, wooden bridges and a mini zoo with hens and ducks walking on the lawns.",
+        "The main attraction is a statue of a pot-bellied Happy Man, based on the Laughing Buddha. Timings and entry were not confirmed."
+      ],
+      "highlights": [
+        "Mini zoo",
+        "Happy Man statue",
+        "Stream and wooden bridges"
+      ],
+      "reach": "Near Kamakshi Hospital, Mysuru. About 3 km from the railway station by auto.",
+      "tips": [
+        "Good for a short stop with children.",
+        "Confirm timings before going."
+      ],
+      "mapQuery": "Happy Man Park, Mysuru, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Tourist attractions in Mysore",
+          "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mysore"
+        ],
+        [
+          "Wikipedia, Mysore",
+          "https://en.wikipedia.org/wiki/Mysore"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Naidu Nagar, Mysuru",
+      "fromHq": "In the city",
+      "checkFirst": [
+        [
+          "Timings, entry and condition",
+          "Not confirmed in the sources used. Check locally."
+        ]
+      ],
+      "id": "infant-jesus-shrine-mysuru",
+      "name": "Infant Jesus Shrine, Pushpashrama",
+      "cat": "worship",
+      "tags": [
+        "church",
+        "shrine"
+      ],
+      "tagline": "An octagonal granite church at Pushpashrama in Naidu Nagar with a 30 ft gateway and a grotto with a statue of the Infant Jesus.",
+      "about": [
+        "Wikipedia says the shrine is about five km from Mysore Palace. The gateway is 30 feet high, and a grotto on the right holds a life-size statue of Jesus as an infant.",
+        "The church is built in an octagonal diamond shape with granite, has three large teakwood doors and fourteen stained-glass windows. Visiting hours were not confirmed."
+      ],
+      "highlights": [
+        "Octagonal granite church",
+        "Stained-glass windows",
+        "Grotto with Infant Jesus statue"
+      ],
+      "reach": "Pushpashrama, Naidu Nagar, about 5 km from Mysore Palace. Autos and cabs.",
+      "tips": [
+        "Dress modestly and keep quiet during services."
+      ],
+      "mapQuery": "Infant Jesus Shrine, Pushpashrama, Mysuru, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Tourist attractions in Mysore",
+          "https://en.wikipedia.org/wiki/Tourist_attractions_in_Mysore"
+        ],
+        [
+          "Wikipedia, Mysore",
+          "https://en.wikipedia.org/wiki/Mysore"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Nanjangud taluk",
+      "fromHq": "Nanjangud taluk, south of Mysuru",
+      "checkFirst": [
+        [
+          "Visitor sights",
+          "Wikipedia gives only the Wodeyar origin claim. No sights, timings or fees confirmed."
+        ]
+      ],
+      "id": "hadinaru-wodeyar-origin",
+      "name": "Hadinaru",
+      "cat": "heritage",
+      "tags": [
+        "village",
+        "Wodeyar",
+        "history"
+      ],
+      "tagline": "A village in Nanjangud taluk believed to be the place where the Mysuru Wodeyars began.",
+      "about": [
+        "Wikipedia calls Hadinaru a village in Nanjangud taluk that is believed to be the origin place of the Mysuru Wodeyars. It had a population of 6,136 in the 2001 census.",
+        "The sources used do not describe any visitor sights, timings or fees. Treat it as a heritage stop only if you have a local guide or specific monument in mind."
+      ],
+      "highlights": [
+        "Link to the Wodeyar family's origins"
+      ],
+      "reach": "Nanjangud taluk. Reach Nanjangud first, then go by local vehicle.",
+      "tips": [
+        "No visitor facilities are confirmed. Ask locally for the temples or sites worth seeing."
+      ],
+      "mapQuery": "Hadinaru, Nanjangud, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Hadinaru",
+          "https://en.wikipedia.org/wiki/Hadinaru"
+        ],
+        [
+          "Wikipedia, Mysore district",
+          "https://en.wikipedia.org/wiki/Mysore_district"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "January for the jatra",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "fromBlr": "≈145 km · 2.5-3 hr",
+      "area": "Suttur, Nanjangud taluk",
+      "fromHq": "≈20 km from Mysuru",
+      "checkFirst": [
+        [
+          "Jatra dates and visitor rules",
+          "Not confirmed. Dates change each year."
+        ]
+      ],
+      "id": "suttur-math-jatra",
+      "name": "Suttur (Sutturu) on the Kapila river",
+      "cat": "worship",
+      "tags": [
+        "village",
+        "river",
+        "jatra"
+      ],
+      "tagline": "A village on the banks of the Kapila river, about 20 km from Mysuru, known for its annual six-day jatra.",
+      "about": [
+        "Wikipedia places Suttur on the banks of the Kapila, about 20 km from Mysuru. Deccan Herald (cited by Wikipedia) reported a six-day Jatra Mahotsava in January 2020.",
+        "The religious centre here is the Suttur Math. The sources opened for this entry give no timings or visitor rules, so check locally."
+      ],
+      "highlights": [
+        "Kapila riverbank",
+        "Annual jatra in January"
+      ],
+      "reach": "Take the Mysuru to T Narasipura road and go right at Varuna junction (Wikipedia, Varuna). The road is two-lane.",
+      "tips": [
+        "The jatra draws large crowds. Plan transport in advance."
+      ],
+      "mapQuery": "Suttur Math, Mysuru, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Sutturu",
+          "https://en.wikipedia.org/wiki/Sutturu"
+        ],
+        [
+          "Wikipedia, Varuna, Mysore",
+          "https://en.wikipedia.org/wiki/Varuna,_Mysore"
+        ]
+      ]
     }
   ]
 });
