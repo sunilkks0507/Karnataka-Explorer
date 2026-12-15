@@ -7,15 +7,23 @@ KA.add({
   "fromBlr": "≈275 km · 5.5 hr by road",
   "intro": [
     "Shivamogga is a Malnad district of forests, rivers and Western Ghats hills. It has Jog Falls, Agumbe, Kodachadri and the Linganamakki backwaters.",
-    "The Keladi Nayaka rulers left temples at Keladi and Ikkeri. Shivamogga city has a lion safari, an elephant camp and a bird sanctuary nearby.",
-    "Jog Falls was closed for development work in early 2025, so check the current status. Many details here are marked Not confirmed because detail pages could not be opened in this research round."
+    "The Keladi Nayaka rulers left temples at Keladi and Ikkeri. Shivamogga city has a lion safari, an elephant camp and a bird sanctuary nearby. Early Kadamba and Chalukya monuments are at Talagunda and Balligavi in Shikaripura taluk.",
+    "Jog Falls was rebuilt in 2025 and reopened on 1 May 2025. In 2026 the flow was low until early August. Trekking on Kodachadri and other Western Ghats trails now needs online registration and a guide (July 2026)."
   ],
   "bestTime": "July to December for waterfalls, October to February for treks and comfortable travel.",
   "reach": "Road: about 275 km from Bengaluru via Tumakuru and Davanagere (not confirmed against a source). Rail: Shivamogga Town. Air: Shivamogga airport (Wikipedia gives about 100 km to Jog Falls).",
   "festivals": [
     [
-      "Not confirmed",
-      "No festival dates were confirmed for this district."
+      "Brahma Rathotsava, Thirthahalli",
+      "Chariot festival at the Rameshwara temple in Pushya masa (December-January)."
+    ],
+    [
+      "Yellu Amavasya Jatra, Thirthahalli",
+      "Three-day float festival (Theppotsava) on Margashira Amavasya, at the Rameshwara temple."
+    ],
+    [
+      "Maha Shivaratri at Bheemeshwara",
+      "A large puja is held at the Bheemeshwara temple, Kargal."
     ]
   ],
   "food": "Malnad meals, akki rotti and local filter coffee. Not confirmed with a source.",
@@ -32,6 +40,14 @@ KA.add({
     [
       "Karnataka Tourism, Top things to see and do in Shimoga",
       "https://karnatakatourism.org/top-things-to-see-and-do-in-shimoga"
+    ],
+    [
+      "Karnataka Tourism, Jog Falls",
+      "https://karnatakatourism.org/tour-item/jog-falls/"
+    ],
+    [
+      "Thirthahalli Rameshwara temple, tirthayatra.org",
+      "https://www.tirthayatra.org/thirthahalli-rameshwara-temple/"
     ]
   ],
   "places": [
@@ -45,38 +61,49 @@ KA.add({
         "monsoon"
       ],
       "area": "Sagara taluk (border with Uttara Kannada)",
-      "tagline": "A 253 m waterfall on the Sharavati River. It is best in and after the monsoon, and access has been restricted during development work.",
+      "tagline": "A 253 m waterfall on the Sharavati River. Full flow is from August to December, and the base steps are often closed.",
       "about": [
-        "Wikipedia gives the total height as 253 m (830 ft) on the Sharavati River, in Sagara taluk of Shivamogga district. The British Bungalow viewpoint is on the Siddapur (Uttara Kannada) side. The nearest bus station is Sagara. Wikipedia notes that water released from Linganamakki Dam affects the flow.",
-        "Tourist access was closed for development work from 1 January to 15 March 2025, according to Asianet and Outlook Traveller headlines, and tourists were later allowed to see the falls from other viewpoints. Asianet also reported a reopening on 1 May with new entry restrictions, and Udayavani and OneIndia covered a three-month closure and rising ticket prices. Whether any closure applies in 2026 was not confirmed."
+        "Jog Falls drops 253 m (830 ft) from the Sharavati River into a gorge, in Sagara taluk. It splits into four cascades called Raja, Roarer, Rocket and Rani. In the monsoon they merge. The main viewing deck is on the Shivamogga side. The British Bungalow viewpoint is across the gorge in Uttara Kannada.",
+        "Access was closed from 1 January to 1 May 2025 while the entrance, parking and a new viewing tower were rebuilt. Karnataka Tourism says the tower was inaugurated in 2025. In 2026 the flow was poor in July and recovered after heavy rain in early August (Deccan Herald, 5 Aug 2026). I did not find a 2026 closure report."
       ],
       "highlights": [
-        "Full flow in and after the monsoon",
-        "Viewing gallery and viewpoints",
-        "About 1,400 steps to the bottom, built by KSTDC per Wikipedia"
+        "Four cascades: Raja, Roarer, Rocket and Rani",
+        "Main viewing deck and the new 2025 viewing tower",
+        "British Bungalow viewpoint on the far side",
+        "About 1,400 steps to the base, when open",
+        "Sharavathi Adventure Camp (Jungle Lodges) about 6 km away"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Fee and parking charges changed in 2025. Current amount not confirmed",
+      "timings": "7:30 am to 9:30 pm, daily (Karnataka Tourism). The 2025 reopening limited each visit to 2 hours (Asianet).",
+      "entry": "₹20 per person, ₹10 students (6-16), ₹100 foreign nationals. Camera ₹100, drone ₹500. Parking: two-wheeler ₹30, auto ₹40.",
       "best": "Jul-Dec",
       "effort": "Moderate",
-      "fromBlr": "≈420 km · 8 hr (Wikipedia gives 422 km)",
+      "fromBlr": "≈400 km · 8-9 hr (Karnataka Tourism). Wikipedia gives 422 km",
       "fromHq": "≈100 km from Shivamogga (Wikipedia)",
-      "reach": "Nearest bus station is Sagara. Shivamogga airport is about 100 km away per Wikipedia. Road from Sagara.",
+      "reach": "Nearest town Sagara, about 30 km. Nearest railway station Talaguppa (13-18 km, narrow gauge line). Nearest airports Hubballi (≈159 km) and Mangaluru (≈217 km) per Karnataka Tourism. From Shivamogga ≈106 km by road.",
       "tips": [
-        "Visit after good rain. In summer it is a trickle.",
-        "Check for closures and works before you travel.",
-        "Do not climb railings or go past barriers.",
-        "Going down the steps and back up takes real effort."
+        "Go from August to December for full flow. In summer it is a trickle. In July 2026 flow was still low until early August rains.",
+        "Karnataka Tourism says the 1,400-step descent to the base is frequently restricted. Ask at the gate before you plan on it.",
+        "Mist can hide the falls in peak monsoon. Early morning is clearer.",
+        "Stay behind the railings. Steps and platforms are slippery.",
+        "Hubballi (NWKRTC) runs weekend monsoon tour buses to Jog Falls on second and fourth Saturdays, Sundays and holidays."
       ],
       "checkFirst": [
         [
           "District",
-          "Wikipedia puts the falls in Sagara taluk, Shivamogga. The Shivamogga NIC site says Siddapura taluk, Uttara Kannada. The falls lie on the border. Karnataka Tourism and this site list it under Shivamogga."
+          "Wikipedia puts the falls in Sagara taluk, Shivamogga. The Shivamogga NIC site says Siddapura taluk, Uttara Kannada. The falls lie on the border. Karnataka Tourism lists it under Shivamogga."
         ],
         [
-          "Closures and fees",
-          "Closed 1 Jan to 15 Mar 2025 for development, reopened 1 May with new restrictions, ticket prices raised. 2026 status not confirmed."
+          "Timings",
+          "Karnataka Tourism says 7:30 am to 9:30 pm. A 9:30 pm closing is unusual for a gorge viewpoint, so confirm at the gate."
+        ],
+        [
+          "Fees",
+          "₹20 per person is confirmed by Karnataka Tourism and the 2025 Asianet report. Parking figures come from the 2024 OneIndia and 2025 Asianet reports and may have changed."
+        ],
+        [
+          "Distance from Bengaluru",
+          "Karnataka Tourism says about 400 km, Wikipedia says 422 km."
         ]
       ],
       "mapQuery": "Jog Falls, Sagara, Karnataka",
@@ -97,6 +124,22 @@ KA.add({
         [
           "Udayavani, Jog Falls closed for three months",
           "https://udayavani.com/english-news/shivamogga-jog-falls-closed-for-public-for-three-months"
+        ],
+        [
+          "Karnataka Tourism, Jog Falls (timings, fees, viewpoints)",
+          "https://karnatakatourism.org/tour-item/jog-falls/"
+        ],
+        [
+          "Asianet Newsable, Jog Falls reopens 1 May with new restrictions",
+          "https://newsable.asianetnews.com/karnataka-news/jog-falls-reopens-for-tourists-on-may-1st-with-new-entry-restrictions-kmv/articleshow-a9x94w6"
+        ],
+        [
+          "Deccan Herald, Heavy rains revive Jog Falls tour package (5 Aug 2026)",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fkarnataka-heavy-rains-revive-hopes-for-nwkrtcs-jog-falls-tour-package-4099375"
+        ],
+        [
+          "OneIndia, Jog Falls ticket prices surge (Sep 2024)",
+          "https://oneindia.com/bengaluru/jog-falls-ticket-prices-surge-sparking-outrage-among-locals-and-tourists-3924389.html"
         ]
       ],
       "top": true
@@ -127,7 +170,7 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈370 km (Thirthahalli is ≈335-346 km, Agumbe is 33 km further)",
       "fromHq": "≈90 km from Shivamogga",
       "reach": "By road from Shivamogga via Thirthahalli, or from Udupi on the Agumbe ghat road.",
       "tips": [
@@ -138,7 +181,11 @@ KA.add({
       "checkFirst": [
         [
           "Sunset point rules and timings",
-          "Not confirmed"
+          "Not confirmed. Karnataka Tourism gives airport (Mangaluru, 95 km) and rail (Udupi, 50 km) distances only."
+        ],
+        [
+          "Distance from Bengaluru",
+          "Computed from the Thirthahalli distances on jogfalls.in and tirthayatra.org."
         ]
       ],
       "mapQuery": "Agumbe Sunset Point, Karnataka",
@@ -155,6 +202,14 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Karnataka Tourism, Agumbe",
+          "https://karnatakatourism.org/tour-item/agumbe/"
+        ],
+        [
+          "Thirthahalli taluk places, jogfalls.in",
+          "https://jogfalls.in/ThirthalliPlacesEN.html"
         ]
       ],
       "top": true
@@ -171,8 +226,8 @@ KA.add({
       "area": "Hosanagara taluk",
       "tagline": "A forested hill range of about 1,343 m, the highest point in Shivamogga district.",
       "about": [
-        "Wikipedia says Kodachadri is about 115 km from Shivamogga city and 1,343 m above sea level, and calls it the district's highest point. It is a popular trek and jeep destination.",
-        "Forest access rules, jeep fares and trek permits change. I could not confirm 2026 rules."
+        "Wikipedia says Kodachadri is about 115 km from Shivamogga city and 1,343 m above sea level, the district's highest point. Karnataka Tourism describes a hill above 1,300 m, often in mist, reached by jeep or a forest trail.",
+        "Trekking rules have changed in 2026. The News Minute (4 July 2026) reports a state trekking SOP: trekkers must register online, a guide is compulsory for each batch of 10, and flash photography and single-use plastic are banned. It lists Kodachadri (two routes) among the reopened trails."
       ],
       "highlights": [
         "Hill summit views",
@@ -184,18 +239,19 @@ KA.add({
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Hard",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈390 km (≈275 km to Shivamogga plus ≈115 km)",
       "fromHq": "≈115 km from Shivamogga",
       "reach": "By road via Hosanagara and Nagodi.",
       "tips": [
-        "Book permits and jeeps only through official channels.",
+        "Register online and book a guide before you go. Do not turn up without a booking.",
+        "Treks follow the SOP: one guide per 10 trekkers, no single-use plastic, no flash photography.",
         "Avoid trekking in heavy monsoon.",
-        "Carry water."
+        "Carry water and start early."
       ],
       "checkFirst": [
         [
           "Trek permits, jeep fare, closures",
-          "Not confirmed for 2026."
+          "The 4 July 2026 News Minute report describes the SOP but names no fees or portal. Confirm the booking portal and jeep fare with the forest office before travel."
         ]
       ],
       "mapQuery": "Kodachadri Hills, Karnataka",
@@ -212,6 +268,14 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Karnataka Tourism, Kodachadri",
+          "https://karnatakatourism.org/tour-item/kodachadri/"
+        ],
+        [
+          "The News Minute, Karnataka trekking SOP (4 Jul 2026)",
+          "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails"
         ]
       ],
       "top": true
@@ -236,12 +300,12 @@ KA.add({
         "River Tunga setting"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "8:30 am to 11 am (Trawell)",
+      "entry": "₹30 Indians, ₹100 foreigners. Elephant ride ₹75 adults, ₹40 children (Trawell)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈14 km from Shivamogga",
+      "fromBlr": "≈290 km (≈275 km to Shivamogga plus ≈16 km)",
+      "fromHq": "≈16 km from Shivamogga",
       "reach": "By road on the Thirthahalli road.",
       "tips": [
         "Keep to the instructions of the camp staff.",
@@ -249,8 +313,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Timings, entry fee and bathing sessions",
-          "Not confirmed"
+          "Timings, fees and bathing sessions",
+          "Timings and fees are from Trawell (a travel site), not an official page. Karnataka Forest Department or Jungle Lodges can confirm. No bathing time is given."
         ]
       ],
       "mapQuery": "Sakrebailu Elephant Camp, Shivamogga, Karnataka",
@@ -267,6 +331,10 @@ KA.add({
         [
           "Karnataka Tourism, Top things to see and do in Shimoga",
           "https://karnatakatourism.org/top-things-to-see-and-do-in-shimoga"
+        ],
+        [
+          "Trawell, Sakrebyle Elephant Camp",
+          "https://www.trawell.in/karnataka/shimoga/sakrebyle-elephant-camp"
         ]
       ],
       "top": true
@@ -284,20 +352,20 @@ KA.add({
       "area": "Near Shivamogga on the Sagar road",
       "tagline": "A safari and zoo about 10 km from Shivamogga, with lions, tigers and deer.",
       "about": [
-        "Wikipedia says the safari is about 10 km from Shivamogga on the way to Sagar and has lions, tigers and deer. It says it was created in 1988.",
-        "Timings, fees and closure days were not confirmed."
+        "Wikipedia says the safari is on the way to Sagar and has lions, tigers and deer. It was created in 1988. Trawell says it is about 13 km from Shivamogga on the Sagara road.",
+        "Timings and fees here come from Trawell, not an official page."
       ],
       "highlights": [
         "Lion and tiger safari",
         "Deer park"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "10 am to 1 pm and 2:15 pm to 5 pm. Closed on Tuesdays and public holidays (Trawell)",
+      "entry": "₹30 adults, ₹10 children. Parking ₹50 car, ₹25 bike (Trawell)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈10 km from Shivamogga",
+      "fromBlr": "≈290 km (≈275 km to Shivamogga plus ≈13 km)",
+      "fromHq": "≈13 km from Shivamogga (Trawell). Wikipedia says about 10 km",
       "reach": "On the Sagar road.",
       "tips": [
         "Keep windows closed on the bus safari."
@@ -305,7 +373,11 @@ KA.add({
       "checkFirst": [
         [
           "Timings, fees, closed day",
-          "Not confirmed"
+          "From Trawell only. Confirm with the zoo office."
+        ],
+        [
+          "Distance",
+          "Trawell says 13 km, Wikipedia says about 10 km from Shivamogga."
         ]
       ],
       "mapQuery": "Tyavarekoppa Lion and Tiger Safari, Shivamogga",
@@ -322,6 +394,10 @@ KA.add({
         [
           "TravelTriangle, Places to visit in Shimoga",
           "https://traveltriangle.com/blog/places-to-visit-in-shimoga/"
+        ],
+        [
+          "Trawell, Tyavarekoppa Lion & Tiger Safari",
+          "https://www.trawell.in/karnataka/shimoga/tyavarekoppa-lion-tiger-safari"
         ]
       ]
     },
@@ -337,31 +413,30 @@ KA.add({
       "area": "Thirthahalli taluk",
       "tagline": "A hill fort at about 871 m above sea level, once held by the Keladi Nayakas.",
       "about": [
-        "Wikipedia lists Kavaledurga as a fort on a hill, 871 m above sea level. It is in Thirthahalli taluk. History and rules were not confirmed here."
+        "Kavaledurga is a hill fort at 871 m in Thirthahalli taluk, in dense forest. Karnataka Tourism says it needs a trek of at least 5 km to the top. It has shrines to Virupaksha, Vijaya Vittala, Veerabhadra, Mallara and Bhuvaneshwari, an old palace and a mosque built by Venkatappa Nayaka.",
+        "Karnataka Tourism says to allow two to three hours if you are fit, and that the Arabian Sea sunset can be seen from here."
       ],
       "highlights": [
-        "Hill fort",
-        "Views"
+        "Hill-top shrines and ruined palace",
+        "Mosque built by Venkatappa Nayaka",
+        "Sunset view towards the Arabian Sea",
+        "Trek of at least 5 km through forest"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Entry closes at 5 pm (Karnataka Tourism). Opening time not confirmed",
       "entry": "Not confirmed",
       "best": "Oct-Feb",
       "effort": "Moderate",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈365 km (Karnataka Tourism)",
+      "fromHq": "≈79 km from Shivamogga, ≈18 km from Thirthahalli (Karnataka Tourism)",
       "reach": "By road from Thirthahalli.",
       "tips": [
         "Carry water and wear shoes with grip."
       ],
       "checkFirst": [
         [
-          "History, access and fees",
-          "Not confirmed. Keladi Nayaka link not sourced here."
-        ],
-        [
-          "Timings",
-          "Not confirmed"
+          "Entry fee and opening time",
+          "Not confirmed. Karnataka Tourism only says entry closes by 5 pm."
         ]
       ],
       "mapQuery": "Kavaledurga Fort, Thirthahalli, Karnataka",
@@ -374,6 +449,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Karnataka Tourism, Kavaledurga Fort",
+          "https://karnatakatourism.org/tour-item/kavaledurga-fort/"
         ]
       ]
     },
@@ -396,20 +475,20 @@ KA.add({
         "Keladi Nayaka history"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "8 am to 8 pm (Trawell)",
+      "entry": "Free (Trawell)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈350 km (≈275 km to Shivamogga plus 77 km)",
+      "fromHq": "≈77 km from Shivamogga, ≈6 km from Sagara (Trawell)",
       "reach": "By road near Sagara.",
       "tips": [
         "Combine with Keladi."
       ],
       "checkFirst": [
         [
-          "Timings and entry",
-          "Not confirmed"
+          "Timings",
+          "Trawell says 8 am to 8 pm. Temple priests may close the sanctum in the afternoon. Not confirmed locally."
         ]
       ],
       "mapQuery": "Aghoreshwara Temple, Ikkeri, Karnataka",
@@ -422,6 +501,14 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Trawell, Ikkeri",
+          "https://www.trawell.in/karnataka/jog-falls/ikkeri"
+        ],
+        [
+          "Karnataka Tourism, Ikkeri Aghoreshwara Temple",
+          "https://karnatakatourism.org/tour-item/ikkeri-aghoreshwara-temple-shimoga"
         ]
       ]
     },
@@ -438,7 +525,7 @@ KA.add({
       "tagline": "A former Keladi Nayaka capital with the Rameshvara, Veerbhadreshvara and Parvati temples.",
       "about": [
         "Wikipedia says Keladi was a Keladi Nayaka capital near Sagar, with the Rameshvara, Veerbhadreshvara and Parvati temples.",
-        "A museum may also be open. This was not confirmed."
+        "Trawell lists a Keladi museum next to the temples, open 10 am to 5 pm and closed on Sundays."
       ],
       "highlights": [
         "Rameshvara temple",
@@ -446,20 +533,20 @@ KA.add({
         "Nayaka history"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Temples 8 am to 6 pm. Museum 10 am to 5 pm, closed Sundays (Trawell)",
+      "entry": "Free (Trawell)",
       "best": "Oct-Feb",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈360 km (≈275 km to Shivamogga plus ≈83 km)",
+      "fromHq": "≈83 km from Shivamogga, ≈9 km from Sagara (Trawell)",
       "reach": "By road near Sagara.",
       "tips": [
         "Dress modestly."
       ],
       "checkFirst": [
         [
-          "Museum and timings",
-          "Not confirmed"
+          "Timings",
+          "From Trawell only. Confirm locally."
         ]
       ],
       "mapQuery": "Keladi Rameshwara Temple, Keladi, Sagara",
@@ -476,6 +563,14 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Trawell, Keladi",
+          "https://trawell.in/karnataka/jog-falls/keladi"
+        ],
+        [
+          "Karnataka Tourism, Keladi Rameshwara Temple",
+          "https://karnatakatourism.org/keladi-rameshwara-temple"
         ]
       ]
     },
@@ -555,17 +650,17 @@ KA.add({
       "fromHq": "Not confirmed",
       "reach": "By road from Agumbe.",
       "tips": [
-        "Go in or after the monsoon.",
-        "Do not cross barriers."
+        "Get Forest Department permission first (Karnataka Tourism).",
+        "Go with a guide. The trail is forest and leech country in the monsoon."
       ],
       "checkFirst": [
         [
           "Distance",
-          "Wikipedia says about 80 km from Thirthahalli. Agumbe is nearer."
+          "Wikipedia says about 80 km from Thirthahalli. Karnataka Tourism says about 10 km from Agumbe by a forest trail near Kigga village."
         ],
         [
-          "Fee and timings",
-          "Not confirmed"
+          "Permission",
+          "Karnataka Tourism says prior permission from the Forest Department is required and a guide is recommended. Fee and timings not confirmed."
         ]
       ],
       "mapQuery": "Barkana Falls, Agumbe, Karnataka",
@@ -578,6 +673,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Karnataka Tourism, Barkana Falls",
+          "https://karnatakatourism.org/tour-item/barkana-falls/"
         ]
       ]
     },
@@ -594,19 +693,19 @@ KA.add({
       "tagline": "A dam across the Sharavathi near Kargal that feeds the Mahatma Gandhi hydro-electric project.",
       "about": [
         "Wikipedia says the dam is across the Sharavathi near Kargal and feeds the Mahatma Gandhi hydro-electric project. It is described as Karnataka's biggest dam by storage, at 151.75 Tmcft.",
-        "Public access and timings were not confirmed."
+        "Trawell says the dam is in Kargal village, Sagara taluk, about 10 km from Jog Falls. A permit from the dam authorities may be needed to go on the dam."
       ],
       "highlights": [
         "Large reservoir",
         "Water released to Jog Falls"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 5 pm (Trawell)",
+      "entry": "Free. A permit from dam authorities may be needed (Trawell)",
       "best": "Aug-Dec",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromBlr": "≈380 km (≈275 km to Shivamogga plus ≈103 km)",
+      "fromHq": "≈103 km from Shivamogga, ≈10 km from Jog Falls (Trawell)",
       "reach": "By road near Sagara.",
       "tips": [
         "Check if the dam site is open."
@@ -614,7 +713,7 @@ KA.add({
       "checkFirst": [
         [
           "Access and timings",
-          "Not confirmed"
+          "From Trawell only. Ask at Kargal or Jog Falls whether the dam top is open."
         ]
       ],
       "mapQuery": "Linganamakki Dam, Sagara, Karnataka",
@@ -627,6 +726,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Trawell, Linganamakki Dam",
+          "https://www.trawell.in/karnataka/jog-falls/linganamakki-dam"
         ]
       ]
     },
@@ -647,11 +750,11 @@ KA.add({
         "Tunga reservoir"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "10 am to 4 pm (Trawell)",
+      "entry": "Free (Trawell)",
       "best": "Aug-Dec",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈290 km (≈275 km to Shivamogga plus ≈14 km)",
       "fromHq": "≈12 km from Shivamogga",
       "reach": "By road from Shivamogga.",
       "tips": [
@@ -660,7 +763,7 @@ KA.add({
       "checkFirst": [
         [
           "Access and timings",
-          "Not confirmed"
+          "From Trawell only. Water level and access change with the season."
         ]
       ],
       "mapQuery": "Gajanur Dam, Shivamogga, Karnataka",
@@ -673,6 +776,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Trawell, Gajanur Dam",
+          "https://www.trawell.in/karnataka/shimoga/gajanur-dam"
         ]
       ]
     },
@@ -695,20 +802,22 @@ KA.add({
         "Boat viewing"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
-      "best": "Jul-Oct (nesting; not confirmed)",
+      "timings": "6 am to 6 pm (Trawell)",
+      "entry": "Free (Trawell)",
+      "best": "Jul-Oct (peak in August)",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
-      "fromHq": "≈30 km from Shivamogga",
+      "fromBlr": "≈305 km (≈275 km to Shivamogga plus ≈32 km)",
+      "fromHq": "≈32 km from Shivamogga, beside the Shivamogga-Thirthahalli highway (Trawell)",
       "reach": "On the Thirthahalli road.",
       "tips": [
-        "Bring binoculars."
+        "Go from July to October. August is the peak for migratory birds, per Trawell.",
+        "The forest department arranges coracle rides in the summer months for a closer look at the birds, per Trawell.",
+        "Carry binoculars and rain gear."
       ],
       "checkFirst": [
         [
           "Season, timings and fees",
-          "Not confirmed"
+          "From Trawell only. Confirm with the forest range office."
         ]
       ],
       "mapQuery": "Mandagadde Bird Sanctuary, Karnataka",
@@ -725,6 +834,14 @@ KA.add({
         [
           "TravelTriangle, Places to visit in Shimoga",
           "https://traveltriangle.com/blog/places-to-visit-in-shimoga/"
+        ],
+        [
+          "Trawell, Mandagadde Bird Sanctuary",
+          "https://www.trawell.in/karnataka/shimoga/mandagadde-bird-sanctuary"
+        ],
+        [
+          "Wikipedia, Mandagadde Bird Sanctuary",
+          "https://en.wikipedia.org/wiki/Mandagadde_Bird_Sanctuary"
         ]
       ]
     },
@@ -740,11 +857,14 @@ KA.add({
       "area": "Humcha, Hosanagara taluk",
       "tagline": "A Jain pilgrimage place with a Panchakuta Basadi built in the 10th to 11th centuries.",
       "about": [
-        "Wikipedia calls Humcha a Jain pilgrimage place and says the Panchakuta Basadi was built in the 10th to 11th centuries CE."
+        "Humcha, also called Pombuchcha and Hombuja, was a major Jain centre from the 8th to 16th century and the capital of the Santara dynasty. The Panchakuta Basadi was built in 1077 by Chattaladevi. It has five sanctums on one plinth, though only three of the five idols remain (Neminatha, Shanthinatha and Parshvanatha), and a tall carved monolithic manastambha in front.",
+        "The Jain Math has a Padmavathi temple that draws devotees from across India. The annual car festival is on Moola nakshatra day in March, and Navaratri is also celebrated. A Bahubali basadi on the hill above dates to 898 AD per its inscription (Deccan Herald)."
       ],
       "highlights": [
-        "Panchakuta Basadi",
-        "Jain pilgrimage"
+        "Panchakuta Basadi, built 1077",
+        "Carved monolithic manastambha",
+        "Padmavathi temple in the Jain Math",
+        "Bahubali basadi on the hill"
       ],
       "time": "1 hr",
       "timings": "Not confirmed",
@@ -752,7 +872,7 @@ KA.add({
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈58 km from Shivamogga, ≈30 km from Thirthahalli (Deccan Herald)",
       "reach": "By road from Shivamogga or Thirthahalli.",
       "tips": [
         "Dress modestly and follow temple rules."
@@ -760,7 +880,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings",
-          "Not confirmed"
+          "Not confirmed. The Deccan Herald article gives none."
         ]
       ],
       "mapQuery": "Humcha Jain Math, Karnataka",
@@ -773,6 +893,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Deccan Herald, Humcha's Jain heritage (2017)",
+          "https://www.deccanherald.com/content/629199/humchas-jain-heritage.html"
         ]
       ]
     },
@@ -788,10 +912,13 @@ KA.add({
       "area": "Thirthahalli taluk",
       "tagline": "A village in Thirthahalli taluk, birthplace of the writer Kuvempu.",
       "about": [
-        "Wikipedia names Kuppalli as a village in Thirthahalli taluk and the birthplace of the writer Kuvempu. The house and memorial may be open to visitors. Details were not confirmed."
+        "Kuppalli is a village in Thirthahalli taluk and the childhood home of the poet Kuvempu. His three-storey ancestral house, the Kavimane, is now a museum run by Rashtrakavi Kuvempu Pratishtana. It keeps the rooms, kitchen and courtyard as they were, with awards, books and photographs displayed upstairs and on the ground floor (Deccan Herald).",
+        "Kavishaila is a circle of megalithic rocks on a small hill where Kuvempu and his son Poornachandra Tejaswi were laid to rest. Wikipedia describes it as resembling Stonehenge, with slabs carved with Kuvempu's poems."
       ],
       "highlights": [
-        "Kuvempu's house and memorial (not confirmed)"
+        "Kavimane, the poet's three-storey ancestral house museum",
+        "Kavishaila rock memorial",
+        "Poems carved on granite slabs"
       ],
       "time": "1 hr",
       "timings": "Not confirmed",
@@ -799,7 +926,7 @@ KA.add({
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈18 km from Thirthahalli (Wikipedia, travel blogs)",
       "reach": "By road from Thirthahalli.",
       "tips": [
         "Combine with Kundadri and Kavaledurga."
@@ -807,7 +934,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings and entry",
-          "Not confirmed"
+          "Not confirmed. Neither the Wikipedia nor the Deccan Herald page gives them. Ask the Kuvempu Pratishtana."
         ]
       ],
       "mapQuery": "Kuppalli Kuvempu house, Thirthahalli, Karnataka",
@@ -820,6 +947,14 @@ KA.add({
         [
           "TravelTriangle, Places to visit in Shimoga",
           "https://traveltriangle.com/blog/places-to-visit-in-shimoga/"
+        ],
+        [
+          "Deccan Herald, Where the poet once lived",
+          "https://www.deccanherald.com/content/10750/where-poet-once-lived.html"
+        ],
+        [
+          "Wikipedia, Kuppalli",
+          "https://en.wikipedia.org/wiki/Kuppalli"
         ]
       ]
     },
@@ -835,18 +970,19 @@ KA.add({
       "area": "Shivamogga city",
       "tagline": "A palace of the Keladi Nayaka ruler Shivappa Nayaka in Shivamogga city, now a museum.",
       "about": [
-        "The palace is listed in travel guides to Shivamogga city as a Nayaka-era palace used as a museum. The sources opened in this round did not describe it, so history, timings and fees are not confirmed."
+        "Karnataka Tourism describes it as a 17th-century palace on the Tunga bank, built mostly of rosewood. It reflects the Keladi Nayaka dynasty. Legend says the Maratha ruler Rajaram hid here as a monk while escaping the Mughals.",
+        "Karnataka Tourism says Shivamogga Town railway station is 2-3 km from the palace. Timings and fees are not confirmed."
       ],
       "highlights": [
-        "Nayaka-era building",
-        "Museum displays (not confirmed)"
+        "Rosewood palace of the Keladi Nayakas",
+        "Palace gardens and old sculptures"
       ],
       "time": "1 hr",
       "timings": "Not confirmed",
       "entry": "Not confirmed",
       "best": "All year",
       "effort": "Easy",
-      "fromBlr": "Not confirmed",
+      "fromBlr": "≈300 km (Karnataka Tourism, Shivamogga)",
       "fromHq": "In Shivamogga city",
       "reach": "In the city.",
       "tips": [
@@ -868,6 +1004,10 @@ KA.add({
         [
           "Thrillophilia, Tourist places to visit in Shimoga",
           "https://thrillophilia.com/tourist-places-to-visit-in-shimoga"
+        ],
+        [
+          "Karnataka Tourism, Shivappa Nayaka Palace",
+          "https://karnatakatourism.org/tour-item/shivappa-nayaka-palace/"
         ]
       ]
     },
@@ -977,7 +1117,8 @@ KA.add({
       "area": "Near Sagara",
       "tagline": "A temple on the Sharavathi backwaters, reached by a bridge across the water.",
       "about": [
-        "Sigandur is listed in travel guides for the Chowdeshwari temple and the bridge across the backwaters. It was not on Wikipedia's district page, and bridge status in 2026 was not confirmed."
+        "Sigandur is known for the Chowdeshwari temple. A cable-stayed bridge across the Sharavathi backwaters now links Ambargodlu and Kalasavalli, near Sigandur. Union minister Nitin Gadkari inaugurated it on 14 July 2025, and it is described as India's second-longest cable-stayed bridge (Deccan Herald, Business Standard).",
+        "Temple timings are not confirmed."
       ],
       "highlights": [
         "Chowdeshwari temple",
@@ -996,8 +1137,12 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Bridge opening and temple timings",
+          "Temple timings",
           "Not confirmed."
+        ],
+        [
+          "Bridge",
+          "Opened 14 Jul 2025 per Deccan Herald. Check whether the old launch (boat) service still runs."
         ]
       ],
       "mapQuery": "Sigandur Chowdeshwari Temple, Sagara, Karnataka",
@@ -1010,8 +1155,331 @@ KA.add({
         [
           "Karnataka Tourism, Top things to see and do in Shimoga",
           "https://karnatakatourism.org/top-things-to-see-and-do-in-shimoga"
+        ],
+        [
+          "Deccan Herald, Sagar on the brink of history as bridge across Sharavathi turns reality (13 Jul 2025)",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fsagar-on-the-brink-of-history-as-bridge-across-sharavathi-turns-reality-3628450"
+        ],
+        [
+          "Business Standard, Gadkari inaugurates Sigandur bridge",
+          "https://www.business-standard.com/india-news/nitin-gadkari-inaugurates-india-2nd-longest-cable-stayed-bridge-in-ktaka-125071400510_1.html"
         ]
       ]
+    },
+    {
+      "id": "gudavi-bird-sanctuary",
+      "name": "Gudavi Bird Sanctuary",
+      "cat": "wildlife",
+      "tags": [
+        "birds",
+        "lake",
+        "monsoon"
+      ],
+      "area": "Gudavi, Soraba taluk",
+      "tagline": "A small lake sanctuary where egrets, ibises and cormorants nest in the monsoon.",
+      "about": [
+        "Gudavi Bird Sanctuary is on the banks of Gudavi lake in Soraba taluk. Karnataka Tourism says it covers over 0.75 sq km. Migratory and local water birds breed here in the monsoon.",
+        "Trawell lists white ibis, little and Indian cormorants, little grebe, herons, egrets and darters. There is no stay at the sanctuary. Use Sagara or Shivamogga as a base."
+      ],
+      "highlights": [
+        "Nesting colonies in the monsoon",
+        "White ibis, cormorants, egrets and herons",
+        "Lake-side bird watching"
+      ],
+      "time": "2-3 hrs",
+      "timings": "6 am to 6 pm (jogfalls.in). Trawell says 9 am to 6 pm",
+      "entry": "₹50 per person (Trawell)",
+      "best": "Jun-Nov",
+      "effort": "Easy",
+      "fromBlr": "≈375 km (jogfalls.in)",
+      "fromHq": "≈115 km from Shivamogga (jogfalls.in)",
+      "reach": "By road from Soraba (≈15-16 km) or Sagara (≈41 km). Nearest railway station Shivamogga. Own vehicle or taxi from Soraba.",
+      "tips": [
+        "Go from June to November when birds are nesting.",
+        "Carry binoculars and rain gear.",
+        "Evenings are good when flocks return to roost (Trawell).",
+        "No stay on site. Plan food and fuel in Soraba or Sagara."
+      ],
+      "checkFirst": [
+        [
+          "Timings and fee",
+          "jogfalls.in says 6 am to 6 pm with no fee. Trawell says 9 am to 6 pm and ₹50. Confirm with the forest office."
+        ]
+      ],
+      "mapQuery": "Gudavi Bird Sanctuary, Soraba, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Gudavi Bird Sanctuary",
+          "https://karnatakatourism.org/tour-item/gudavi-bird-sanctuary"
+        ],
+        [
+          "Shivamogga tourism page, jogfalls.in",
+          "https://jogfalls.in/SoEN1.html"
+        ],
+        [
+          "Trawell, Gudavi Bird Sanctuary",
+          "https://trawell.in/karnataka/sirsi/gudavi-bird-sanctuary"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "thirthahalli-rameshwara-temple",
+      "name": "Rameshwara Temple, Thirthahalli",
+      "cat": "worship",
+      "tags": [
+        "shiva",
+        "tunga",
+        "parashurama"
+      ],
+      "area": "Thirthahalli town",
+      "tagline": "A riverside Shiva temple on the Tunga, linked to Parashurama's axe.",
+      "about": [
+        "The temple is on the Tunga river at Thirthahalli. Tradition says Parashurama washed his axe here to remove the stain of his mother's blood, then installed a Shivalinga. The washing spot is called Rama Tirtha.",
+        "The town gets its name from tirtha, a holy ford. Two festivals draw crowds: the Brahma Rathotsava in Pushya masa, and the three-day Yellu Amavasya Jatra with a float festival."
+      ],
+      "highlights": [
+        "Shivalinga installed by Parashurama",
+        "Rama Tirtha bathing spot on the Tunga",
+        "Brahma Rathotsava and Yellu Amavasya Jatra"
+      ],
+      "time": "1 hr",
+      "timings": "6 am to 6 pm, daily (tirthayatra.org)",
+      "entry": "Free",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈346 km (tirthayatra.org). jogfalls.in says Thirthahalli is ≈335 km",
+      "fromHq": "≈61 km from Shivamogga",
+      "reach": "Thirthahalli is on the Shivamogga-Agumbe road with regular buses from Shivamogga. Nearest railway station Shivamogga.",
+      "tips": [
+        "Dress modestly. Remove footwear outside.",
+        "Plan around the two festivals if you want crowds and processions.",
+        "Combine with Kuppalli, Kundadri and Kavaledurga."
+      ],
+      "checkFirst": [
+        [
+          "Timings",
+          "tirthayatra.org says 6 am to 6 pm. Puja breaks may apply. Not confirmed locally."
+        ]
+      ],
+      "mapQuery": "Rameshwara Temple, Thirthahalli, Karnataka",
+      "sources": [
+        [
+          "Thirthahalli Rameshwara Temple, tirthayatra.org",
+          "https://www.tirthayatra.org/thirthahalli-rameshwara-temple/"
+        ],
+        [
+          "Thirthahalli taluk places, jogfalls.in",
+          "https://jogfalls.in/ThirthalliPlacesEN.html"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "sharavathi-valley-wildlife-sanctuary",
+      "name": "Sharavathi Valley Wildlife Sanctuary",
+      "cat": "wildlife",
+      "tags": [
+        "sanctuary",
+        "western ghats",
+        "sharavati"
+      ],
+      "area": "Sagara and Hosanagara taluks",
+      "tagline": "A 431 sq km Western Ghats sanctuary around Jog Falls and the Linganamakki reservoir.",
+      "about": [
+        "Karnataka Tourism says Jog Falls sits inside the Sharavathi Valley Wildlife Sanctuary, a protected area of 431 sq km. It lists tigers, leopards, sloth bears, gaur, crocodiles, the Malabar giant squirrel and birds such as the Malabar pied hornbill.",
+        "Most visitors see only the edge, on the road to Jog Falls and Linganamakki. Karnataka Tourism says guided nature walks and safaris are offered. Details and booking are not confirmed here."
+      ],
+      "highlights": [
+        "Forest around Jog Falls and Linganamakki",
+        "Malabar pied hornbill and giant squirrel",
+        "Nature walks with guides (Karnataka Tourism)"
+      ],
+      "time": "Half day",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "fromBlr": "≈400 km (as for Jog Falls, Karnataka Tourism)",
+      "fromHq": "≈100 km from Shivamogga (Jog Falls side)",
+      "reach": "Via Sagara and Kargal to the Jog Falls and Linganamakki area. Nearest station Talaguppa.",
+      "tips": [
+        "Check with the forest office before you go inside the sanctuary. Not all areas are open.",
+        "Carry binoculars, water and rain gear.",
+        "Do not leave the road or trail without a guide."
+      ],
+      "checkFirst": [
+        [
+          "Timings, fees and safaris",
+          "Not confirmed. Karnataka Tourism mentions guided safaris and walks but gives no fee or booking process."
+        ]
+      ],
+      "mapQuery": "Sharavathi Valley Wildlife Sanctuary, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Jog Falls (sanctuary section)",
+          "https://karnatakatourism.org/tour-item/jog-falls/"
+        ],
+        [
+          "Wikipedia, Shimoga district",
+          "https://en.wikipedia.org/wiki/Shimoga_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "bheemeshwara-temple-waterfall",
+      "name": "Bheemeshwara Temple and Waterfall",
+      "cat": "worship",
+      "tags": [
+        "shiva",
+        "waterfall",
+        "forest"
+      ],
+      "area": "Bheemeshwara, near Kargal, Sagara taluk",
+      "tagline": "A forest Shiva temple beside a waterfall that does not dry up, on the Bhatkal-Siddapura road.",
+      "about": [
+        "Trawell says the temple is at Bheemeshwara village near Kargal, on the Bhatkal-Siddapura highway. A waterfall flows beside the Shiva temple and is said to be perennial. A large puja is held on Maha Shivaratri.",
+        "The last 2.5-3 km is a muddy road. Trawell advises a 4x4 jeep or a hike. The road passes the Sharavathi Valley Wildlife Sanctuary."
+      ],
+      "highlights": [
+        "Shiva temple beside a waterfall",
+        "Forest drive through the sanctuary",
+        "Maha Shivaratri puja"
+      ],
+      "time": "2-3 hrs",
+      "timings": "6 am to 5 pm (Trawell)",
+      "entry": "Free (Trawell)",
+      "best": "Jul-Dec",
+      "effort": "Moderate",
+      "fromBlr": "≈415 km (≈275 km to Shivamogga plus ≈140 km)",
+      "fromHq": "≈140 km from Shivamogga, ≈41 km from Jog Falls (Trawell)",
+      "reach": "By road from Kargal (near Jog Falls). Take the Bhatkal-Siddapura highway, then a forest road. A 4x4 or a hike is needed for the last stretch.",
+      "tips": [
+        "Go after the monsoon starts for a good fall, but the track is muddy then.",
+        "Use a 4x4 jeep or be ready to walk the last 2.5-3 km.",
+        "Carry food and water. There is little nearby."
+      ],
+      "checkFirst": [
+        [
+          "Timings and road",
+          "From Trawell only. Road condition changes after rain."
+        ]
+      ],
+      "mapQuery": "Bheemeshwara Temple, Kargal, Karnataka",
+      "sources": [
+        [
+          "Trawell, Bheemeshwara Temple and Waterfall",
+          "https://www.trawell.in/karnataka/jog-falls/bheemeshwara-temple-waterfall"
+        ],
+        [
+          "Shivamogga NIC, Culture and heritage",
+          "https://shimoga.nic.in/en/culture-heritage"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "talagunda-pranaveshwara-temple",
+      "name": "Talagunda Pranaveshwara Temple",
+      "cat": "heritage",
+      "tags": [
+        "kadamba",
+        "inscription",
+        "shiva"
+      ],
+      "area": "Talagunda, Shikaripura taluk",
+      "tagline": "An old Shiva temple beside a mid-5th century Kadamba pillar inscription.",
+      "about": [
+        "Wikipedia says the Pranaveshwara temple dates to the 4th century in its infobox. A stone slab with inscriptions stands beside it. In front is a Sanskrit pillar inscription from the mid-5th century CE, in the reign of Shantivarman of the Kadambas.",
+        "Talagunda was earlier called Sthanakunduru. It was an early centre of learning and is described as the earliest known agrahara in Karnataka."
+      ],
+      "highlights": [
+        "Pranaveshwara Shiva temple",
+        "Kadamba pillar inscription, mid-5th century",
+        "Early Kannada-region history"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "By road from Shikaripura. Nearest railway station Shivamogga.",
+      "tips": [
+        "Combine with Balligavi, about 20 km away.",
+        "Ask the temple caretaker about the inscription."
+      ],
+      "checkFirst": [
+        [
+          "Timings, fee, distance",
+          "Not confirmed. Wikipedia gives no distances or timings."
+        ]
+      ],
+      "mapQuery": "Pranaveshwara Temple, Talagunda, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Talagunda",
+          "https://en.wikipedia.org/wiki/Talagunda"
+        ],
+        [
+          "Wikipedia, Shimoga district",
+          "https://en.wikipedia.org/wiki/Shimoga_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
+    },
+    {
+      "id": "balligavi-kedareshwara-temple",
+      "name": "Balligavi Kedareshwara and Tripurantakeshwara Temples",
+      "cat": "heritage",
+      "tags": [
+        "chalukya",
+        "hoysala",
+        "temple"
+      ],
+      "area": "Balligavi, Shikaripura taluk",
+      "tagline": "Two 11th-century temples in an old Jain and Shaiva learning centre.",
+      "about": [
+        "Wikipedia describes the Kedareshwara temple as an 11th-century trikuta (three-tower) temple in a style between Western Chalukya and Hoysala. It carries images of Shiva and Vishnu avatars. The Tripurantakeshwara temple was built around 1070 CE by the Western Chalukyas. It is in poor repair.",
+        "Balligavi was a centre of Jain and other learning. Wikipedia names it as the birthplace of Queen Shantala Devi and the saint Allama Prabhu."
+      ],
+      "highlights": [
+        "Kedareshwara trikuta temple",
+        "Tripurantakeshwara temple friezes",
+        "Birthplace of Shantala Devi"
+      ],
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "≈350 km (≈275 km to Shivamogga plus ≈72 km)",
+      "fromHq": "≈72 km from Shivamogga, ≈21 km from Shikaripura (Wikipedia)",
+      "reach": "By road from Shikaripura (≈21 km). Nearest railway station Shivamogga.",
+      "tips": [
+        "Combine with Talagunda.",
+        "Take water. Facilities are minimal."
+      ],
+      "checkFirst": [
+        [
+          "Timings and fee",
+          "Not confirmed. Wikipedia gives none."
+        ]
+      ],
+      "mapQuery": "Kedareshwara Temple, Balligavi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Balligavi",
+          "https://en.wikipedia.org/wiki/Balligavi"
+        ],
+        [
+          "Wikipedia, Shimoga district",
+          "https://en.wikipedia.org/wiki/Shimoga_district"
+        ]
+      ],
+      "verified": "15 Dec 2026"
     }
   ]
 });

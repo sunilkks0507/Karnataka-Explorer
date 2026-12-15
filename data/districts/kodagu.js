@@ -427,19 +427,15 @@ KA.add({
         "rafting"
       ],
       "time": "3-4 hrs",
-      "timings": "9 am to 11 am and 4:30 pm to 5:30 pm, daily (India Guide and Karnataka Tourism)",
-      "entry": "Varies by source. See Check first.",
+      "timings": "9 am to 11 am and 4:30 pm to 5:30 pm, daily (Trawell)",
+      "entry": "₹20 Indians, ₹50 foreigners. Boat ₹30. Elephant bathing ₹100 (₹200 foreigners), feeding ₹50 (Trawell)",
       "best": "Oct-May",
       "effort": "Easy",
       "fromBlr": "Not confirmed. Kushalnagar is about 95 km from Mysuru (Wikipedia).",
       "checkFirst": [
         [
-          "Entry fee",
-          "Karnataka Tourism: ₹20 entry, activities ₹500 to ₹800. India Guide (Coorg page): ₹90 Indians, ₹1,437 foreigners. India Guide (Madikeri page): ₹900 / ₹1,800. Yatradham: ₹1,310 day visit, ₹670 activities. Confirm at the gate."
-        ],
-        [
-          "Timings",
-          "Yatradham lists 10 am to 12 pm and 4 pm to 5 pm. Others list 9 to 11 am and 4:30 to 5:30 pm."
+          "Timings, fees and distance",
+          "All from Trawell, not an official page. Trawell gives 19 km and 29 km from Madikeri in different places. Confirm fees with the forest office."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -458,7 +454,7 @@ KA.add({
         "Feeding time",
         "River rafting"
       ],
-      "fromHq": "Not confirmed. Near Kushalnagar.",
+      "fromHq": "≈29 km from Madikeri, ≈15 km from Kushalnagar (Trawell)",
       "reach": "By road from Kushalnagar or Siddapura. Mysuru Junction is 95 km (Karnataka Tourism).",
       "tips": [
         "Go in the morning for bathing.",
@@ -485,6 +481,10 @@ KA.add({
         [
           "Wikipedia, Dubare",
           "https://en.wikipedia.org/wiki/Dubare"
+        ],
+        [
+          "Trawell, Dubare Elephant Camp",
+          "https://www.trawell.in/karnataka/coorg/dubare-elephant-camp"
         ]
       ],
       "setCheck": [
@@ -505,15 +505,15 @@ KA.add({
         "bamboo"
       ],
       "time": "1-2 hrs",
-      "timings": "9 am to 5 pm, daily (TravelTriangle)",
-      "entry": "About ₹10 (TravelTriangle). Boating and elephant rides cost extra.",
+      "timings": "9 am to 5 pm, daily (Trawell)",
+      "entry": "₹10 adults, ₹5 children. Elephant ride ₹25, boating ₹100 (Trawell)",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed. About 95 km from Mysuru and 30 km from Madikeri (Wikipedia).",
       "checkFirst": [
         [
           "Timings and fees",
-          "TravelTriangle gives 9 am to 5 pm and about ₹10. No official page opened. Confirm at the gate."
+          "From Trawell only. Fees may have changed."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -533,7 +533,7 @@ KA.add({
         "Boating and elephant rides",
         "Forest department guest house and treetop bamboo cottages (Wikipedia)"
       ],
-      "fromHq": "≈30 km from Madikeri, ≈3 km from Kushalnagar (Wikipedia)",
+      "fromHq": "≈29 km from Madikeri (Trawell). Wikipedia says 30 km. ≈3 km from Kushalnagar",
       "reach": "By road near Kushalnagar. Close to Dubare, so often combined.",
       "tips": [
         "Combine with Dubare Elephant Camp."
@@ -571,15 +571,15 @@ KA.add({
         "Brahmagiri"
       ],
       "time": "2-3 hrs",
-      "timings": "Open year-round (Karnataka Tourism). Hours not confirmed.",
-      "entry": "Not confirmed",
+      "timings": "8 am to 6 pm (Trawell)",
+      "entry": "₹20 per person (Trawell)",
       "best": "Jun-Nov. Thin in Dec-Feb (Karnataka Tourism)",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Timings and fee",
-          "Karnataka Tourism says the falls are open year-round but gives no hours or fee. Confirm at the gate."
+          "Timings, fee and season",
+          "From Trawell only. Trawell gives the best season as October to January in one place and August to January in another."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -596,7 +596,7 @@ KA.add({
         "The falls",
         "Rameshwara temple"
       ],
-      "fromHq": "Not confirmed. South Kodagu, near Srimangala.",
+      "fromHq": "≈75 km from Madikeri, ≈48 km from Virajpet (Trawell)",
       "reach": "By road in South Kodagu. Karnataka Tourism says a forest trail of about 1 km each way leads to the falls. Brahmagiri sanctuary's nearest town is Srimangala (Karnataka Tourism).",
       "tips": [
         "Do not enter fast water. Karnataka Tourism advises against swimming because of strong currents and sudden drop-offs.",
@@ -616,6 +616,10 @@ KA.add({
         [
           "Karnataka Tourism, Iruppu Falls",
           "https://karnatakatourism.org/en/attractions/iruppu-falls/"
+        ],
+        [
+          "Trawell, Irupu Falls",
+          "https://www.trawell.in/karnataka/irupu-falls"
         ]
       ],
       "setCheck": [
@@ -632,15 +636,19 @@ KA.add({
         "highest peak"
       ],
       "time": "Half a day",
-      "timings": "Day trek only. Camping is not allowed, so return before sunset (Karnataka Tourism).",
-      "entry": "Not confirmed",
-      "best": "Oct-Feb",
+      "timings": "Trek hours 6 am to 6 pm. No entry past the checkpost after 2:30 pm (Indiahikes)",
+      "entry": "Forest entry ₹100 per person, apply online on Aranya Vihaara (Indiahikes). Carry ID",
+      "best": "Sep-Mar",
       "effort": "Moderate",
       "fromBlr": "≈260 km (Karnataka Tourism)",
       "checkFirst": [
         [
-          "Permit, fee and whether the trek is open",
-          "Not confirmed for 2026. Check with the Kodagu forest department before you go."
+          "2026 rules",
+          "Indiahikes gives the permit and ₹100 fee but does not give a date. Karnataka's July 2026 SOP (guide per 10 trekkers) may apply. Confirm on Aranya Vihaara."
+        ],
+        [
+          "Distance",
+          "Indiahikes says Madikeri is about 35 km from Kakkabe and Bengaluru is about 250-269 km."
         ],
         [
           "Height and rank",
@@ -655,7 +663,7 @@ KA.add({
       "tagline": "The highest peak in Kodagu. The trek starts from Nalaknad Palace.",
       "about": [
         "Karnataka Tourism says Tadiandamol is 1,748 m, the highest in Kodagu and third highest in Karnataka. Wikipedia says 1,750 m. The trek goes through shola forest and grassland.",
-        "Karnataka Tourism says the trek starts from Nalaknad Palace. Permit rules are not confirmed. Karnataka has repeatedly changed forest trek rules, so check first."
+        "Indiahikes says the trek starts at Kakkabe bridge, with Nalknad Palace about 5.5 km along the road as the vehicle drop-off. It is about 11 km round trip, roughly 4.5 hours up and 3 hours down. Permits are issued on Aranya Vihaara (Kodagu District Treks). Camping is not allowed. Trekking is banned about April to June."
       ],
       "highlights": [
         "Summit views",
@@ -665,9 +673,11 @@ KA.add({
       "fromHq": "≈43 km from Madikeri (Karnataka Tourism)",
       "reach": "By road to Napoklu (public transport reaches here, about 20 km from the peak), then hire a jeep to Nalaknad Palace, the start of the trek (Karnataka Tourism). The trail is about 7 km one way and rated Easy.",
       "tips": [
-        "Carry water and start early. Camping is not allowed, so you must be back before sunset.",
-        "Most people hire a jeep from Napoklu to Nalaknad Palace, the trailhead.",
-        "The trail is about 7 km one way on grassy slopes and through shola forest."
+        "Book the permit online and carry photo ID.",
+        "Start early. No one is let past the forest checkpost after 2:30 pm.",
+        "Go from September to March. Avoid April to June, when trekking is banned.",
+        "No camping. Carry water, rain gear and a torch.",
+        "Weather turns quickly. Do not trek in poor visibility."
       ],
       "mapQuery": "Tadiandamol Peak, Kodagu",
       "sources": [
@@ -682,6 +692,14 @@ KA.add({
         [
           "Karnataka Tourism, Tadiandamol",
           "https://karnatakatourism.org/en/attractions/tadiandamol/"
+        ],
+        [
+          "Indiahikes, Tadiandamol trek guide",
+          "https://indiahikes.com/documented-trek/tadiandamol-trek"
+        ],
+        [
+          "The News Minute, Karnataka trekking SOP (4 Jul 2026)",
+          "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails"
         ]
       ],
       "setCheck": [
@@ -703,18 +721,14 @@ KA.add({
       ],
       "time": "Half a day to a full day",
       "timings": "Sunrise to sunset, with prior permit for trekking (Karnataka Tourism)",
-      "entry": "Not confirmed",
+      "entry": "₹275 per person for permission and stay (Trawell)",
       "best": "Oct-May (Karnataka Tourism)",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
       "checkFirst": [
         [
-          "Entry fee and trek rules",
-          "Karnataka Tourism says a permit is needed for trekking but gives no fee. Ask the forest department."
-        ],
-        [
-          "Peak height",
-          "Karnataka Tourism gives the Brahmagiri peak as 1,608 m."
+          "Permit, fee and timings",
+          "Trawell (a travel site) gives ₹275 and the Srimangala RFO route. No opening hours found. Check the Aranya Vihaara portal and the range office first, since 2026 trek rules changed."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -725,7 +739,7 @@ KA.add({
       "tagline": "A 181 sq km sanctuary of evergreen forest and grassland near the Kerala border.",
       "about": [
         "Karnataka Tourism says the sanctuary covers 181 sq km, has a peak of 1,608 m, and is home to elephants, tigers, gaur and wild dogs.",
-        "Entry rules, trek access and booking are not confirmed."
+        "Trawell says trekking permission must be arranged in advance with the Range Forest Officer at Srimangala, about 10 km from Iruppu Falls. The trek from Iruppu is about 10 km: Narimala forest camp is about 5 km in, and the peak is about 5 km further. Camping is allowed only at Narimala."
       ],
       "highlights": [
         "Evergreen forest, shola grassland and streams",
@@ -733,7 +747,7 @@ KA.add({
         "Trek from Iruppu Falls to Brahmagiri peak (Karnataka Tourism)",
         "Elephants, tigers, gaur and wild dogs live here, though sightings are not guaranteed"
       ],
-      "fromHq": "Not confirmed. Nearest town is Srimangala.",
+      "fromHq": "≈85 km from Madikeri (Trawell)",
       "reach": "Via Virajpet and Gonikoppal; nearest town Srimangala. Kannur airport is about 90 km, Mangaluru about 180 km, Mysuru rail about 110 km (Karnataka Tourism).",
       "tips": [
         "Ask the forest department about trek rules before going."
@@ -751,6 +765,10 @@ KA.add({
         [
           "Karnataka Tourism, Brahmagiri Wildlife Sanctuary",
           "https://karnatakatourism.org/en/experiences/brahmagiri-wildlife-sanctuary-experience/"
+        ],
+        [
+          "Trawell, Brahmagiri Hills / Sanctuary - Trek",
+          "https://www.trawell.in/karnataka/coorg/brahmagiri-hills-sanctuary-trek"
         ]
       ],
       "setCheck": [
@@ -784,6 +802,10 @@ KA.add({
         [
           "Trek length",
           "Karnataka Tourism says about 25-28 km, usually over two days. The 2026 no-overnight rule may force a single long day."
+        ],
+        [
+          "Source detail",
+          "The Asianet report (13 Mar 2026) says online booking is mandatory, 150 trekkers a day, start 5:30 am (entry stopped about 10 am), closed in monsoon and summer, and overnight stays inside the sanctuary are banned. The July 2026 state SOP adds a guide per 10 trekkers. It does not name a portal or fee."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -826,6 +848,14 @@ KA.add({
         [
           "Asianet News, Kumara Parvatha trek now requires online booking (13 Mar 2026)",
           "https://newsable.asianetnews.com/karnataka-news/kumara-parvatha-trek-from-kukke-subramanya-now-requires-online-booking-overnight-stays-banned-articleshow-cdgrnes"
+        ],
+        [
+          "Trawell, Pushpagiri Hills / Sanctuary - Trek",
+          "https://www.trawell.in/karnataka/coorg/pushpagiri-hills-sanctuary-trek"
+        ],
+        [
+          "The News Minute, Karnataka trekking SOP (4 Jul 2026)",
+          "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails"
         ]
       ],
       "setCheck": [
@@ -1212,7 +1242,7 @@ KA.add({
         "reservoir"
       ],
       "time": "1 hr",
-      "timings": "8 am to 6 pm, daily (TravelTriangle)",
+      "timings": "8 am to 6 pm (Trawell)",
       "entry": "Free (TravelTriangle). Parking charges apply.",
       "best": "Aug-Dec",
       "effort": "Easy",
@@ -1230,13 +1260,14 @@ KA.add({
       "area": "Near Kushalnagar",
       "tagline": "A dam and reservoir on the Harangi river near Kushalnagar.",
       "about": [
-        "Harangi Dam has pages on Wikipedia, Coorg Tourism and Trawell. I could not open them, so details are not confirmed."
+        "Harangi Dam is on the Harangi river, a Kaveri tributary. Trawell describes backwaters spread across several acres with small islands, about 8.5 km from Cauvery Nisargadhama.",
+        "Entry fee and boating details were not found."
       ],
       "highlights": [
         "Masonry dam 164 ft high and 2,775 ft long on the Harangi river (Wikipedia)",
         "Reservoir of about 20 sq km"
       ],
-      "fromHq": "Not confirmed. About 9 km from Kushalnagar (Wikipedia).",
+      "fromHq": "≈34 km from Madikeri, ≈10 km from Kushalnagar (Trawell)",
       "reach": "By road from Kushalnagar.",
       "tips": [
         "Check if the dam area is open."
@@ -1254,6 +1285,10 @@ KA.add({
         [
           "TravelTriangle, Chiklihole Reservoir and nearby attractions",
           "https://traveltriangle.com/blog/chiklihole-reservoir"
+        ],
+        [
+          "Trawell, Harangi Dam",
+          "https://www.trawell.in/karnataka/coorg/harangi-dam"
         ]
       ],
       "setCheck": [
@@ -1277,7 +1312,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings and fees",
-          "Not confirmed. Wikipedia places it at Doddamalthe near Sulimalthe, 6 km from Somwarpet, and says a few homestays are nearby."
+          "Not confirmed. Wikipedia gives none."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -1285,16 +1320,17 @@ KA.add({
       "name": "Honnamana Kere",
       "cat": "water",
       "area": "Near Somwarpet",
-      "tagline": "A lake in Somwarpet taluk. Wikipedia and a travel site have pages for it, but visitor details are not confirmed.",
+      "tagline": "Kodagu's largest lake, near Somwarpet, with a temple to the goddess Honnamma.",
       "about": [
-        "Wikipedia has a page for Honnamana Kere and lists it under Kodagu. Details of access and fees are not confirmed."
+        "Wikipedia says Honnamana Kere is a lake and holy site at Doddamalthe near Sulimalthe, about 6 km from Somwarpet. It describes it as Kodagu's largest lake. A temple honours the goddess Honnamma. During the Gowri festival a pooja is held and her belongings are offered to the lake.",
+        "The area has hills, cliffs and coffee estates, with a cliff viewpoint at Gavi Betta. Wikipedia gives no timings or fees."
       ],
       "highlights": [
         "The biggest lake in Kodagu (Wikipedia)",
         "Hills, cliffs and coffee plantations around it",
         "A Gowri festival is held at the lake once a year (Wikipedia)"
       ],
-      "fromHq": "6 km from Somwarpet (Wikipedia). Distance from Madikeri not confirmed.",
+      "fromHq": "≈6 km from Somwarpet (Wikipedia)",
       "reach": "By road near Sulimalthe, Somwarpet taluk.",
       "tips": [
         "Carry water and food."
@@ -1430,8 +1466,8 @@ KA.add({
       "area": "Somwarpet taluk",
       "tagline": "A 102 sq km sanctuary in Somwarpet taluk. Pushpagiri (Kumara Parvatha) is its highest peak.",
       "about": [
-        "Wikipedia says the sanctuary covers about 102 sq km in Somwarpet taluk. It includes the Kadamakkal reserve forest, adjoins Bisle reserve forest to the north and the Kukke Subramanya forest range to the west, and is home to rare and endangered birdlife.",
-        "Most visitors come for the Kumara Parvatha trek or the Mandalpatti jeep route. Thrillophilia lists an entry of ₹75 at the check post and says the forest closes in summer to prevent fires. Treat this as a single-source figure."
+        "Wikipedia says Pushpagiri Wildlife Sanctuary covers about 102 sq km in Somwarpet taluk and is managed by the Karnataka Forest Department. Its high point is Kumara Parvatha (Pushpagiri).",
+        "Trawell says the peak is about 7 km from the check post, 3-4 hours one way, moderate to difficult. Girigadde camp is 14 km from the check post. Trawell says you must register names at the check post and that a guide, available at Bidahalli or Heggadamane, is recommended."
       ],
       "highlights": [
         "Shola forest and grassland",
@@ -1440,11 +1476,11 @@ KA.add({
       ],
       "time": "Half a day to a full day",
       "timings": "5:30 am to 5 pm (Thrillophilia, single source)",
-      "entry": "₹75 at the check post (Thrillophilia, single source)",
+      "entry": "₹75 at the check post, plus camping fee (Trawell). Rules may differ now",
       "best": "Oct-Mar",
       "effort": "Hard",
       "fromBlr": "Not confirmed",
-      "fromHq": "About 25 km from Madikeri by one section of Thrillophilia, 74 km by another. Not confirmed.",
+      "fromHq": "≈70 km from Madikeri, ≈33 km from Somwarpet (Trawell)",
       "reach": "By road via Somwarpet or the Madikeri-Mandalpatti road. Jeep tracks are rough.",
       "tips": [
         "Get written permission from forest officials before trekking.",
@@ -1453,8 +1489,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Fee, timings and permits",
-          "Only Thrillophilia gives figures. Kumara Parvatha trek rules changed in March 2026; see that entry."
+          "Rules in 2026",
+          "Trawell's ₹75 and no-permit description conflict with 2026 news: online booking on Aranya Vihaara, a ban on overnight stays and a cap of 150 trekkers a day on the Kukke Subramanya side (Asianet, 13 Mar 2026). Treat Trawell as old and confirm before you go."
         ]
       ],
       "mapQuery": "Pushpagiri Wildlife Sanctuary, Kodagu",
@@ -1466,6 +1502,10 @@ KA.add({
         [
           "Thrillophilia, Pushpagiri Wildlife Sanctuary",
           "https://www.thrillophilia.com/attractions/pushpagiri-wildlife-sanctuary"
+        ],
+        [
+          "Trawell, Pushpagiri Hills / Sanctuary - Trek",
+          "https://www.trawell.in/karnataka/coorg/pushpagiri-hills-sanctuary-trek"
         ]
       ],
       "verified": "15 Dec 2026"
@@ -1491,21 +1531,21 @@ KA.add({
         "Walks"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
-      "best": "Nov-Feb (TravelTriangle)",
+      "timings": "8 am to 5 pm (Trawell)",
+      "entry": "Free (Trawell)",
+      "best": "Jun-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
+      "fromHq": "≈24 km from Madikeri, ≈15 km from Kushalnagar, ≈7 km from Dubare (Trawell)",
       "reach": "By road. Exact route not confirmed.",
       "tips": [
-        "Ask locally about access and any forest or irrigation department rules.",
-        "Do not enter the water."
+        "Bring food and water. Trawell says there are no shops or facilities nearby.",
+        "Combine with Dubare Elephant Camp, about 7 km away."
       ],
       "checkFirst": [
         [
-          "Everything about access",
-          "No official source found."
+          "Timings",
+          "From Trawell only."
         ]
       ],
       "mapQuery": "Chiklihole Reservoir, Kodagu",
@@ -1517,6 +1557,10 @@ KA.add({
         [
           "Wikipedia, Kodagu district",
           "https://en.wikipedia.org/wiki/Kodagu_district"
+        ],
+        [
+          "Trawell, Chiklihole Dam",
+          "https://trawell.in/karnataka/coorg/chiklihole-dam"
         ]
       ],
       "verified": "15 Dec 2026"

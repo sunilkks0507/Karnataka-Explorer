@@ -78,7 +78,7 @@ KA.add({
         "Short steep climb up steps"
       ],
       "time": "2-3 hrs",
-      "timings": "Online-booked slots: 6 am to 12 noon and 1 pm to 6 pm, daily (Deccan Herald, Aug 2025)",
+      "timings": "Booked slots 6 am to 12 noon and 1 pm to 6 pm (Deccan Herald, Aug 2025). Trawell says 6 am to 6 pm",
       "entry": "Free to climb (Karnataka Tourism). Vehicle booking fee: ₹50 bike, ₹100 car, ₹150 motor vehicle, ₹200 Tempo Traveller (Deccan Herald, Aug 2025).",
       "best": "Oct-Feb",
       "effort": "Moderate",
@@ -103,6 +103,10 @@ KA.add({
         [
           "Height",
           "The district website says 6,330 ft. Karnataka Tourism says 1,930 m. Wikipedia gives 1,926 m in the text and 1,925 m in the infobox."
+        ],
+        [
+          "Fee and local protest",
+          "Trawell says ₹250-300 is charged at the Forest Dept checkpost. Villagers protested vehicle passes and fees in July 2025 (Deccan Herald). The 1 Sept 2025 online-booking rules are the latest I found. Check chikkamagaluru.nic.in before driving up."
         ]
       ],
       "mapQuery": "Mullayanagiri Peak, Chikkamagaluru, Karnataka",
@@ -127,6 +131,14 @@ KA.add({
         [
           "Deccan Herald, Online booking for Mullayyanagiri, Bababudangiri from Sept 1",
           "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fonline-booking-for-mullayyanagiri-bababudangiri-from-sept-1-3703974"
+        ],
+        [
+          "Trawell, Mullayanagiri",
+          "https://www.trawell.in/karnataka/chikmagalur/mullayanagiri"
+        ],
+        [
+          "Deccan Herald, Stir against fee, passes to enter Mullayyanagiri (25 Jul 2025)",
+          "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fstir-against-fee-passes-to-enter-mullayyanagiri-3649204"
         ]
       ],
       "top": true,
@@ -179,7 +191,10 @@ KA.add({
         "Book the permit online in advance. No permits are issued on the spot.",
         "Carry original photo ID and a printed permit.",
         "Do not carry plastic bottles, alcohol or lighters.",
-        "Skip it in heavy rain or when the portal shows a suspension."
+        "Skip it in heavy rain or when the portal shows a suspension.",
+        "Book on the Aranya Vihaara portal. A guide is compulsory, one per batch of 10 (state SOP, July 2026).",
+        "Install the Pathadarshaka tracking app. Chikkamagaluru treks need it from mid-2026 (Asianet, 22 Apr 2026).",
+        "No single-use plastic and no flash photography in trekking zones."
       ],
       "checkFirst": [
         [
@@ -189,6 +204,10 @@ KA.add({
         [
           "2026 status",
           "Trails were banned from 14 Jan 2026 until further notice for fire risk (Deccan Herald, 15 Jan 2026). Asianet News (1 Jun 2026) says Kudremukh, Gangadikal, Netravathi and Kurinjal reopened with mandatory advance booking on Aranya Vihaara, under a new state SOP, and 300 local guides were trained. More hills may open after 15 June. Confirm the current status on the portal."
+        ],
+        [
+          "Rules since 2026",
+          "The News Minute (4 Jul 2026): state SOP, guide per 10 trekkers, GPS and walkie-talkies. Asianet (22 Apr 2026): Aranya Vihaara registration plus the Pathadarshaka app for Chikkamagaluru treks. Udayavani (Jun 2024): Kudremukh National Park earlier capped trekkers at 300 a day. Check whether the cap still applies."
         ]
       ],
       "mapQuery": "Kudremukh Peak Trek, Mullodi, Chikkamagaluru, Karnataka",
@@ -217,6 +236,14 @@ KA.add({
         [
           "Karnataka Tourism, Kudremukh trek",
           "https://karnatakatourism.org/en/experiences/kudremukh-trek/"
+        ],
+        [
+          "Asianet Newsable, Chikkamagaluru trekking rules tightened (22 Apr 2026)",
+          "https://newsable.asianetnews.com/amp/karnataka-news/karnataka-chikkamagaluru-trekking-rules-tightened-mandatory-registration-app-tracking-introduced-articleshow-8zg31pe"
+        ],
+        [
+          "Udayavani, Kudremukh National Park caps trekkers, online booking",
+          "https://udayavani.com/?p=1658667"
         ]
       ],
       "top": true,
@@ -256,7 +283,10 @@ KA.add({
         "Book the permit online first. Check whether your operator includes it.",
         "Start at first light. The final climb is steep.",
         "Expect slippery forest paths and leeches in the rains.",
-        "Carry all rubbish out."
+        "Carry all rubbish out.",
+        "Book on the Aranya Vihaara portal. A guide is compulsory, one per batch of 10 (state SOP, July 2026).",
+        "Install the Pathadarshaka tracking app. Chikkamagaluru treks need it from mid-2026 (Asianet, 22 Apr 2026).",
+        "No single-use plastic and no flash photography in trekking zones."
       ],
       "checkFirst": [
         [
@@ -270,6 +300,10 @@ KA.add({
         [
           "2026 status",
           "Same closure and reopening as Kudremukh: banned from 14 Jan 2026 (Deccan Herald), reopened 1 June 2026 with mandatory online booking (Asianet News). Confirm on Aranya Vihaara."
+        ],
+        [
+          "Rules since 2026",
+          "The News Minute (4 Jul 2026): state SOP, guide per 10 trekkers, GPS and walkie-talkies. Asianet (22 Apr 2026): Aranya Vihaara registration plus the Pathadarshaka app for Chikkamagaluru treks. Udayavani (Jun 2024): Kudremukh National Park earlier capped trekkers at 300 a day. Check whether the cap still applies."
         ]
       ],
       "mapQuery": "Netravathi Peak Trek, Samse, Karnataka",
@@ -294,6 +328,18 @@ KA.add({
         [
           "Asianet News, Kudremukh trekking reopens June 1 (1 Jun 2026)",
           "https://newsable.asianetnews.com/gallery/karnataka-news/kudremukh-trekking-reopens-june-1-advance-booking-mandatory-szpe3rg"
+        ],
+        [
+          "The News Minute, Karnataka trekking SOP (4 Jul 2026)",
+          "https://www.thenewsminute.com/karnataka/karnataka-introduces-trekking-sop-in-kudremukh-enforces-new-rules-on-four-trails"
+        ],
+        [
+          "Asianet Newsable, Chikkamagaluru trekking rules tightened (22 Apr 2026)",
+          "https://newsable.asianetnews.com/amp/karnataka-news/karnataka-chikkamagaluru-trekking-rules-tightened-mandatory-registration-app-tracking-introduced-articleshow-8zg31pe"
+        ],
+        [
+          "Udayavani, Kudremukh National Park caps trekkers, online booking",
+          "https://udayavani.com/?p=1658667"
         ]
       ],
       "top": true,
@@ -470,13 +516,13 @@ KA.add({
         "Walk through coffee estates"
       ],
       "time": "2-3 hrs",
-      "timings": "Daylight hours. Not confirmed.",
-      "entry": "Not confirmed. Jeep hire is extra.",
+      "timings": "6 am to 5 pm (Trawell). Forest area, so daylight only",
+      "entry": "Free entry (Trawell). Jeep from Kemmangundi ≈₹3,200 per jeep return for 6-8 people (Trawell)",
       "best": "Aug-Jan (Karnataka Tourism)",
       "effort": "Moderate",
       "fromBlr": "≈278 km (Karnataka Tourism)",
       "fromHq": "≈65 km from Chikkamagaluru (Karnataka Tourism)",
-      "reach": "From Kemmangundi by jeep or on foot. Road conditions vary.",
+      "reach": "From Kemmangundi, the falls are about 6 km away inside Bhadra Wildlife Sanctuary. A motorable road covers the first 4 km. The last 2 km is a steep forest trek (Trawell). Karnataka Tourism says the last 7 km is on foot or by local jeep.",
       "tips": [
         "Karnataka Tourism says to avoid the monsoon because of slippery rocks, heavy rain and leeches.",
         "The last 7 km from Kemmangundi is on foot or by local 4x4 jeep.",
@@ -485,8 +531,8 @@ KA.add({
       ],
       "checkFirst": [
         [
-          "Jeep fares and entry",
-          "Not confirmed. Karnataka Tourism says the last 7 km from Kemmangundi is on foot or by local 4x4 jeep."
+          "Jeep fare, timings and distance",
+          "Trawell says ₹3,200 per jeep, 6 am to 5 pm, and the last 2 km on foot. Karnataka Tourism says the last 7 km is on foot or by jeep. Jeep fares are set locally and change."
         ],
         [
           "Height",
@@ -511,6 +557,10 @@ KA.add({
         [
           "Karnataka Tourism, Hebbe Falls",
           "https://karnatakatourism.org/en/attractions/hebbe-falls/"
+        ],
+        [
+          "Trawell, Hebbe Falls, Kemmanagundi",
+          "https://www.trawell.in/karnataka/kemmanagundi/hebbe-falls"
         ]
       ],
       "setCheck": [
@@ -680,8 +730,8 @@ KA.add({
         "Free meals for pilgrims"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Darshan 6 am to 2 pm and 4 pm to 9 pm. Maha Mangalarati at 10 am, 12 noon and 7:30 pm (Sringeri Peetham)",
+      "entry": "Free",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈315 km (Karnataka Tourism)",
@@ -694,7 +744,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings",
-          "Not confirmed. Karnataka Tourism says it is a 1,200-year-old monastery founded by Adi Shankaracharya and that the Vidyashankara temple mixes Hoysala and Vijayanagara styles."
+          "The Peetham page says times can change with events and the Jagadguru's camps. Meal (annadanam) hours are not listed there."
         ]
       ],
       "mapQuery": "Sringeri Sharada Peetham, Sringeri, Karnataka",
@@ -715,6 +765,10 @@ KA.add({
         [
           "Karnataka Tourism, Sringeri Sharada Peetham",
           "https://karnatakatourism.org/en/attractions/sringeri-sharada-peetham/"
+        ],
+        [
+          "Sringeri Peetham, Temple timings",
+          "https://sringeri.net/pilgrim-info/temple-timings"
         ]
       ],
       "top": true,
@@ -746,22 +800,23 @@ KA.add({
         "Forest setting"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Darshan 6:30 am to 9 am, 11 am to 2 pm and 7 pm to 9:30 pm (Trawell)",
+      "entry": "Free. Paid sevas: Maha Pooja ₹500, Annaprashana and Aksharabhyasa ₹250 each (Trawell)",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈320 km (Karnataka Tourism, by the airport distance)",
       "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia). Horanadu is ≈10 km further.",
       "reach": "By road from Kalasa, about 10 km.",
       "tips": [
-        "Dress modestly. Karnataka Tourism says to expect big crowds at Navaratri and Akshaya Tritiya.",
-        "Free meals are served to all visitors three times a day (Karnataka Tourism).",
-        "The temple has basic dharmashala rooms for devotees."
+        "Dress modestly. Men are asked to wear dhoti or full pants and remove shirts in the darshan line, women to cover shoulders and legs (Trawell).",
+        "Expect big crowds at Navaratri and Akshaya Tritiya (Karnataka Tourism).",
+        "Free meals are served to all visitors three times a day (Karnataka Tourism). Exact meal hours not confirmed.",
+        "Non-Hindus can enter the outer areas but not the sanctum (Trawell)."
       ],
       "checkFirst": [
         [
           "Timings and meal hours",
-          "Not confirmed. Karnataka Tourism says free meals (annaprasadam) are served three times a day."
+          "Darshan timings are from Trawell, not the temple trust. Meal hours not confirmed. Timings change at festivals, so check with the temple office."
         ]
       ],
       "mapQuery": "Horanadu Annapoorneshwari Temple, Karnataka",
@@ -778,6 +833,10 @@ KA.add({
         [
           "Karnataka Tourism, Horanadu Sri Annapoorneshwari Devi",
           "https://karnatakatourism.org/en/attractions/horanadu-sri-annapoorneshwari-devi/"
+        ],
+        [
+          "Trawell, Horanadu Annapoorneswari Temple",
+          "https://trawell.in/karnataka/sringeri/horanadu-annapoorneswari-temple"
         ]
       ],
       "top": true,
@@ -1529,8 +1588,8 @@ KA.add({
       "effort": "Easy",
       "checkFirst": [
         [
-          "Everything",
-          "Only one Karnataka Tourism line was found. Confirm on the ground."
+          "Boating hours and fees",
+          "Not confirmed. Karnataka Tourism lists boating but gives no hours or fee."
         ]
       ],
       "fromBlr": "Not confirmed",
@@ -1544,8 +1603,8 @@ KA.add({
       "area": "Near Chikkamagaluru town",
       "tagline": "A scenic lake near Chikkamagaluru with boating, listed by Karnataka Tourism among places near Mullayanagiri.",
       "about": [
-        "Karnataka Tourism lists Hirekolale Lake among the places to visit around Mullayanagiri, describing it as a scenic lake with boating facilities.",
-        "No Wikipedia page exists for it, and its timings, boating fees and exact distance were not found in sources opened. Treat all details as unconfirmed."
+        "Karnataka Tourism describes Hirekolale as a man-made lake surrounded by hills and forest, with mirror-like reflections of the Mullayanagiri range at sunset. It is also listed with boating facilities.",
+        "Karnataka Tourism gives the nearest railway station as Chikkamagaluru, 11 km away by Hirekolale Road. Boating hours and fees were not found."
       ],
       "highlights": [
         "Lake views",
@@ -1555,8 +1614,8 @@ KA.add({
       "timings": "Not confirmed",
       "entry": "Not confirmed",
       "best": "Oct-Feb",
-      "fromHq": "Not confirmed",
-      "reach": "By road from Chikkamagaluru town. Exact route not confirmed.",
+      "fromHq": "≈11 km from Chikkamagaluru railway station (Karnataka Tourism)",
+      "reach": "By Hirekolale Road from Chikkamagaluru town, about 11 km from the railway station (Karnataka Tourism).",
       "tips": [
         "Ask locally about boating hours before you go."
       ],
@@ -1569,6 +1628,10 @@ KA.add({
         [
           "Karnataka Tourism, Chikkamagaluru",
           "https://karnatakatourism.org/en/destinations/chikkamagalur/"
+        ],
+        [
+          "Karnataka Tourism, Chikkamagaluru itinerary",
+          "https://karnatakatourism.org/tour-item/Chikkamagaluru"
         ]
       ],
       "verified": "15 Dec 2026"

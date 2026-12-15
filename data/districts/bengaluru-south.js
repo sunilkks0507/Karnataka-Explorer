@@ -234,6 +234,85 @@ KA.add({
       mapQuery: "Chunchi Falls, Kanakapura, Karnataka",
       verified: "15 Dec 2026",
       sources: [["Wikipedia, Mekedatu", "https://en.wikipedia.org/wiki/Mekedatu"], ["Native Planet, Chunchi Falls closed", "https://www.nativeplanet.com/travel-guide/chunchi-falls-closed-best-monsoon-alternatives-near-bengaluru-weekend-trips-2026-011-23731.html"]]
+    },
+    {
+      id: "janapada-loka",
+      name: "Janapada Loka Folk Museum",
+      cat: "museum",
+      tags: ["folk art", "museum", "highway stop"],
+      area: "Ramanagara",
+      tagline: "A folk-art museum on the Bengaluru-Mysuru highway with about 5,000 artefacts of village Karnataka.",
+      about: [
+        "Janapada Loka is run by the Karnataka Janapada Parishat. Wikipedia says the museum was the idea of the folklorist H. L. Nagegowda. The Parishat was set up on 21 March 1979 and the highway land was bought on 12 March 1994.",
+        "It has separate wings, including the folk arts museum, Loka Mahal, Chitra Kuteera, Doddamane and Shilamala. Wikipedia says the Loka Mahal wing alone shows about 5,000 folk artefacts. It lies about 53 km south of Bengaluru."
+      ],
+      highlights: ["Loka Mahal artefact gallery", "Folk arts museum", "Doddamane village house"],
+      time: "1.5-2 hrs",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈53 km · 1-1.5 hr (Wikipedia)",
+      fromHq: "Near Ramanagara town, on NH 275",
+      reach: "On the Bengaluru-Mysuru highway just before Ramanagara. Most Mysuru-bound buses pass it but may not stop. A car or cab is easiest.",
+      tips: ["Call ahead for timings and any closing day.", "Combine with Ramadevarabetta or Channapatna toys on one day."],
+      checkFirst: [["Timings and fee", "Not found in a readable source. Check the museum website (janapadaloka.in)."]],
+      mapQuery: "Janapada Loka, Ramanagara, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Janapada Loka", "https://en.wikipedia.org/wiki/Janapada_Loka"], ["Janapada Loka website (listed on Wikipedia)", "https://www.janapadaloka.in"]]
+    },
+    {
+      id: "kanva-reservoir",
+      name: "Kanva Reservoir",
+      cat: "water",
+      tags: ["reservoir", "dam", "picnic"],
+      area: "Channapatna",
+      tagline: "A 1940s reservoir near Channapatna with a masonry dam and siphon spillways.",
+      about: [
+        "Wikipedia says the Kanva Reservoir is about 69 km from Bengaluru and was begun in 1946 to supply irrigation and drinking water. The masonry check dam holds a reservoir of about 776 hectares and uses five-hood siphon spillways, an automatic flood-control design.",
+        "A fisheries training and research centre stands near the dam. Wikipedia describes it as a tourist attraction, but no organised facilities, fee or timings were found."
+      ],
+      highlights: ["Siphon spillways", "Reservoir views", "Birdwatching at the water edge"],
+      time: "1-2 hrs",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "≈69 km · 1.5-2 hr (Wikipedia)",
+      fromHq: "Near Channapatna",
+      reach: "Drive from Channapatna on local roads. Public transport is limited. A two-wheeler or car is best.",
+      tips: ["Do not swim.", "Carry water and snacks. Food stalls are not confirmed.", "Check whether the dam area is open to visitors."],
+      checkFirst: [["Access and rules", "No official visitor information was found. Check locally before travelling."]],
+      mapQuery: "Kanva Reservoir, Channapatna, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Kanva Reservoir", "https://en.wikipedia.org/wiki/Kanva_Reservoir"], ["Wikipedia, Channapatna", "https://en.wikipedia.org/wiki/Channapatna"]]
+    },
+    {
+      id: "wonderla-bengaluru",
+      name: "Wonderla Amusement Park, Bengaluru",
+      cat: "city",
+      tags: ["amusement park", "water rides", "family"],
+      area: "Bidadi",
+      tagline: "A large amusement and water park on the Mysuru highway, opened in 2005.",
+      about: [
+        "Wonderla Holidays Limited is headquartered near Bidadi, about 28 km from Bengaluru. Wikipedia says its Bengaluru park opened in 2005 at a cost of about ₹105 crore, after the first park in Kochi in 2000.",
+        "It has dry rides and water rides. Ticket prices and hours change by season, so use the official site for current rates."
+      ],
+      highlights: ["Dry rides", "Water slides and wave pool", "Family day out"],
+      time: "Full day",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb (weekdays are quieter)",
+      effort: "Easy",
+      fromBlr: "≈28 km · 1 hr (Wikipedia)",
+      fromHq: "≈15 km from Ramanagara",
+      reach: "On NH 275 near Bidadi. Buses toward Ramanagara and Mysuru pass nearby. Cabs from Bengaluru take about an hour outside peak traffic.",
+      tips: ["Book tickets online for discounts.", "Weekends and holidays are very crowded.", "Carry a spare set of clothes for water rides."],
+      checkFirst: [["Timings and fees", "Could not read the official site. Check wonderla.com before going."]],
+      mapQuery: "Wonderla Amusement Park, Bidadi, Karnataka",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Wonderla", "https://en.wikipedia.org/wiki/Wonderla"], ["Wonderla official site", "https://www.wonderla.com/bangalore-park"]]
     }
+
   ]
 });

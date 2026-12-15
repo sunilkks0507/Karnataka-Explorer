@@ -1334,6 +1334,59 @@ KA.add({
         ["Deccan Herald, Basavanagudi comes alive as five-day Kadlekai Parishe begins", "https://www.deccanherald.com/india/karnataka/bengaluru/bengalurus-basavanagudi-comes-alive-as-five-day-kadlekai-parishe-begins-3801444"],
         ["Asianet Newsable, Kadalekai Parishe Nov 17-21", "https://newsable.asianetnews.com/amp/karnataka-news/bengaluru-basavanagudi-kadalekai-parishe-celebration-nov-17-21-articleshow-x50z9xv"]
       ]
+    },
+    {
+      id: "shivoham-shiva-temple",
+      name: "Shivoham Shiva Temple",
+      cat: "worship",
+      tags: ["shiva", "statue", "temple"],
+      area: "Old Airport Road, Murugeshpalya",
+      tagline: "A temple known for its 65 feet seated Shiva statue beside a busy road in east Bengaluru.",
+      about: [
+        "Wikipedia says the temple was built in 1995 and consecrated by the Shankaracharya of Sringeri on 26 February 1995. The Shiva murti was made by the sculptor Kashinath. It was called Shiv Mandir until it was renamed Shivoham Shiva Temple in 2016.",
+        "The 65 feet statue shows the Ganga flowing from Shiva's hair. A 32 feet Ganesha statue stands beside it, and the entrance has a 25 feet lingam. The temple also has artificial caves that recreate the Amarnath Pancha Dhama and the 12 Jyotirlinga shrines. Wikipedia estimates about 500,000 visitors a year, including 100,000 to 150,000 on Maha Shivaratri."
+      ],
+      highlights: ["65 feet seated Shiva statue", "32 feet Ganesha statue", "25 feet lingam at the entrance", "Cave replicas of Amarnath and the Jyotirlingas"],
+      time: "1 hr",
+      timings: "Not confirmed",
+      entry: "Not confirmed",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "In the city, ≈10 km east of Majestic",
+      fromHq: "In the city",
+      reach: "On Old Airport Road near Murugeshpalya. Use BMTC buses along Old Airport Road or a cab. Parking is limited on festival days.",
+      tips: ["Expect very large crowds on Maha Shivaratri.", "Dress modestly and remove footwear.", "Photography rules are not confirmed. Ask at the gate."],
+      checkFirst: [["Timings and entry", "No timings or fee were found in a source we could read. Check the temple website or call before going."]],
+      mapQuery: "Shivoham Shiva Temple, Old Airport Road, Bengaluru",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Shivoham Shiva Temple", "https://en.wikipedia.org/wiki/Shivoham_Shiva_Temple"], ["Shivoham Shiva Temple website (listed on Wikipedia)", "https://www.shivohamshivatemple.org"]]
+    },
+    {
+      id: "ragigudda-anjaneya-temple",
+      name: "Ragigudda Prasanna Anjaneya Temple",
+      cat: "worship",
+      tags: ["hanuman", "hillock", "temple"],
+      area: "Jayanagara 9th Block",
+      tagline: "A Hanuman temple on a small hillock in Jayanagar, with shrines to Rama, Shiva and the Trimurti.",
+      about: [
+        "Wikipedia says the temple spreads over 5 acres with a hillock in Jayanagara 9th Block. Work began in 1969 and the trust was registered in 1972. The main deity is Hanuman. The complex also has a lingam, Rama, Sita and Lakshmana, and a Trimurti shrine carved on large rocks.",
+        "A local legend says the hillock (gudda) was formed from a heap of ragi, which gives the temple its name. A smaller temple to Ganesha, the Navagrahas and Tripura Sundari stands at the base, and there is a temple tank (pushkarni). Hanuman Jayanti and Rama Navami are the main festivals."
+      ],
+      highlights: ["Hanuman shrine on the hillock", "Trimurti shrine on carved rocks", "Temple tank", "Hillside views over Jayanagar"],
+      time: "1 hr",
+      timings: "Not confirmed",
+      entry: "Free (not confirmed)",
+      best: "Oct-Feb",
+      effort: "Easy",
+      fromBlr: "In the city, ≈10 km south of Majestic",
+      fromHq: "In the city",
+      reach: "In Jayanagar 9th Block, off Bannerghatta Road side. Nearest metro: use the Green Line to Jayanagar or JP Nagar and take an auto. BMTC buses serve Jayanagar and JP Nagar.",
+      tips: ["Remove footwear and dress modestly.", "A short climb with steps leads to the main shrine.", "Weekends and festival days are crowded."],
+      checkFirst: [["Timings and entry", "No timings or fee were confirmed from a readable source. Check locally."]],
+      mapQuery: "Ragigudda Anjaneya Temple, Jayanagar 9th Block, Bengaluru",
+      verified: "15 Dec 2026",
+      sources: [["Wikipedia, Ragigudda Anjaneya Temple", "https://en.wikipedia.org/wiki/Ragigudda_Anjaneya_Temple"], ["Oneindia, Ragigudda Anjaneya Temple", "https://www.oneindia.com/temples/ragigudda-anjaneya-temple-jayanagara-9th-block-bengaluru-i682/"]]
     }
+
   ]
 });
