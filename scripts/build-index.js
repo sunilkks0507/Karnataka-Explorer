@@ -12,7 +12,8 @@ const list = dir => {
   return fs.readdirSync(full).filter(f => f.endsWith(".js")).sort().map(f => dir + "/" + f);
 };
 const guides = list("data/guides"), districts = list("data/districts");
-const files = ["js/ka.js", ...guides, ...districts, "js/app.js"];
+const photos = fs.existsSync(path.join(root, "data/photos.js")) ? ["data/photos.js"] : [];
+const files = ["js/ka.js", ...guides, ...districts, ...photos, "js/app.js"];
 const v = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
 const tags = files.map(f => '<script src="' + f.split("/").map(encodeURIComponent).join("/") + '?v=' + v + '"></script>').join("\n");
 let html = fs.readFileSync(indexPath, "utf8");

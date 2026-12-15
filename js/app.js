@@ -114,6 +114,20 @@
   function art(kind, cls, label) {
     return '<svg class="' + cls + '" viewBox="0 0 960 340" preserveAspectRatio="xMidYMax slice" role="img" aria-label="' + esc(label) + '">' + SKY + (ART[kind] || ART.dome) + GROUND + '</svg>';
   }
+  /* ---------- open-licence photos (data/photos.js, Wikimedia Commons) ---------- */
+  function photoOf(id) { return (window.PHOTOS && window.PHOTOS[id]) || null; }
+  function sized(src, w) { return String(src).replace(/\/(\d+)px-([^\/]+)$/, "/" + w + "px-$2"); }
+  function credit(ph) {
+    return 'Photo: <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.author) + '</a>, ' +
+      (ph.licenseUrl ? '<a href="' + esc(safeUrl(ph.licenseUrl)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a>' : esc(ph.license)) + ', via Wikimedia Commons';
+  }
+  function heroMedia(ph, kind, label) {
+    if (!ph) return art(kind, "art", label);
+    return '<figure class="hero-photo"><img src="' + esc(safeUrl(ph.src)) + '" alt="' + esc(label) + '" decoding="async"><figcaption class="credit">' + credit(ph) + '</figcaption></figure>';
+  }
+  function cardMedia(ph, kind) {
+    return ph ? '<img class="thumb photo" src="' + esc(safeUrl(sized(ph.src, 640))) + '" alt="" loading="lazy" decoding="async">' : thumb(kind);
+  }
   function thumb(kind) { return art(kind, "thumb", "").replace('role="img" aria-label=""', 'aria-hidden="true" focusable="false"'); }
   function placeArt(p) { return CAT_ART[p.cat] || "dome"; }
 
@@ -141,7 +155,7 @@
     }).join("") + '</ul>';
   }
   function placeCard(p) { // full card with thumbnail (district page)
-    return '<a class="place-card" href="#p/' + esc(p.id) + '">' + thumb(placeArt(p)) +
+    return '<a class="place-card" href="#p/' + esc(p.id) + '">' + cardMedia(photoOf(p.id), placeArt(p)) +
       '<span class="body"><span class="tags">' + catTag(p.cat) + (p.top ? '<span class="must">Must-see</span>' : '') + '</span><h3>' + esc(p.name) + '</h3>' +
       (has(p.area) ? '<span class="region">' + esc(p.area) + '</span>' : '') +
       (has(p.tagline) ? '<p>' + esc(p.tagline) + '</p>' : '') +
@@ -167,8 +181,16 @@
     var must = [], perD = {};
     PLACES.forEach(function (p) { if (p.top && (perD[p._d.id] = (perD[p._d.id] || 0) + 1) <= 2) must.push(p); });
 
+    /* collage: must-see photos first, one or two per district, up to 24 */
+    var collage = [], seenD = {};
+    PLACES.filter(function (p) { return p.top; }).concat(PLACES.filter(function (p) { return !p.top; })).forEach(function (p) {
+      var ph = photoOf(p.id); if (!ph || collage.length >= 24 || (seenD[p._d.id] || 0) >= 2) return;
+      seenD[p._d.id] = (seenD[p._d.id] || 0) + 1; collage.push({ p: p, ph: ph });
+    });
     var h =
-      '<header class="hero home-hero">' + art("dome", "art", "Hills and a sunrise over Karnataka") +
+      '<header class="hero home-hero' + (collage.length >= 8 ? ' has-collage' : '') + '">' + (collage.length >= 8 ?
+        '<div class="collage" aria-hidden="true">' + collage.map(function (c) { return '<img src="' + esc(safeUrl(sized(c.ph.src, 400))) + '" alt="" loading="lazy" decoding="async">'; }).join("") + '</div>' :
+        art("dome", "art", "Hills and a sunrise over Karnataka")) +
       '<div class="hero-text"><div class="eyebrow">Karnataka Explorer</div><h1>Karnataka Explorer</h1>' +
       '<p>Every district, every place worth a visit. Start in Bengaluru.</p>' +
       '<div class="verdict"><span class="chip">' + COVERED.length + ' of ' + DISTRICTS.length + ' districts covered</span><span class="chip">' + PLACES.length + ' places</span><span class="chip">Every place lists its sources</span></div></div></header>' +
@@ -195,6 +217,7 @@
       '<li>Distances are by road from central Bengaluru and from each district headquarters. Treat travel times as a rough guide.</li>' +
       '<li>Temples often have a dress code, and forest areas often need a permit or a guide. Each place lists what we found.</li>' +
       '<li>In an emergency in India, dial 112.</li></ul></div></section>' +
+      (collage.length >= 8 ? '<details class="credits"><summary>Photo credits for the banner</summary><ul>' + collage.map(function (c) { return '<li><a href="#p/' + esc(c.p.id) + '">' + esc(c.p.name) + '</a>: ' + credit(c.ph) + '</li>'; }).join("") + '</ul></details>' : '') +
       footer() + '</main>';
     app.innerHTML = h;
 
@@ -258,7 +281,8 @@
     secs.push(["sources", "Sources"]);
 
     var h =
-      '<header class="hero">' + art(REGION_ART[d.region] || "dome", "art", "Illustration for " + name) +
+      '<header class="hero">' + (function () { var tp = d.places.filter(function (x) { return x.top && photoOf(x.id); })[0] || d.places.filter(function (x) { return photoOf(x.id); })[0];
+        return tp ? heroMedia(photoOf(tp.id), "dome", tp.name + ", " + name) : art(REGION_ART[d.region] || "dome", "art", "Illustration for " + name); })() +
       '<div class="hero-text">' + crumbs([["Home", "#home"], ["All districts", "#home"], [name]]) +
       '<div class="eyebrow">' + esc(d.region) + (d.note ? ' · ' + esc(d.note) : '') + '</div><h1>' + esc(name) + '</h1>' +
       (has(D.kannada) ? '<p class="kn-big" lang="kn">' + esc(D.kannada) + '</p>' : '') +
@@ -325,7 +349,7 @@
     function short(s) { s = String(s); var m = s.match(/^[^.;(]{1,40}/); var t = m ? m[0].trim() : s; return t.length < s.length ? t + "…" : t; }
     var chips = [CAT_LABEL[p.cat], p.time, has(p.entry) ? "Entry: " + short(p.entry) : "", has(p.effort) ? p.effort + " effort" : ""].filter(has);
     var h =
-      '<header class="hero">' + art(placeArt(p), "art", "Illustration for " + p.name) +
+      '<header class="hero">' + heroMedia(photoOf(p.id), placeArt(p), p.name) +
       '<div class="hero-text">' + crumbs([["Home", "#home"], [name, "#d/" + d.id], [p.name]]) +
       '<div class="eyebrow">' + esc(where) + '</div><h1>' + esc(p.name) + '</h1>' + (has(p.tagline) ? '<p>' + esc(p.tagline) + '</p>' : '') +
       '<div class="verdict">' + (p.top ? '<span class="chip">Must-see</span>' : '') + chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join("") + '</div></div></header>' +
@@ -344,7 +368,7 @@
         return '<tr><th scope="row">' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>';
       }).join("") + '</tbody></table></div></div></section>' : '') +
       (guide ? '<section id="guide"><h2>Deep guide</h2>' + guideLinkCard(p.guide) + '</section>' : '') +
-      '<section id="sources"><h2>Sources</h2>' + sourcesList(p.sources) + '</section>' +
+      '<section id="sources"><h2>Sources</h2>' + sourcesList(p.sources) + (photoOf(p.id) ? '<p class="photo-credit">' + credit(photoOf(p.id)) + '</p>' : '') + '</section>' +
 
       (d.places.length > 1 ? '<section id="more"><h2>More in ' + esc(name) + '</h2><div class="grid2">' +
         [["Previous", prev], ["Next", next]].filter(function (x, k, a) { return k === 0 || x[1] !== a[0][1]; }).map(function (x) {
@@ -368,7 +392,7 @@
     var lab = ["Avoid", "Hot or limited", "Good", "Best"];
 
     var h =
-      '<header class="hero">' + art(P.art, "art", "Illustration for " + P.name) +
+      '<header class="hero">' + heroMedia(photoOf(P.id), P.art, P.name) +
       '<div class="hero-text">' + crumbs(d ? [["Home", "#home"], [dn, dh], [P.name + " guide"]] : [["Home", "#home"], [P.name + " guide"]]) +
       '<div class="eyebrow">Deep guide · ' + esc(P.region) + '</div><h1>' + esc(P.name) + '</h1><p>' + esc(P.tagline) + '</p>' +
       '<div class="verdict">' + arr(P.verdict).map(function (v) { return '<span class="chip">' + esc(v) + '</span>'; }).join("") + '</div></div></header>' +
