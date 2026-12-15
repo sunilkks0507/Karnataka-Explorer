@@ -28,24 +28,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Badami_views_of_town_from_caves_-_hamvrvb102k22_%282%29.jpg/1920px-Badami_views_of_town_from_caves_-_hamvrvb102k22_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Badami_views_of_town_from_caves_-_hamvrvb102k22_(2).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Badami_views_of_town_from_caves_-_hamvrvb102k22_%281%29.jpg/1920px-Badami_views_of_town_from_caves_-_hamvrvb102k22_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Badami_views_of_town_from_caves_-_hamvrvb102k22_(1).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "badami-fort-malegitti-shivalaya": [
@@ -56,42 +38,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Agastya_Lake_with_Badami_Temples.jpg/1920px-Agastya_Lake_with_Badami_Temples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Agastya_Lake_with_Badami_Temples.jpg",
-   "author": "Mbigul",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Badami_views_of_town_from_caves_-_hamvrvb102k22_%284%29.jpg/1920px-Badami_views_of_town_from_caves_-_hamvrvb102k22_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Badami_views_of_town_from_caves_-_hamvrvb102k22_(4).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Badami_views_of_town_from_caves_-_hamvrvb102k22_%283%29.jpg/1920px-Badami_views_of_town_from_caves_-_hamvrvb102k22_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Badami_views_of_town_from_caves_-_hamvrvb102k22_(3).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Badami_views_of_town_from_caves_-_hamvrvb102k22_%282%29.jpg/1920px-Badami_views_of_town_from_caves_-_hamvrvb102k22_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Badami_views_of_town_from_caves_-_hamvrvb102k22_(2).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
    "from": "Wikimedia Commons"
   }
  ],
@@ -131,27 +77,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%285%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(5).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "ravanaphadi-cave-aihole": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Durga_Temple_Aihole_October_2018_02.jpg/1920px-Durga_Temple_Aihole_October_2018_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Durga_Temple_Aihole_October_2018_02.jpg",
-   "author": "Parthasarathi Chakrabarty",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ravanaphadi_Caves%2C_Aihole%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Ravanaphadi_Caves,_Aihole,_Karnataka.jpg",
@@ -159,33 +87,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Aihole%2C_some_old_temples%2C_views_from_bus_-_hamvrvb102k22_%281%29.jpg/1920px-Aihole%2C_some_old_temples%2C_views_from_bus_-_hamvrvb102k22_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole,_some_old_temples,_views_from_bus_-_hamvrvb102k22_(1).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%289%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(9).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%288%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(8).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
    "from": "Wikimedia Commons"
   }
  ],
@@ -211,24 +112,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pattadakal_temple_complex_-_hamvrvb102k22_%285%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(5).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pattadakal_temple_complex_-_hamvrvb102k22_%286%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(6).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pattadakal_temple_complex_-_hamvrvb102k22_%287%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(7).jpg",
    "author": "Vinayaraj",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -272,15 +155,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2015,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mahakuta.jpg/1920px-Mahakuta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mahakuta.jpg",
-   "author": "Sudhir Herle",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
   }
  ],
  "kudalasangama": [
@@ -310,24 +184,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2014,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kudalasangama_15.jpg/1920px-Kudalasangama_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kudalasangama_15.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kudalasangama_11.jpg/1920px-Kudalasangama_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kudalasangama_11.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
   }
  ],
  "jamkhandi-ramatirtha-palace": [
@@ -341,100 +197,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "meguti-jain-temple-aihole": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Durga_Temple_Aihole_October_2018_02.jpg/1920px-Durga_Temple_Aihole_October_2018_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Durga_Temple_Aihole_October_2018_02.jpg",
-   "author": "Parthasarathi Chakrabarty",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Aihole%2C_some_old_temples%2C_views_from_bus_-_hamvrvb102k22_%281%29.jpg/1920px-Aihole%2C_some_old_temples%2C_views_from_bus_-_hamvrvb102k22_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole,_some_old_temples,_views_from_bus_-_hamvrvb102k22_(1).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%289%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(9).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%288%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(8).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aihole_suburban_views_from_bus_-_hamvrvb102k22_%285%29.jpg/1920px-Aihole_suburban_views_from_bus_-_hamvrvb102k22_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aihole_suburban_views_from_bus_-_hamvrvb102k22_(5).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
- "virupaksha-temple-pattadakal": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pattadakal_temple_complex_-_hamvrvb102k22_%283%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(3).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pattadakal_temple_complex_-_hamvrvb102k22_%285%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(5).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pattadakal_temple_complex_-_hamvrvb102k22_%286%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(6).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pattadakal_temple_complex_-_hamvrvb102k22_%287%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(7).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pattadakal_temple_complex_-_hamvrvb102k22_%288%29.jpg/1920px-Pattadakal_temple_complex_-_hamvrvb102k22_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pattadakal_temple_complex_-_hamvrvb102k22_(8).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
  "daroji-sloth-bear-sanctuary": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Daroji_Bear_Sanctuary_2022_entrance_board.jpg/1920px-Daroji_Bear_Sanctuary_2022_entrance_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -443,15 +205,6 @@ window.PHOTOS = {
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/MelursusUrsinusFemaleCub.jpg/1920px-MelursusUrsinusFemaleCub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:MelursusUrsinusFemaleCub.jpg",
-   "author": "L. Shyamal",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
    "from": "Wikimedia Commons"
   }
  ],
@@ -463,89 +216,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hampi_virupaksha_temple.jpg/1920px-Hampi_virupaksha_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hampi_virupaksha_temple.jpg",
-   "author": "Apadegal",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ballari_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Ballari_railway_station.jpg",
-   "author": "NinadMysuru",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sloth_Bear-3302.jpg/1920px-Sloth_Bear-3302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sloth_Bear-3302.jpg",
-   "author": "Rudraksha Chodankar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kumarswamy_temple3.jpg/1920px-Kumarswamy_temple3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kumarswamy_temple3.jpg",
-   "author": "Shreyasu",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  }
- ],
- "sandur-palace-kushala-kala-kendra": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sandur_reservoir.jpg/1920px-Sandur_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sandur_reservoir.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Sandur_pano_%2854458%29.jpg/1920px-Sandur_pano_%2854458%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sandur_pano_(54458).jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sandur_pano.jpg/1920px-Sandur_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sandur_pano.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/KITLV_101293_-_Unknown_-_Ramadrug_at_Sandur_in_India_-_Around_1880.tif/lossy-page1-1920px-KITLV_101293_-_Unknown_-_Ramadrug_at_Sandur_in_India_-_Around_1880.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KITLV_101293_-_Unknown_-_Ramadrug_at_Sandur_in_India_-_Around_1880.tif",
-   "author": "Unknown authorUnknown author",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KITLV_101295_-_Unknown_-_Eastern_pass_of_the_Sandur_Valley_in_India_-_Around_1880.tif/lossy-page1-1920px-KITLV_101295_-_Unknown_-_Eastern_pass_of_the_Sandur_Valley_in_India_-_Around_1880.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KITLV_101295_-_Unknown_-_Eastern_pass_of_the_Sandur_Valley_in_India_-_Around_1880.tif",
-   "author": "Unknown authorUnknown author",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
    "from": "Wikimedia Commons"
   }
  ],
@@ -614,15 +284,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2014,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gokak_falls.jpg/1920px-Gokak_falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gokak_falls.jpg",
-   "author": "Rohan P. Shahapurkar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
   }
  ],
  "belagavi-fort-kamal-basadi": [
@@ -633,15 +294,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gokak_08.jpg/1920px-Gokak_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gokak_08.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2012,
    "from": "Wikimedia Commons"
   }
  ],
@@ -716,18 +368,18 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2008,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sogal_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Sogal_1.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
   }
  ],
  "suvarna-vidhana-soudha": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Suvarna_Vidhana_Soudha.jpg/1920px-Suvarna_Vidhana_Soudha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suvarna_Vidhana_Soudha.jpg",
+   "author": "Amankumarsingh002",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2017,
+   "from": "Wikimedia Commons"
+  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Foundation_stone_of_Vidhana_Soudha.jpg/1920px-Foundation_stone_of_Vidhana_Soudha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Foundation_stone_of_Vidhana_Soudha.jpg",
@@ -763,15 +415,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Suvarna_Vidhana_Soudha.jpg/1920px-Suvarna_Vidhana_Soudha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Suvarna_Vidhana_Soudha.jpg",
-   "author": "Amankumarsingh002",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "yadur-veerabhadra-temple": [
@@ -796,24 +439,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Krishna_River_yadur.jpg/1920px-Krishna_River_yadur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Krishna_River_yadur.jpg",
-   "author": "Karnataka ka",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Lodge.jpg/1920px-Lodge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lodge.jpg",
-   "author": "Karnataka ka",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bhojanalaya.jpg/1920px-Bhojanalaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bhojanalaya.jpg",
    "author": "Karnataka ka",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -888,62 +513,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Silver_Volkswagen_Vento_Sedan_%28side_view%29_at_Sky_gold_Aeroview_apartment%2C_Devanahalli%2C_Bengaluru%2C_Karnataka%2C_India_%28Ank_Kumar%2C_INFOSYS_Limited%29_01.jpg/1920px-Silver_Volkswagen_Vento_Sedan_%28side_view%29_at_Sky_gold_Aeroview_apartment%2C_Devanahalli%2C_Bengaluru%2C_Karnataka%2C_India_%28Ank_Kumar%2C_INFOSYS_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Silver_Volkswagen_Vento_Sedan_(side_view)_at_Sky_gold_Aeroview_apartment,_Devanahalli,_Bengaluru,_Karnataka,_India_(Ank_Kumar,_INFOSYS_Limited)_01.jpg",
-   "author": "Ank Kumar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  }
- ],
- "devanahalli-venugopalaswamy-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Devanahalli_fort_01.jpg/1920px-Devanahalli_fort_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Devanahalli_fort_01.jpg",
-   "author": "Harvinder Chandigarh",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Devanahalli_fort_02.jpg/1920px-Devanahalli_fort_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Devanahalli_fort_02.jpg",
-   "author": "Harvinder Chandigarh",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Entrance_of_Devanhalli_fort_%2C_Bangalore_02.jpg/1920px-Entrance_of_Devanhalli_fort_%2C_Bangalore_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Devanhalli_fort_,_Bangalore_02.jpg",
-   "author": "Harvinder Chandigarh",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Outer_wall_view_of_Devanhalli_fort_%2C_Bangalore_03.jpg/1920px-Outer_wall_view_of_Devanhalli_fort_%2C_Bangalore_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Outer_wall_view_of_Devanhalli_fort_,_Bangalore_03.jpg",
-   "author": "Harvinder Chandigarh",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Silver_Volkswagen_Vento_Sedan_%28side_view%29_at_Sky_gold_Aeroview_apartment%2C_Devanahalli%2C_Bengaluru%2C_Karnataka%2C_India_%28Ank_Kumar%2C_INFOSYS_Limited%29_01.jpg/1920px-Silver_Volkswagen_Vento_Sedan_%28side_view%29_at_Sky_gold_Aeroview_apartment%2C_Devanahalli%2C_Bengaluru%2C_Karnataka%2C_India_%28Ank_Kumar%2C_INFOSYS_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Silver_Volkswagen_Vento_Sedan_(side_view)_at_Sky_gold_Aeroview_apartment,_Devanahalli,_Bengaluru,_Karnataka,_India_(Ank_Kumar,_INFOSYS_Limited)_01.jpg",
-   "author": "Ank Kumar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
   }
  ],
  "ghati-subramanya-temple": [
@@ -964,57 +533,12 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ghati_Subramanya_16.jpg/1920px-Ghati_Subramanya_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_16.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ghati_Subramanya_11.jpg/1920px-Ghati_Subramanya_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_11.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ghati_Subramanya_09.jpg/1920px-Ghati_Subramanya_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ghati_Subramanya_09.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
   }
  ],
  "makalidurga": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Makalidurga_Hill.jpg/1920px-Makalidurga_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Makalidurga_Hill.jpg",
-   "author": "Sanjeevengineer",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Makalidurga_Railway_Track.jpg/1920px-Makalidurga_Railway_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Makalidurga_Railway_Track.jpg",
-   "author": "Sanjeevengineer",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/View_from_Trail.jpg/1920px-View_from_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_from_Trail.jpg",
    "author": "Sanjeevengineer",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -1089,77 +613,12 @@ window.PHOTOS = {
  ],
  "hoskote-lake": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nitish_.jepg.jpg/1920px-Nitish_.jepg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Nitish_.jepg.jpg",
-   "author": "Nitish 00021",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Hoskote_lake_%2829999696322%29.jpg/1920px-Hoskote_lake_%2829999696322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Hoskote_lake_(29999696322).jpg",
    "author": "Prashanth NS from Bangalore, India",
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tomb_of_Killader_at_Ouscottah%2C_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg/1920px-Tomb_of_Killader_at_Ouscottah%2C_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Killader_at_Ouscottah,_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg",
-   "author": "Henri Merke / After James Hunter",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_view_of_Ouscottah%2C_from_an_Eadgah_-_BM_Mid_00562703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Ouscottah,_from_an_Eadgah_-_BM_Mid_00562703.jpg",
-   "author": "Richard Banks Harraden / After James Hunter",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  }
- ],
- "avimukteshwara-temple-hoskote": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nitish_.jepg.jpg/1920px-Nitish_.jepg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Nitish_.jepg.jpg",
-   "author": "Nitish 00021",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Hoskote_lake_%2829999696322%29.jpg/1920px-Hoskote_lake_%2829999696322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hoskote_lake_(29999696322).jpg",
-   "author": "Prashanth NS from Bangalore, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tomb_of_Killader_at_Ouscottah%2C_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg/1920px-Tomb_of_Killader_at_Ouscottah%2C_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Killader_at_Ouscottah,_Karnataka._Coloured_aquatint_Wellcome_V0050505.jpg",
-   "author": "Henri Merke / After James Hunter",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_view_of_Ouscottah%2C_from_an_Eadgah_-_BM_Mid_00562703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Ouscottah,_from_an_Eadgah_-_BM_Mid_00562703.jpg",
-   "author": "Richard Banks Harraden / After James Hunter",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
    "from": "Wikimedia Commons"
   }
  ],
@@ -1200,15 +659,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Small_Cupid-Savan_Durga-Bangalore_Rural.jpg/1920px-Small_Cupid-Savan_Durga-Bangalore_Rural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Small_Cupid-Savan_Durga-Bangalore_Rural.jpg",
-   "author": "Uajith",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2015,
    "from": "Wikimedia Commons"
   },
   {
@@ -1315,53 +765,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "channapatna-toys": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Real_estate_advertisement.jpg/1920px-Real_estate_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Real_estate_advertisement.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Channapatna_intersection.jpg/1920px-Channapatna_intersection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Channapatna_intersection.jpg",
-   "author": "LittleT889",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/National_Public_School_Channapatna.jpg/1920px-National_Public_School_Channapatna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:National_Public_School_Channapatna.jpg",
-   "author": "LittleT889",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Channapattana_railway_station.jpg/1920px-Channapattana_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Channapattana_railway_station.jpg",
-   "author": "LittleT889",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wooden_toys.JPG/1920px-Wooden_toys.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wooden_toys.JPG",
-   "author": "Pratheepps",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2006,
-   "from": "Wikimedia Commons"
-  }
- ],
  "janapada-loka": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/A_stone_sculpture_of_god_Vishnu_in_reclining_posture_on_display_in_Janapada_Loka_%28Folk_art_museum%29.jpg/1920px-A_stone_sculpture_of_god_Vishnu_in_reclining_posture_on_display_in_Janapada_Loka_%28Folk_art_museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1398,15 +801,6 @@ window.PHOTOS = {
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2015,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CIS-A2K_TTT_2015_35.JPG/1920px-CIS-A2K_TTT_2015_35.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:CIS-A2K_TTT_2015_35.JPG",
-   "author": "Cherishsantosh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
   }
  ],
  "kanva-reservoir": [
@@ -1417,15 +811,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%28Savandurga%29_160618-43_%281%29.jpg/1920px-%28Savandurga%29_160618-43_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:(Savandurga)_160618-43_(1).jpg",
-   "author": "RamBiswal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
    "from": "Wikimedia Commons"
   },
   {
@@ -1449,15 +834,6 @@ window.PHOTOS = {
  ],
  "wonderla-bengaluru": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Veegaland_full_view.JPG/1920px-Veegaland_full_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Veegaland_full_view.JPG",
-   "author": "RanjithSiji",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wonderla%2C_Bangalore.jpg/1920px-Wonderla%2C_Bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Wonderla,_Bangalore.jpg",
    "author": "Abhishek Kumar",
@@ -1476,101 +852,7 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "magadi-someshwara-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pagodas_at_Maugry%2C_with_a_distant_view_of_Sewandroog_%28cropped%29.jpg/1920px-Pagodas_at_Maugry%2C_with_a_distant_view_of_Sewandroog_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pagodas_at_Maugry,_with_a_distant_view_of_Sewandroog_(cropped).jpg",
-   "author": "John William Edy / After Robert Hyde Colebrooke",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/8_Pagodas_at_Maugry_with_a_distant_view_of_Sewandroog.jpg/1920px-8_Pagodas_at_Maugry_with_a_distant_view_of_Sewandroog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:8_Pagodas_at_Maugry_with_a_distant_view_of_Sewandroog.jpg",
-   "author": "John William Edy / After Robert Hyde Colebrooke",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2011magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:2011magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/1911magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:1911magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1811magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:1811magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  }
- ],
- "magadi-ranganatha-temple": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2011magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:2011magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/1911magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:1911magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1811magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:1811magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/1611magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:1611magadi_kempegowda_or_bangalore_kempegowda%27s_ded_place_of_kempapura_village_in_magadi.jpg",
-   "author": "ಘಂಟೆ ಶಂಕರ್",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  }
- ],
  "ramanagara-silk-cocoon-market": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sunbeam_%2848550404792%29.jpg/1920px-Sunbeam_%2848550404792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sunbeam_(48550404792).jpg",
-   "author": "solarisgirl",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ramanagara_Hills_%2810306067976%29.jpg/1920px-Ramanagara_Hills_%2810306067976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Ramanagara_Hills_(10306067976).jpg",
@@ -1582,15 +864,6 @@ window.PHOTOS = {
   }
  ],
  "revanasiddeshwara-betta": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/SRS_Hill.jpg/1920px-SRS_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:SRS_Hill.jpg",
-   "author": "NinadMysuru",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Revanasiddeshwara_temple.jpg/1920px-Revanasiddeshwara_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Revanasiddeshwara_temple.jpg",
@@ -1650,39 +923,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Manchanabele_dam_reservoir.jpg/1920px-Manchanabele_dam_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Manchanabele_dam_reservoir.jpg",
-   "author": "Subhashish Panigrahi",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Indian_Spotted_Eagle%2C_%2832242832797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Indian_Spotted_Eagle,_(32242832797).jpg",
-   "author": "Mike Prince from Bangalore, India",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tippagondanahalli-dam.jpg/1920px-Tippagondanahalli-dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Tippagondanahalli-dam.jpg",
    "author": "Sanjaykattimani at English Wikipedia",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "year": 2006,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Manchanbele_Dam_01.jpg/1920px-Manchanbele_Dam_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Manchanbele_Dam_01.jpg",
-   "author": "Bhonsley",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
    "from": "Wikimedia Commons"
   }
  ],
@@ -1735,6 +981,15 @@ window.PHOTOS = {
  ],
  "tipu-sultan-summer-palace": [
   {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Outside_Tipu_Sultan%27s_Summer_Palace.jpg/1920px-Outside_Tipu_Sultan%27s_Summer_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Outside_Tipu_Sultan%27s_Summer_Palace.jpg",
+   "author": "Acagastya",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "year": 2018,
+   "from": "Wikimedia Commons"
+  },
+  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tipu_Sultans_Palace.jpg/1920px-Tipu_Sultans_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Tipu_Sultans_Palace.jpg",
    "author": "Dolon Prova",
@@ -1767,15 +1022,6 @@ window.PHOTOS = {
    "author": "Pinakpani",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Outside_Tipu_Sultan%27s_Summer_Palace.jpg/1920px-Outside_Tipu_Sultan%27s_Summer_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Outside_Tipu_Sultan%27s_Summer_Palace.jpg",
-   "author": "Acagastya",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2018,
    "from": "Wikimedia Commons"
   }
@@ -1856,15 +1102,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/View_from_Visvesvaraya_Industrial_and_Technological_Museum_%282025%29_01.jpg/1920px-View_from_Visvesvaraya_Industrial_and_Technological_Museum_%282025%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_from_Visvesvaraya_Industrial_and_Technological_Museum_(2025)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Visvesvaraya_Industrial_and_Technological_Museum_%282025%29_07.jpg/1920px-Visvesvaraya_Industrial_and_Technological_Museum_%282025%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Visvesvaraya_Industrial_and_Technological_Museum_(2025)_07.jpg",
    "author": "Gpkp",
@@ -1891,15 +1128,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kadlekai_Parishe.jpg/1920px-Kadlekai_Parishe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kadlekai_Parishe.jpg",
-   "author": "KaustubhShrm",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
    "from": "Wikimedia Commons"
   },
   {
@@ -1948,27 +1176,27 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2015,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/GGTemple1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:GGTemple1.jpg",
-   "author": "Pavithrah",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/GGTemple2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:GGTemple2.jpg",
-   "author": "Pavithrah",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
   }
  ],
  "iskcon-hare-krishna-hill": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Radha_Krishna_20.jpg/1920px-Radha_Krishna_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Radha_Krishna_20.jpg",
+   "author": "Kridha20",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2023,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Friend_of_Radha_talking_to_Krishna%2C_attributed_to_Manaku_of_Guler%2C_circa_1730_CE%2C_CSMVS%2C_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Friend_of_Radha_talking_to_Krishna,_attributed_to_Manaku_of_Guler,_circa_1730_CE,_CSMVS,_Mumbai.jpg",
+   "author": "SpeakingArch",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2026,
+   "from": "Wikimedia Commons"
+  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Krishna_leela_motif.jpg/1920px-Krishna_leela_motif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Krishna_leela_motif.jpg",
@@ -1984,33 +1212,6 @@ window.PHOTOS = {
    "author": "Aliva Sahoo",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Radha_Krishna_20.jpg/1920px-Radha_Krishna_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Radha_Krishna_20.jpg",
-   "author": "Kridha20",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Maharaja_Bakhat_Singh_worshipping_Krishna%2C_circa_1730-35_CE%2C_Nagaur_Kalam_of_Rajasthani_School_of_Art%2C_attributed_to_the_%22Nagaur_Master%2C%22_housed_in_the_CSMVS_Museum%2C_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Maharaja_Bakhat_Singh_worshipping_Krishna,_circa_1730-35_CE,_Nagaur_Kalam_of_Rajasthani_School_of_Art,_attributed_to_the_%22Nagaur_Master,%22_housed_in_the_CSMVS_Museum,_Mumbai.jpg",
-   "author": "SpeakingArch",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Friend_of_Radha_talking_to_Krishna%2C_attributed_to_Manaku_of_Guler%2C_circa_1730_CE%2C_CSMVS%2C_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Friend_of_Radha_talking_to_Krishna,_attributed_to_Manaku_of_Guler,_circa_1730_CE,_CSMVS,_Mumbai.jpg",
-   "author": "SpeakingArch",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
   }
@@ -2032,15 +1233,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Depictions_of_the_Girija_Kalyana_%28marriage_of_Parvati_to_the_god_Shiva.jpg/1920px-Depictions_of_the_Girija_Kalyana_%28marriage_of_Parvati_to_the_god_Shiva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Depictions_of_the_Girija_Kalyana_(marriage_of_Parvati_to_the_god_Shiva.jpg",
-   "author": "Gkpandey",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2079,15 +1271,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tipu_Sultan%27s_Palace_3.JPG/1920px-Tipu_Sultan%27s_Palace_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tipu_Sultan%27s_Palace_3.JPG",
-   "author": "Sourabh 7 Jain",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2138,100 +1321,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "st-marys-basilica-shivajinagar": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg",
-   "author": "Raghavan2010",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024.jpg",
-   "author": "Raghavan2010",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lady_Jehangir_Kothari_Memorial_Hall.jpg/1920px-Lady_Jehangir_Kothari_Memorial_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lady_Jehangir_Kothari_Memorial_Hall.jpg",
-   "author": "Saiphani02",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_3.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_3.jpg",
-   "author": "Raghavan2010",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Russell_Market.jpg/1920px-Russell_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Russell_Market.jpg",
-   "author": "Thejeshgn",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  }
- ],
- "st-marks-cathedral-bengaluru": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/An_icecream-cake_in_Lakeview_Milk_Bar%2C_MG_Road%2C_Bangalore_2025.jpg/1920px-An_icecream-cake_in_Lakeview_Milk_Bar%2C_MG_Road%2C_Bangalore_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:An_icecream-cake_in_Lakeview_Milk_Bar,_MG_Road,_Bangalore_2025.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lord_Ganapathy_statue_in_wall_decoratives_%282025%29.jpg/1920px-Lord_Ganapathy_statue_in_wall_decoratives_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lord_Ganapathy_statue_in_wall_decoratives_(2025).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Statue_on_M.G._Road_Boulevard_%284%29.jpg/1920px-Statue_on_M.G._Road_Boulevard_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Statue_on_M.G._Road_Boulevard_(4).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Statue_on_M.G._Road_Boulevard_%283%29.jpg/1920px-Statue_on_M.G._Road_Boulevard_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Statue_on_M.G._Road_Boulevard_(3).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rangoli-Metro_Art_Center_%282025%29_03.jpg/1920px-Rangoli-Metro_Art_Center_%282025%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rangoli-Metro_Art_Center_(2025)_03.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
  "kadu-malleshwara-temple": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kadu_Malleshwara_Temple.jpg/1920px-Kadu_Malleshwara_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2259,36 +1348,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_55.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_55.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_202.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_202.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
  "banashankari-amma-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Banashankari_circle%2C_Bangalore_%282024%29_03.jpg/1920px-Banashankari_circle%2C_Bangalore_%282024%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Banashankari_circle,_Bangalore_(2024)_03.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/South_Bengaluru_Skyline_as_seen_from_ISKCON%2C_Banashankari.jpg/1920px-South_Bengaluru_Skyline_as_seen_from_ISKCON%2C_Banashankari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:South_Bengaluru_Skyline_as_seen_from_ISKCON,_Banashankari.jpg",
@@ -2296,33 +1358,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Banashankari_CCS%2C_Fair_price_shop_%28Ration_shop%29_Bengaluru_%282026%29.jpg/1920px-Banashankari_CCS%2C_Fair_price_shop_%28Ration_shop%29_Bengaluru_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Banashankari_CCS,_Fair_price_shop_(Ration_shop)_Bengaluru_(2026).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banashankari_Consumer_Co-operative_Society%2C_Bengaluru_%282026%29_01.jpg/1920px-Banashankari_Consumer_Co-operative_Society%2C_Bengaluru_%282026%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Banashankari_Consumer_Co-operative_Society,_Bengaluru_(2026)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Banashankari_Consumer_Co-operative_Society%2C_Bengaluru_%282026%29.jpg/1920px-Banashankari_Consumer_Co-operative_Society%2C_Bengaluru_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Banashankari_Consumer_Co-operative_Society,_Bengaluru_(2026).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2355,15 +1390,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Architectural_Style.JPG/1920px-Architectural_Style.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Architectural_Style.JPG",
-   "author": "Author & Photographer Source:Thigala4u alias Shri from Thigalarapete, Bangalore, India Author has allowed image to be us",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Inside_the_Dharmaraja_temple%2C_Bangalore.jpg/1920px-Inside_the_Dharmaraja_temple%2C_Bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Inside_the_Dharmaraja_temple,_Bangalore.jpg",
    "author": "Kiran Jonnalagadda from Bangalore, India",
@@ -2371,6 +1397,17 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2008,
    "from": "Wikimedia Commons"
+  }
+ ],
+ "map-museum-of-art-photography": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Entrance_of_Museum_of_Art_and_Photography_Bangalore.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=150927433",
+   "author": "Saiphani02",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "ngma-bengaluru": [
@@ -2386,33 +1423,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_10.jpg/1920px-National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_10.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_19.jpg/1920px-National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_19.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_86.jpg/1920px-National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_86.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_88.jpg/1920px-National_Gallery_of_Modern_Art%2C_Bangalore_%282025%29_88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:National_Gallery_of_Modern_Art,_Bangalore_(2025)_88.jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -2447,24 +1457,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2009,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/A_man_and_a_woman%2C_village_folks_at_Govt_Museum_Bangalore.JPG/1920px-A_man_and_a_woman%2C_village_folks_at_Govt_Museum_Bangalore.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_man_and_a_woman,_village_folks_at_Govt_Museum_Bangalore.JPG",
-   "author": "Ananth subray",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bangalore_Old_Field_Gun_5-11-2008_5-18-53_PM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Bangalore_Old_Field_Gun_5-11-2008_5-18-53_PM.JPG",
-   "author": "Amol.Gaitonde",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
   }
  ],
  "venkatappa-art-gallery": [
@@ -2485,54 +1477,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_42.jpg/1920px-Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Venkatappa_Art_Gallery,_Bengaluru_(2026)_42.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_59.jpg/1920px-Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Venkatappa_Art_Gallery,_Bengaluru_(2026)_59.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_12.jpg/1920px-Venkatappa_Art_Gallery%2C_Bengaluru_%282026%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Venkatappa_Art_Gallery,_Bengaluru_(2026)_12.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
   }
  ],
  "hal-heritage-centre-aerospace-museum": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HAL_Museum_Bengaluru.jpg/1920px-HAL_Museum_Bengaluru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HAL_Museum_Bengaluru.jpg",
-   "author": "KeralianEditor",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/HAL_projects_and_timelines_at_HAL_Heritage_Centre%2C_Bengaluru%2C_India_%28Ank_Kumar%29_07.jpg/1920px-HAL_projects_and_timelines_at_HAL_Heritage_Centre%2C_Bengaluru%2C_India_%28Ank_Kumar%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HAL_projects_and_timelines_at_HAL_Heritage_Centre,_Bengaluru,_India_(Ank_Kumar)_07.jpg",
-   "author": "Ank Kumar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/HAL_Heritage_Centre_and_Aerospace_Museum%2C_Bengaluru%2C_India_%28Ank_Kumar%29_05.jpg/1920px-HAL_Heritage_Centre_and_Aerospace_Museum%2C_Bengaluru%2C_India_%28Ank_Kumar%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:HAL_Heritage_Centre_and_Aerospace_Museum,_Bengaluru,_India_(Ank_Kumar)_05.jpg",
@@ -2552,8 +1499,8 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/HAL_Heritage_Centre_and_Aerospace_Museum%2C_Bengaluru%2C_India_%28Ank_Kumar%29_06.jpg/1920px-HAL_Heritage_Centre_and_Aerospace_Museum%2C_Bengaluru%2C_India_%28Ank_Kumar%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HAL_Heritage_Centre_and_Aerospace_Museum,_Bengaluru,_India_(Ank_Kumar)_06.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/HAL_projects_and_timelines_at_HAL_Heritage_Centre%2C_Bengaluru%2C_India_%28Ank_Kumar%29_07.jpg/1920px-HAL_projects_and_timelines_at_HAL_Heritage_Centre%2C_Bengaluru%2C_India_%28Ank_Kumar%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HAL_projects_and_timelines_at_HAL_Heritage_Centre,_Bengaluru,_India_(Ank_Kumar)_07.jpg",
    "author": "Ank Kumar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -2569,15 +1516,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kempegowda_Memorial_Museum%2C_MG_Road%2C_Bangalore_%282024%29_02.jpg/1920px-Kempegowda_Memorial_Museum%2C_MG_Road%2C_Bangalore_%282024%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kempegowda_Memorial_Museum,_MG_Road,_Bangalore_(2024)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
    "from": "Wikimedia Commons"
   },
   {
@@ -2597,15 +1535,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mayo_hall_2_-_MG_road.jpg/1920px-Mayo_hall_2_-_MG_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mayo_hall_2_-_MG_road.jpg",
-   "author": "Rameshng",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
   }
  ],
  "rangoli-metro-art-center": [
@@ -2617,6 +1546,35 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2013,
    "from": "Wikimedia Commons"
+  }
+ ],
+ "jawaharlal-nehru-planetarium-bengaluru": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jawaharlal_Nehru_Planetarium%2C_Bengaluru.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=14652063",
+   "author": "Rajeshodayanchal at Malayalam Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Jawaharlal_Nehru_Planetarium%2C_Bangalore_02.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=112779445",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Jawaharlal_Nehru_Planetarium%2C_Bangalore_06.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=112779454",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "karnataka-chitrakala-parishath": [
@@ -2636,33 +1594,6 @@ window.PHOTOS = {
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "year": 2007,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sliced_Watermelon.jpg/1920px-Sliced_Watermelon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sliced_Watermelon.jpg",
-   "author": "Harsha K R",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bangalore_voter_-_Flickr_-_Al_Jazeera_English.jpg/1920px-Bangalore_voter_-_Flickr_-_Al_Jazeera_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bangalore_voter_-_Flickr_-_Al_Jazeera_English.jpg",
-   "author": "Photo by Ranjit Bhaskar for Al Jazeera English",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Visiting_the_barber_-_Flickr_-_Al_Jazeera_English.jpg/1920px-Visiting_the_barber_-_Flickr_-_Al_Jazeera_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Visiting_the_barber_-_Flickr_-_Al_Jazeera_English.jpg",
-   "author": "Ranjit Bhaskar of Al Jazeera English",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2760,26 +1691,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "chickpete-bengaluru": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Prsertnt_dstatus_of_the_old_Avenus_road_of_Bengaluru_Pete.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Prsertnt_dstatus_of_the_old_Avenus_road_of_Bengaluru_Pete.JPG",
-   "author": "Nvvchar",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Temple_at_entrance_to_Avensue_road_of_the_Old_Bangaluru_Pete.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Temple_at_entrance_to_Avensue_road_of_the_Old_Bangaluru_Pete.JPG",
-   "author": "Nvvchar",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  }
- ],
  "commercial-street-bengaluru": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Commercial_Street%2C_Bangalore_%287870987476%29.jpg/1920px-Commercial_Street%2C_Bangalore_%287870987476%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2788,42 +1699,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Interiors_of_MG_Road_metro_station_%282024%29_02.jpg/1920px-Interiors_of_MG_Road_metro_station_%282024%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Interiors_of_MG_Road_metro_station_(2024)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Russell_Market.jpg/1920px-Russell_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Russell_Market.jpg",
-   "author": "Thejeshgn",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Russel_Market_Shivaji_Nagar_Bengaluru.jpg/1920px-Russel_Market_Shivaji_Nagar_Bengaluru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Russel_Market_Shivaji_Nagar_Bengaluru.jpg",
-   "author": "Ahmed Nisar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Photo_Porattu_Natakam04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Photo_Porattu_Natakam04.jpg",
-   "author": "PdGowtham",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2844,80 +1719,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Wesley_Tamil_Church_Hains_Road_Bengaluru_2.jpg/1920px-Wesley_Tamil_Church_Hains_Road_Bengaluru_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Tamil_Church_Hains_Road_Bengaluru_2.jpg",
-   "author": "Ahmed Nisar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wesley_Tamil_Church_Hains_Road_Bengaluru_1.jpg/1920px-Wesley_Tamil_Church_Hains_Road_Bengaluru_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wesley_Tamil_Church_Hains_Road_Bengaluru_1.jpg",
-   "author": "Ahmed Nisar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dargah_Hazrath_Syed_Shah_Mohiuddin_Qadri_Kambal_Posh_Bangalore_-_02.jpg/1920px-Dargah_Hazrath_Syed_Shah_Mohiuddin_Qadri_Kambal_Posh_Bangalore_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dargah_Hazrath_Syed_Shah_Mohiuddin_Qadri_Kambal_Posh_Bangalore_-_02.jpg",
-   "author": "Ahmed Nisar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  }
- ],
- "church-street-bengaluru": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Chilipili_in_M.G._Road_Boulevard.jpg/1920px-Chilipili_in_M.G._Road_Boulevard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chilipili_in_M.G._Road_Boulevard.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Rangoli-Metro_Art_Center_%282025%29_03.jpg/1920px-Rangoli-Metro_Art_Center_%282025%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rangoli-Metro_Art_Center_(2025)_03.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Statue_on_M.G._Road_Boulevard_%284%29.jpg/1920px-Statue_on_M.G._Road_Boulevard_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Statue_on_M.G._Road_Boulevard_(4).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Statue_on_M.G._Road_Boulevard_%283%29.jpg/1920px-Statue_on_M.G._Road_Boulevard_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Statue_on_M.G._Road_Boulevard_(3).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MG_Road%2C_Bangalore_%282025%29.jpg/1920px-MG_Road%2C_Bangalore_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:MG_Road,_Bangalore_(2025).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
    "from": "Wikimedia Commons"
   }
  ],
@@ -2970,42 +1771,6 @@ window.PHOTOS = {
  ],
  "vv-puram-food-street": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Handroanthus_impetiginosus-2-botanical_garden-lalbagh-bengaluru-India.jpg/1920px-Handroanthus_impetiginosus-2-botanical_garden-lalbagh-bengaluru-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Handroanthus_impetiginosus-2-botanical_garden-lalbagh-bengaluru-India.jpg",
-   "author": "Yercaud-elango",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Handroanthus_impetiginosus-1-botanical_garden-lalbagh-bengaluru-India.jpg/1920px-Handroanthus_impetiginosus-1-botanical_garden-lalbagh-bengaluru-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Handroanthus_impetiginosus-1-botanical_garden-lalbagh-bengaluru-India.jpg",
-   "author": "Yercaud-elango",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lalbagh_circle%2C_Bengaluru_%282026%29.jpg/1920px-Lalbagh_circle%2C_Bengaluru_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_circle,_Bengaluru_(2026).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Xanthostemon_chrysanthus-4-botanical_garden-lalbagh-bengaluru-India.jpg/1920px-Xanthostemon_chrysanthus-4-botanical_garden-lalbagh-bengaluru-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Xanthostemon_chrysanthus-4-botanical_garden-lalbagh-bengaluru-India.jpg",
-   "author": "Yercaud-elango",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kach_Dabeli_-_VV_Puram_Food_Street%2C_Bangalore_-_Karnataka_-_PXL5846.jpg/1920px-Kach_Dabeli_-_VV_Puram_Food_Street%2C_Bangalore_-_Karnataka_-_PXL5846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Kach_Dabeli_-_VV_Puram_Food_Street,_Bangalore_-_Karnataka_-_PXL5846.jpg",
    "author": "Harikrishnan N",
@@ -3017,8 +1782,8 @@ window.PHOTOS = {
  ],
  "basavanagudi-kadalekai-parishe": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_24.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_24.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%28103%29.jpg/1920px-Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%28103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(103).jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3026,8 +1791,8 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%28103%29.jpg/1920px-Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%28103%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(103).jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_24.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_24.jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3041,71 +1806,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_07.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_07.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_113.jpg/1920px-9th_Malleshwaram_Kadalekai_Parishe%2C_Bangalore_%282025%29_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_Malleshwaram_Kadalekai_Parishe,_Bangalore_(2025)_113.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "shivoham-shiva-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bangalore_Shiva.jpg/1920px-Bangalore_Shiva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bangalore_Shiva.jpg",
-   "author": "Indianhilbilly",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kempfort_Shiva_-_panoramio_-_vivekmangala.jpg/1920px-Kempfort_Shiva_-_panoramio_-_vivekmangala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kempfort_Shiva_-_panoramio_-_vivekmangala.jpg",
-   "author": "vivekmangala",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Shiva_temple_bangalore_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Shiva_temple_bangalore_08.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2005,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Shiva_temple_bangalore_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Shiva_temple_bangalore_07.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2005,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Shiva_temple_bangalore_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Shiva_temple_bangalore_04.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2005,
    "from": "Wikimedia Commons"
   }
  ],
@@ -3122,15 +1822,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ragigudda_Anjaneya_Temple_%282026%29_14.jpg/1920px-Ragigudda_Anjaneya_Temple_%282026%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Ragigudda_Anjaneya_Temple_(2026)_14.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ragigudda_Anjaneya_Temple_%282026%29_01.jpg/1920px-Ragigudda_Anjaneya_Temple_%282026%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ragigudda_Anjaneya_Temple_(2026)_01.jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3167,15 +1858,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cubbon_park_entrance_from_high_court_side_or_from_vidhana_soudha_metro_station_side.jpg/1920px-Cubbon_park_entrance_from_high_court_side_or_from_vidhana_soudha_metro_station_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Cubbon_park_entrance_from_high_court_side_or_from_vidhana_soudha_metro_station_side.jpg",
-   "author": "Mallikarjunasj",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Karnataka_Grape_and_Wine_Board%2C_Cubbon_park%2C_Bengaluru_%282026%29_02.jpg/1920px-Karnataka_Grape_and_Wine_Board%2C_Cubbon_park%2C_Bengaluru_%282026%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Karnataka_Grape_and_Wine_Board,_Cubbon_park,_Bengaluru_(2026)_02.jpg",
    "author": "Gpkp",
@@ -3203,101 +1885,7 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "lalbagh-botanical-garden": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lalbagh_metro_station%2C_Bangalore_%282025%29_01.jpg/1920px-Lalbagh_metro_station%2C_Bangalore_%282025%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_metro_station,_Bangalore_(2025)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lalbagh_metro_station%2C_Bangalore_%282025%29_02.jpg/1920px-Lalbagh_metro_station%2C_Bangalore_%282025%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_metro_station,_Bangalore_(2025)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lalbagh_metro_station_2.jpg/1920px-Lalbagh_metro_station_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_metro_station_2.jpg",
-   "author": "LittleT889",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lalbagh_Metro_Construction_Tree_Felling_Protest_%283450220997%29.jpg/1920px-Lalbagh_Metro_Construction_Tree_Felling_Protest_%283450220997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_Metro_Construction_Tree_Felling_Protest_(3450220997).jpg",
-   "author": "Kiran Jonnalagadda from Bangalore, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lalbagh_Metro_Construction_Tree_Felling_Protest_%283450229169%29.jpg/1920px-Lalbagh_Metro_Construction_Tree_Felling_Protest_%283450229169%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalbagh_Metro_Construction_Tree_Felling_Protest_(3450229169).jpg",
-   "author": "Kiran Jonnalagadda from Bangalore, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  }
- ],
  "bannerghatta-biological-park": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Angry_Bear.JPG/1920px-Angry_Bear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Angry_Bear.JPG",
-   "author": "Augustus Binu/ www.dreamsparrow.net/ facebook",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chital%28spotted_deer%29.jpg/1920px-Chital%28spotted_deer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chital(spotted_deer).jpg",
-   "author": "Kartikeya Pant",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/DancingPeacock.jpg/1920px-DancingPeacock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:DancingPeacock.jpg",
-   "author": "Kartikeya Pant",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/King_lion.jpg/1920px-King_lion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:King_lion.jpg",
-   "author": "Venkat S dhavala",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Leopard_.jpg/1920px-Leopard_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Leopard_.jpg",
-   "author": "Abbas basil",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  }
- ],
- "bannerghatta-butterfly-park": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Angry_Bear.JPG/1920px-Angry_Bear.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Angry_Bear.JPG",
@@ -3400,42 +1988,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "year": 2018,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Indian_Air_Force_Chooper_%282505994870%29.jpg/1920px-Indian_Air_Force_Chooper_%282505994870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Indian_Air_Force_Chooper_(2505994870).jpg",
-   "author": "Swaminathan from Singapore, Singapore",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Native_Girls%27_School_and_Preaching-Room%2C_Alasoor%2C_Bangalore_%28p.184%2C_December_1865%2C_XXII%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Native_Girls%27_School_and_Preaching-Room,_Alasoor,_Bangalore_(p.184,_December_1865,_XXII).jpg",
-   "author": "Wesleyan Juvenile Offering 1865",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/A_Street_Scene_in_India%2C_Outside_the_Wesleyan_Girls_School%2C_Bangalore_%28January_1869%2C_p.7%2C_New_III%29_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Street_Scene_in_India,_Outside_the_Wesleyan_Girls_School,_Bangalore_(January_1869,_p.7,_New_III)_-_Copy.jpg",
-   "author": "Wesleyan Missionary Society",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gurudwara_in_Bangalore..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Gurudwara_in_Bangalore..jpg",
-   "author": "Nvvchar",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
   }
  ],
  "sankey-tank": [
@@ -3465,54 +2017,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2019,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sunset_of_Bangalore.jpg/1920px-Sunset_of_Bangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sunset_of_Bangalore.jpg",
-   "author": "Naphisharity Syiem",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Duck_at_sunset.jpg/1920px-Duck_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Duck_at_sunset.jpg",
-   "author": "Advay m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
   }
  ],
  "hebbal-lake": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hebbal_Road%2C_Bangalore_%282024%29_01.jpg/1920px-Hebbal_Road%2C_Bangalore_%282024%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hebbal_Road,_Bangalore_(2024)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Hebbal_Road%2C_Bangalore_%282024%29_02.jpg/1920px-Hebbal_Road%2C_Bangalore_%282024%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hebbal_Road,_Bangalore_(2024)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/3D_Scanning_of_the_Bhoopasandra_750CE_Durga_Idol_With_Inscription.jpg/1920px-3D_Scanning_of_the_Bhoopasandra_750CE_Durga_Idol_With_Inscription.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:3D_Scanning_of_the_Bhoopasandra_750CE_Durga_Idol_With_Inscription.jpg",
-   "author": "Mythic Society Inscriptions 3D Scanning Project",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hebbal_lake_water.jpg/1920px-Hebbal_lake_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Hebbal_lake_water.jpg",
@@ -3520,15 +2027,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Hebbal-Railway-Station.jpg/1920px-Hebbal-Railway-Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hebbal-Railway-Station.jpg",
-   "author": "Rsrikanth05",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
    "from": "Wikimedia Commons"
   }
  ],
@@ -3653,83 +2151,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Amsacta_albistriga_-_sam-rajnikant_-_463717658.jpeg/1920px-Amsacta_albistriga_-_sam-rajnikant_-_463717658.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Amsacta_albistriga_-_sam-rajnikant_-_463717658.jpeg",
-   "author": "sam-rajnikant",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "puttenahalli-lake-jp-nagar": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Puttenahalli-Underpass-ORR-JPNagar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Puttenahalli-Underpass-ORR-JPNagar.jpg",
-   "author": "Rsrikanth05",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_01.png",
-   "author": "Shashikumara Naik K C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_02.png",
-   "author": "Shashikumara Naik K C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Digital_Image_of_the_Nalluru_1406CE_ChikkaAnkiyanayaka%CA%BCs_Deepamale_Kambha_Inscription_03.png",
-   "author": "Shashikumara Naik K C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
  "hesaraghatta-lake": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rock_textures_Hessarghatta_%2860541%29.jpg/1920px-Rock_textures_Hessarghatta_%2860541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rock_textures_Hessarghatta_(60541).jpg",
-   "author": "Shyamal",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rock_textures_Hessarghatta_%2846638%29.jpg/1920px-Rock_textures_Hessarghatta_%2846638%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rock_textures_Hessarghatta_(46638).jpg",
-   "author": "Shyamal",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rock_textures_Hessarghatta_%2834444%29.jpg/1920px-Rock_textures_Hessarghatta_%2834444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Rock_textures_Hessarghatta_(34444).jpg",
-   "author": "Shyamal",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Black_winged_Stilt_at_Hesaraghatta.jpg/1920px-Black_winged_Stilt_at_Hesaraghatta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Black_winged_Stilt_at_Hesaraghatta.jpg",
@@ -3737,15 +2161,6 @@ window.PHOTOS = {
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hesarghatta_Lake_Pump_House.jpg/1920px-Hesarghatta_Lake_Pump_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hesarghatta_Lake_Pump_House.jpg",
-   "author": "Gutam2000",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
    "from": "Wikimedia Commons"
   }
  ],
@@ -3786,24 +2201,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Aerial_view_near_BSK_6th_stage_%282025%29_14.jpg/1920px-Aerial_view_near_BSK_6th_stage_%282025%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_near_BSK_6th_stage_(2025)_14.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aerial_view_near_BSK_6th_stage_%282025%29_13.jpg/1920px-Aerial_view_near_BSK_6th_stage_%282025%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_near_BSK_6th_stage_(2025)_13.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
    "from": "Wikimedia Commons"
   },
   {
@@ -3881,33 +2278,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Freedom_Park%2C_Bengaluru_%282024%29_67.jpg/1920px-Freedom_Park%2C_Bengaluru_%282024%29_67.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_67.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Freedom_Park%2C_Bengaluru_%282024%29_66.jpg/1920px-Freedom_Park%2C_Bengaluru_%282024%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_66.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Freedom_Park%2C_Bengaluru_%282024%29_64.jpg/1920px-Freedom_Park%2C_Bengaluru_%282024%29_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park,_Bengaluru_(2024)_64.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
   }
  ],
  "bidar-fort": [
@@ -3928,45 +2298,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/11th_12th_century_Iswara_temple%2C_Kamaleshwara_Kalleswara_Kamlishvara%2C_Jalasangvi_Karnataka_India_-_28.jpg/1920px-11th_12th_century_Iswara_temple%2C_Kamaleshwara_Kalleswara_Kamlishvara%2C_Jalasangvi_Karnataka_India_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Iswara_temple,_Kamaleshwara_Kalleswara_Kamlishvara,_Jalasangvi_Karnataka_India_-_28.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bkit_College_Bhalki.jpg/1920px-Bkit_College_Bhalki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bkit_College_Bhalki.jpg",
-   "author": "Global worksss",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bhalki_Old_Town_Area.jpg/1920px-Bhalki_Old_Town_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bhalki_Old_Town_Area.jpg",
-   "author": "Global worksss",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "mahmud-gawan-madrasa": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Complete_view_of_Mahumad_Gawan.JPG/1920px-Complete_view_of_Mahumad_Gawan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Complete_view_of_Mahumad_Gawan.JPG",
-   "author": "Prasannasindol",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mahmud_Gawan_Madrasa_58.jpg/1920px-Mahmud_Gawan_Madrasa_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Mahmud_Gawan_Madrasa_58.jpg",
@@ -3986,34 +2320,16 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mahmud_Gawan_Madrasa_55.jpg/1920px-Mahmud_Gawan_Madrasa_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mahmud_Gawan_Madrasa_55.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Mahmud_Gawan_Madrasa_54.jpg/1920px-Mahmud_Gawan_Madrasa_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mahmud_Gawan_Madrasa_54.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Complete_view_of_Mahumad_Gawan.JPG/1920px-Complete_view_of_Mahumad_Gawan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Complete_view_of_Mahumad_Gawan.JPG",
+   "author": "Prasannasindol",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
    "from": "Wikimedia Commons"
   }
  ],
  "guru-nanak-jhira-sahib": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gurdwara_Nanak_Jhira_Sahib.jpg/1920px-Gurdwara_Nanak_Jhira_Sahib.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Nanak_Jhira_Sahib.jpg",
-   "author": "Santosh3397",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Guru_Nanak_Jhira_Sahib-Bidar-Karanataka-PhotoOne.jpg/1920px-Guru_Nanak_Jhira_Sahib-Bidar-Karanataka-PhotoOne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Guru_Nanak_Jhira_Sahib-Bidar-Karanataka-PhotoOne.jpg",
@@ -4021,15 +2337,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gurdwara_Nanak_Jhira_Sahib%2C_Bidar.jpg/1920px-Gurdwara_Nanak_Jhira_Sahib%2C_Bidar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Nanak_Jhira_Sahib,_Bidar.jpg",
-   "author": "Dev Raj V C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   },
   {
@@ -4042,32 +2349,30 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gurdwara_Nanak_Jhira_Sahib.jpg/1920px-Gurdwara_Nanak_Jhira_Sahib.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Nanak_Jhira_Sahib.jpg",
+   "author": "Santosh3397",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2013,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gurdwara_Nanak_Jhira_Sahib%2C_Bidar.jpg/1920px-Gurdwara_Nanak_Jhira_Sahib%2C_Bidar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gurdwara_Nanak_Jhira_Sahib,_Bidar.jpg",
+   "author": "Dev Raj V C",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2018,
+   "from": "Wikimedia Commons"
+  },
+  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Inside_Nanak_Jhira_Sahib%2C_Bidar.jpg/1920px-Inside_Nanak_Jhira_Sahib%2C_Bidar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Inside_Nanak_Jhira_Sahib,_Bidar.jpg",
    "author": "Hari Singh",
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "year": 2011,
-   "from": "Wikimedia Commons"
-  }
- ],
- "narasimha-jharni-cave-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bahamani_Tombs_21.jpg/1920px-Bahamani_Tombs_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bahamani_Tombs_21.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bahamani_Tombs_41.jpg/1920px-Bahamani_Tombs_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bahamani_Tombs_41.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
    "from": "Wikimedia Commons"
   }
  ],
@@ -4127,42 +2432,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2019,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Silver_Tray002.jpg/1920px-Silver_Tray002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Silver_Tray002.jpg",
-   "author": "Adbh266",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1052_07.jpg/1920px-Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1052_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1052_07.jpg",
-   "author": "Sumita Roy Dutta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bidri_work_DSCN1052_06.jpg/1920px-Bidri_work_DSCN1052_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidri_work_DSCN1052_06.jpg",
-   "author": "Sumita Roy Dutta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1337.jpg/1920px-Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidri_work_originated_in_the_town_of_Bidar_in_Karnataka_in_the_14th_century_DSCN1337.jpg",
-   "author": "Sumita Roy Dutta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
   }
  ],
  "basavakalyan-anubhava-mantapa": [
@@ -4185,83 +2454,9 @@ window.PHOTOS = {
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2014,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/KOP_-_BIDR_Exp._%2831761302358%29.jpg/1920px-KOP_-_BIDR_Exp._%2831761302358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KOP_-_BIDR_Exp._(31761302358).jpg",
-   "author": "Belur Ashok from Secunderabad, India",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/YPR_-_LUR_Exp._%2845463080771%29.jpg/1920px-YPR_-_LUR_Exp._%2845463080771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:YPR_-_LUR_Exp._(45463080771).jpg",
-   "author": "Belur Ashok from Secunderabad, India",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  }
- ],
- "bidar-karez-system": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gumbaz_Darwaza_of_the_Bidar_fort.jpg/1920px-Gumbaz_Darwaza_of_the_Bidar_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gumbaz_Darwaza_of_the_Bidar_fort.jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Dulhan_Darwaza_in_Bidar_01.jpg/1920px-Dulhan_Darwaza_in_Bidar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dulhan_Darwaza_in_Bidar_01.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dulhan_Darwaza_in_Bidar_03.jpg/1920px-Dulhan_Darwaza_in_Bidar_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dulhan_Darwaza_in_Bidar_03.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Dulhan_Darwaza_in_Bidar_02.jpg/1920px-Dulhan_Darwaza_in_Bidar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dulhan_Darwaza_in_Bidar_02.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Shah_Gunj_Darwaza_in_Bidar_25.jpg/1920px-Shah_Gunj_Darwaza_in_Bidar_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shah_Gunj_Darwaza_in_Bidar_25.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "solah-khamba-mosque-bidar": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg/1920px-Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Solah_Khamba_Mosque_of_Bidar_fort.jpg/1920px-Solah_Khamba_Mosque_of_Bidar_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Solah_Khamba_Mosque_of_Bidar_fort.jpg",
@@ -4272,30 +2467,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Bidar_Fort_Museum.jpg/1920px-Bidar_Fort_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidar_Fort_Museum.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg/1920px-Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bidar_fort_complex_from_Solah_Khambha_Masjid.jpg",
    "author": "iMahesh",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bidar_Fort_27.jpg/1920px-Bidar_Fort_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidar_Fort_27.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Bidar_Fort_18.jpg/1920px-Bidar_Fort_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bidar_Fort_18.jpg",
-   "author": "Tarunsamanta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
    "from": "Wikimedia Commons"
   }
  ],
@@ -4402,54 +2579,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%289%29.jpg/1920px-Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_(9).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%288%29.jpg/1920px-Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_(8).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%2879%29.jpg/1920px-Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_%2879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Himada_Gopalswamy_Temple_and_surroundings_on_a_busy_day_(79).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
  "male-mahadeshwara-hills": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/JSS_Guest_House%2C_Male_Mahadeshwara_Hills_%2849989456457%29.jpg/1920px-JSS_Guest_House%2C_Male_Mahadeshwara_Hills_%2849989456457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:JSS_Guest_House,_Male_Mahadeshwara_Hills_(49989456457).jpg",
-   "author": "Lodo from Moscow, Russia",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cattle_in_MM_Hills_tiger_reserve.jpg/1920px-Cattle_in_MM_Hills_tiger_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_MM_Hills_tiger_reserve.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Male_Mahadeshwara_Hills%2C_Karnataka%2C_India.jpg/1920px-Male_Mahadeshwara_Hills%2C_Karnataka%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Male_Mahadeshwara_Hills,_Karnataka,_India.jpg",
@@ -4457,24 +2589,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/M_M_Hills.JPG/1920px-M_M_Hills.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:M_M_Hills.JPG",
-   "author": "Vedamurthy J",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/A_view_of_M_M_Hills_Wildlife_Sanctuary.jpg/1920px-A_view_of_M_M_Hills_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_M_M_Hills_Wildlife_Sanctuary.jpg",
-   "author": "AparnaVK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
    "from": "Wikimedia Commons"
   }
  ],
@@ -4520,15 +2634,6 @@ window.PHOTOS = {
   {
    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/First_Mahamastakabhisheka_of_Kanakagiri_Bahubali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:First_Mahamastakabhisheka_of_Kanakagiri_Bahubali.jpg",
-   "author": "Hnvijay",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Jalabhisheka_Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Jalabhisheka_Kalasa.jpg",
    "author": "Hnvijay",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4592,15 +2697,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2017,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Temple_animal_behaviour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Temple_animal_behaviour.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "cauvery-wildlife-sanctuary-hanur-side": [
@@ -4658,15 +2754,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Adani_solar_farms_BR_Hills_foothills_at_Kollegal_.jpeg/1920px-Adani_solar_farms_BR_Hills_foothills_at_Kollegal_.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Adani_solar_farms_BR_Hills_foothills_at_Kollegal_.jpeg",
-   "author": "Prashanthns",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   },
   {
@@ -4784,6 +2871,35 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
+ "mullayanagiri": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Peaks_of_Mullayanagiri.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=87422713",
+   "author": "Nagmys12",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/View_of_Mullayanagiri_and_Bababudangiri%2C_Chikkamagaluru.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=49753338",
+   "author": "Ashwin Geet Dsa",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Chikkamagaluru_as_seen_from_Mullayanagiri_-_panoramio.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=58681515",
+   "author": "Likhith N.P",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
  "baba-budangiri-datta-peeta": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Baba_Budangiri_%28Galikere%29.jpg/1920px-Baba_Budangiri_%28Galikere%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4819,15 +2935,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aerial_View_Farm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_Farm.JPG",
-   "author": "S N Barid",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2013,
    "from": "Wikimedia Commons"
   }
  ],
@@ -4866,15 +2973,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kemmanagundi_Hill_Station_-_panoramio.jpg/1920px-Kemmanagundi_Hill_Station_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kemmanagundi_Hill_Station_-_panoramio.jpg",
-   "author": "Likhith N.P",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2014,
    "from": "Wikimedia Commons"
   }
  ],
@@ -4974,48 +3072,12 @@ window.PHOTOS = {
  ],
  "kalasa-kalaseshwara-temple": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Kalasa_Kannedi.jpg/1920px-Kalasa_Kannedi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalasa_Kannedi.jpg",
-   "author": "ChiK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bhadra_at_Vasishta_Theertha.jpg/1920px-Bhadra_at_Vasishta_Theertha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bhadra_at_Vasishta_Theertha.jpg",
-   "author": "Vageeshaar",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kalaseshwara_Temple%2C_Kalasa.jpg/1920px-Kalaseshwara_Temple%2C_Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Kalaseshwara_Temple,_Kalasa.jpg",
    "author": "Vikramkkl",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Maidadi%2C_Kalasa.jpg/1920px-Maidadi%2C_Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maidadi,_Kalasa.jpg",
-   "author": "Vikramkkl",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/A_Small_Stream_in_Kalasa%2C_Near_Horanadu_%2822099971756%29.jpg/1920px-A_Small_Stream_in_Kalasa%2C_Near_Horanadu_%2822099971756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Small_Stream_in_Kalasa,_Near_Horanadu_(22099971756).jpg",
-   "author": "Hari K Patibanda",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2015,
    "from": "Wikimedia Commons"
   }
  ],
@@ -5036,15 +3098,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Veeranarayana_temple.jpg/1920px-Veeranarayana_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Veeranarayana_temple.jpg",
-   "author": "Basavaraj M",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
    "from": "Wikimedia Commons"
   },
   {
@@ -5115,15 +3168,6 @@ window.PHOTOS = {
  ],
  "coffee-museum-chikkamagaluru": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Peak_pole_Narasimha_Parvatha_Kigga.jpg/1920px-Peak_pole_Narasimha_Parvatha_Kigga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Peak_pole_Narasimha_Parvatha_Kigga.jpg",
-   "author": "NithishKWiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nirvana_Swamy_inside_cave%2C_Turuvanahalli%2C_Kadur_Taluk%2C_Chikkamagaluru_Dist.jpg/1920px-Nirvana_Swamy_inside_cave%2C_Turuvanahalli%2C_Kadur_Taluk%2C_Chikkamagaluru_Dist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Nirvana_Swamy_inside_cave,_Turuvanahalli,_Kadur_Taluk,_Chikkamagaluru_Dist.jpg",
    "author": "Prof. Ganesh K Davanagere",
@@ -5133,29 +3177,11 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Charmadi_ghat_2.jpg/1920px-Charmadi_ghat_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Charmadi_ghat_2.jpg",
-   "author": "Jyoti Hadapad03",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG/1920px-Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Amrutesvara_temple_at_Amruthapura_in_Chikkamagaluru_district.JPG",
    "author": "Dineshkannambadi",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hanumangundi_Falls.jpg/1920px-Hanumangundi_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hanumangundi_Falls.jpg",
-   "author": "Jesjose",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2014,
    "from": "Wikimedia Commons"
   }
@@ -5202,86 +3228,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Foggy_hill.jpg/1920px-Foggy_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Foggy_hill.jpg",
-   "author": "Mohammed Shirajuddin",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chikka_Magaluru%2C_Karnataka%2C_INDIA.jpg/1920px-Chikka_Magaluru%2C_Karnataka%2C_INDIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chikka_Magaluru,_Karnataka,_INDIA.jpg",
-   "author": "Kallinath patil",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Devaramane_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Devaramane_hills.jpg",
    "author": "Kgpramod2",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sleeping_Hills.jpg/1920px-Sleeping_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Hills.jpg",
-   "author": "Mohammed Shirajuddin",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "duggappan-katte-kalasa": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Kalasa_Kannedi.jpg/1920px-Kalasa_Kannedi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalasa_Kannedi.jpg",
-   "author": "ChiK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Maidadi%2C_Kalasa.jpg/1920px-Maidadi%2C_Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maidadi,_Kalasa.jpg",
-   "author": "Vikramkkl",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kalaseshwara_Temple%2C_Kalasa.jpg/1920px-Kalaseshwara_Temple%2C_Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalaseshwara_Temple,_Kalasa.jpg",
-   "author": "Vikramkkl",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/A_Small_Stream_in_Kalasa%2C_Near_Horanadu_%2822099971756%29.jpg/1920px-A_Small_Stream_in_Kalasa%2C_Near_Horanadu_%2822099971756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Small_Stream_in_Kalasa,_Near_Horanadu_(22099971756).jpg",
-   "author": "Hari K Patibanda",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kalasa.jpg/1920px-Kalasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalasa.jpg",
-   "author": "Swaropz",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
    "from": "Wikimedia Commons"
   }
  ],
@@ -5359,15 +3311,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chitradurga_Fort_4249.jpg/1920px-Chitradurga_Fort_4249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chitradurga_Fort_4249.jpg",
-   "author": "Basavaraj M",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
   }
  ],
  "chandravalli-caves": [
@@ -5389,26 +3332,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_100_Year_Old_Relatively_Unknown_Dam_%2838494050655%29.jpg/1920px-A_100_Year_Old_Relatively_Unknown_Dam_%2838494050655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_100_Year_Old_Relatively_Unknown_Dam_(38494050655).jpg",
-   "author": "Hari K Patibanda",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "maradihalli-pillow-lava": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sunsetathiryur.jpg/1920px-Sunsetathiryur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sunsetathiryur.jpg",
-   "author": "Shivashankar s",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -5501,15 +3424,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lalithodyana_Aquarium%2C_Dharmasthala_%282025%29_01.jpg/1920px-Lalithodyana_Aquarium%2C_Dharmasthala_%282025%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lalithodyana_Aquarium,_Dharmasthala_(2025)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Manjusha_Museum%2C_Dharmasthala_%282025%29_07.jpg/1920px-Manjusha_Museum%2C_Dharmasthala_%282025%29_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Manjusha_Museum,_Dharmasthala_(2025)_07.jpg",
    "author": "Gpkp",
@@ -5539,44 +3453,8 @@ window.PHOTOS = {
  ],
  "kukke-subramanya-temple": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bus_stand_in_Kukke_Subramanya_%282025%29_01.jpg/1920px-Bus_stand_in_Kukke_Subramanya_%282025%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bus_stand_in_Kukke_Subramanya_(2025)_01.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bus_stand_in_Kukke_Subramanya_%282025%29_02.jpg/1920px-Bus_stand_in_Kukke_Subramanya_%282025%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bus_stand_in_Kukke_Subramanya_(2025)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Naagodyana%2C_Kukke_Subramanya_Temple_%282025%29.jpg/1920px-Naagodyana%2C_Kukke_Subramanya_Temple_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Naagodyana,_Kukke_Subramanya_Temple_(2025).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Colorful_flowers_at_a_hotel_in_Kukke_%282025%29.jpg/1920px-Colorful_flowers_at_a_hotel_in_Kukke_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Colorful_flowers_at_a_hotel_in_Kukke_(2025).jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bottle_booth_recycle_bin_in_Kukke_%282025%29.jpg/1920px-Bottle_booth_recycle_bin_in_Kukke_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bottle_booth_recycle_bin_in_Kukke_(2025).jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -5597,33 +3475,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_28.jpg/1920px-Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_28.jpg",
-   "author": "Athulvis",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_26.jpg/1920px-Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_26.jpg",
-   "author": "Athulvis",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_24.jpg/1920px-Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_24.jpg",
-   "author": "Athulvis",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_19.jpg/1920px-Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Pilikula_Nisargadhama_-_Heritage_Village_or_Guthu_Mane_19.jpg",
    "author": "Athulvis",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -5714,15 +3565,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "year": 2011,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kalash_Abhishek_Ritual.jpg/1920px-Kalash_Abhishek_Ritual.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalash_Abhishek_Ritual.jpg",
-   "author": "आर्या जोशी",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "mangaladevi-temple": [
@@ -5747,24 +3589,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mangaladevi_Temple_Mangalore_7.jpg/1920px-Mangaladevi_Temple_Mangalore_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Mangaladevi_Temple_Mangalore_7.jpg",
-   "author": "Vinay bhat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mangaladevi_Temple_Mangalore_4.jpg/1920px-Mangaladevi_Temple_Mangalore_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mangaladevi_Temple_Mangalore_4.jpg",
-   "author": "Vinay bhat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mangaladevi_Temple_Mangalore_5.jpg/1920px-Mangaladevi_Temple_Mangalore_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mangaladevi_Temple_Mangalore_5.jpg",
    "author": "Vinay bhat",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -5942,33 +3766,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ullal_highrise_buildings.jpg/1920px-Ullal_highrise_buildings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ullal_highrise_buildings.jpg",
-   "author": "Nyk9z",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ullal_-_Thokottu_Road%2C_Mangalore.jpg/1920px-Ullal_-_Thokottu_Road%2C_Mangalore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ullal_-_Thokottu_Road,_Mangalore.jpg",
-   "author": "Nyk9z",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ullal_beach.jpg/1920px-Ullal_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ullal_beach.jpg",
-   "author": "Mohammed Nisar A",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "surathkal-beach": [
@@ -5998,24 +3795,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Surathkal_Post_Office%2CIndia.jpg/1920px-Surathkal_Post_Office%2CIndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Surathkal_Post_Office,India.jpg",
-   "author": "Rajaramraok",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Matsyagandha_Express_at_Surathkal_station.jpg/1920px-Matsyagandha_Express_at_Surathkal_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Matsyagandha_Express_at_Surathkal_station.jpg",
-   "author": "Lpp3535",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "kateel-durgaparameshwari-temple": [
@@ -6029,30 +3808,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%E0%B2%A8%E0%B2%BE%E0%B2%97%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%B0_%E0%B2%B8%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%BF%E0%B2%A7%E0%B2%BF_%2C_%E0%B2%95%E0%B2%9F%E0%B3%80%E0%B2%B2%E0%B3%81.jpg/1920px-%E0%B2%A8%E0%B2%BE%E0%B2%97%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%B0_%E0%B2%B8%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%BF%E0%B2%A7%E0%B2%BF_%2C_%E0%B2%95%E0%B2%9F%E0%B3%80%E0%B2%B2%E0%B3%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B2%A8%E0%B2%BE%E0%B2%97%E0%B2%A6%E0%B3%87%E0%B2%B5%E0%B2%B0_%E0%B2%B8%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%BF%E0%B2%A7%E0%B2%BF_,_%E0%B2%95%E0%B2%9F%E0%B3%80%E0%B2%B2%E0%B3%81.jpg",
-   "author": "Hariprasad Shetty10",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kateel_Durga_Parameshwari_0145.JPG/1920px-Kateel_Durga_Parameshwari_0145.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Kateel_Durga_Parameshwari_0145.JPG",
    "author": "Premnath Kudva",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "year": 2007,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Devara_Hulu.JPG/1920px-Devara_Hulu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Devara_Hulu.JPG",
-   "author": "Sathwik Shastry Shirankallu (Kateelkshetra)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
    "from": "Wikimedia Commons"
   }
  ],
@@ -6096,24 +3857,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kukke_Subramanya.jpg/1920px-Kukke_Subramanya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kukke_Subramanya.jpg",
-   "author": "karthick siva",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/On_the_Cliff.jpg/1920px-On_the_Cliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:On_the_Cliff.jpg",
-   "author": "Charananasam",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
   }
  ],
  "bandaje-falls": [
@@ -6140,33 +3883,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Karinjeshwara_Temple_Karinja_%2851%29_-_Bantwala.jpg/1920px-Karinjeshwara_Temple_Karinja_%2851%29_-_Bantwala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_Karinja_(51)_-_Bantwala.jpg",
-   "author": "ChiK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Karinjeshwara_Temple_Karinja_%2835%29_-_Bantwala.jpg/1920px-Karinjeshwara_Temple_Karinja_%2835%29_-_Bantwala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_Karinja_(35)_-_Bantwala.jpg",
-   "author": "ChiK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Karinjeshwara_Temple_Karinja_%2833%29_-_Bantwala.jpg/1920px-Karinjeshwara_Temple_Karinja_%2833%29_-_Bantwala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_Karinja_(33)_-_Bantwala.jpg",
-   "author": "ChiK",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Karinjeshwara_Temple_Karinja_%2830%29_-_Bantwala.jpg/1920px-Karinjeshwara_Temple_Karinja_%2830%29_-_Bantwala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Karinjeshwara_Temple_Karinja_(30)_-_Bantwala.jpg",
    "author": "ChiK",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -6288,53 +4004,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2021,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Saraswathidavanagere.JPG/1920px-Saraswathidavanagere.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Saraswathidavanagere.JPG",
-   "author": "Irrigator",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kundawada_Kere%28Lake%29_Davanagere.jpg/1920px-Kundawada_Kere%28Lake%29_Davanagere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kundawada_Kere(Lake)_Davanagere.jpg",
-   "author": "2ganesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "davanagere-benne-dose": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/HBPA_N_1107_Davanagere_Glass_House.jpg/1920px-HBPA_N_1107_Davanagere_Glass_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:HBPA_N_1107_Davanagere_Glass_House.jpg",
-   "author": "VasuVR",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Saraswathidavanagere.JPG/1920px-Saraswathidavanagere.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Saraswathidavanagere.JPG",
-   "author": "Irrigator",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kundawada_Kere%28Lake%29_Davanagere.jpg/1920px-Kundawada_Kere%28Lake%29_Davanagere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kundawada_Kere(Lake)_Davanagere.jpg",
-   "author": "2ganesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "channagiri-fort-bete-ranganatha": [
@@ -6374,53 +4043,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  }
- ],
- "unkal-lake": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chandramouleshware_Temple.JPG/1920px-Chandramouleshware_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chandramouleshware_Temple.JPG",
-   "author": "Chetuln",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Chandramouleshwar_Temple_Hubballi.jpg/1920px-Chandramouleshwar_Temple_Hubballi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chandramouleshwar_Temple_Hubballi.jpg",
-   "author": "Aargovi",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Chandramauleshwara_Temple.jpg/1920px-The_Chandramauleshwara_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Chandramauleshwara_Temple.jpg",
-   "author": "Hariprasad Shetty10",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Chandramouleshwar_Four-faced_Shiva_lingam%2C_from_top.jpg/1920px-Chandramouleshwar_Four-faced_Shiva_lingam%2C_from_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chandramouleshwar_Four-faced_Shiva_lingam,_from_top.jpg",
-   "author": "RashmiToppalad",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Monument_ID_N-KA-D255%2C_Chandramouleshwar_Temple%2C_Main_entrance_of_the_temple_from_outside.jpg/1920px-Monument_ID_N-KA-D255%2C_Chandramouleshwar_Temple%2C_Main_entrance_of_the_temple_from_outside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Monument_ID_N-KA-D255,_Chandramouleshwar_Temple,_Main_entrance_of_the_temple_from_outside.jpg",
-   "author": "RashmiToppalad",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -6489,33 +4111,6 @@ window.PHOTOS = {
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2021,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_29.jpg/1920px-11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_29.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_76.jpg/1920px-11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_76.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_24.jpg/1920px-11th_century_Amritesvara_temple%2C_Annigeri%2C_Karnataka_India_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Amritesvara_temple,_Annigeri,_Karnataka_India_-_24.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
   }
  ],
  "kundgol-shambhulinga-temple": [
@@ -6526,15 +4121,6 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wade_at_Kundagol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Wade_at_Kundagol.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2009,
    "from": "Wikimedia Commons"
   }
  ],
@@ -6564,24 +4150,6 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2005,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%A1_%E0%B2%AA%E0%B3%86%E0%B2%A1%E0%B3%8D.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%A1_%E0%B2%AA%E0%B3%86%E0%B2%A1%E0%B3%8D.JPG",
-   "author": "M.Raghu praveera",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rajasthanthali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Rajasthanthali.jpg",
-   "author": "Raveesh",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2009,
    "from": "Wikimedia Commons"
   }
  ],
@@ -6701,30 +4269,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/11th_century_Brahma_Jinalaya_temple%2C_Lakkundi%2C_Karnataka_India_-_11.jpg/1920px-11th_century_Brahma_Jinalaya_temple%2C_Lakkundi%2C_Karnataka_India_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Brahma_Jinalaya_temple,_Lakkundi,_Karnataka_India_-_11.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/11th_century_Trikuteshvara_temple%2C_Gadag%2C_Karnataka_India_-_70.jpg/1920px-11th_century_Trikuteshvara_temple%2C_Gadag%2C_Karnataka_India_-_70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_70.jpg",
    "author": "P. Madhusudan",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jain_temple_at_Lakkundi_built_in_the_Kalyani_Chalukya_style.jpg/1920px-Jain_temple_at_Lakkundi_built_in_the_Kalyani_Chalukya_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jain_temple_at_Lakkundi_built_in_the_Kalyani_Chalukya_style.jpg",
-   "author": "Dineshkannambadi at English Wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "year": 2007,
    "from": "Wikimedia Commons"
   },
   {
@@ -6734,53 +4284,6 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2008,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gadag-veeranarayana-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/11th_century_Brahma_Jinalaya_temple%2C_Lakkundi%2C_Karnataka_India_-_11.jpg/1920px-11th_century_Brahma_Jinalaya_temple%2C_Lakkundi%2C_Karnataka_India_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Brahma_Jinalaya_temple,_Lakkundi,_Karnataka_India_-_11.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Trikuteshwara_Temple_Gadag.jpg/1920px-Trikuteshwara_Temple_Gadag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Trikuteshwara_Temple_Gadag.jpg",
-   "author": "Lpp3535",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/11th_century_Trikuteshvara_temple%2C_Gadag%2C_Karnataka_India_-_70.jpg/1920px-11th_century_Trikuteshvara_temple%2C_Gadag%2C_Karnataka_India_-_70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Trikuteshvara_temple,_Gadag,_Karnataka_India_-_70.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/North_Karnataka_Landscape.jpg/1920px-North_Karnataka_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:North_Karnataka_Landscape.jpg",
-   "author": "Ginevrajocosa88",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Life_in_rural_Karnataka.jpg/1920px-Life_in_rural_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Life_in_rural_Karnataka.jpg",
-   "author": "Ginevrajocosa88",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
    "from": "Wikimedia Commons"
   }
  ],
@@ -6802,68 +4305,12 @@ window.PHOTOS = {
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2021,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_204.jpg/1920px-12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_204.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_206.jpg/1920px-12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_206.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_209.jpg/1920px-12th_century_Dodda_Basappa_temple%2C_Dambal%2C_Karnataka_India_-_209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Dodda_Basappa_temple,_Dambal,_Karnataka_India_-_209.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  }
- ],
- "magadi-bird-sanctuary": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bar-headed_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg/1920px-Bar-headed_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_-_St_James%27s_Park,_London_-_Nov_2006.jpg",
-   "author": "Diliff",
-   "license": "CC BY 2.5",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-   "year": 2006,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bar-Headed_Goose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Bar-Headed_Goose.jpg",
-   "author": "Subramanya C K",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
   }
  ],
  "lakshmeshwar-someshwara-temple": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Someshwara_temple_at_Lakshmeshwara.jpg/1920px-Someshwara_temple_at_Lakshmeshwara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Someshwara_temple_at_Lakshmeshwara.jpg",
-   "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lakshmeshwara_Old_Jain_temple_1.jpg/1920px-Lakshmeshwara_Old_Jain_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lakshmeshwara_Old_Jain_temple_1.jpg",
    "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
    "license": "Public domain",
    "licenseUrl": "",
@@ -6896,18 +4343,18 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2009,
    "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lakshmeshwara_Old_Jain_temple_1.jpg/1920px-Lakshmeshwara_Old_Jain_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lakshmeshwara_Old_Jain_temple_1.jpg",
+   "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "year": 2009,
+   "from": "Wikimedia Commons"
   }
  ],
  "gajendragad-fort-kalakaleshwara-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gajendragad_Kalkaleshwara_temple_3.jpg/1920px-Gajendragad_Kalkaleshwara_temple_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gajendragad_Kalkaleshwara_temple_3.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Gajendragad_Car_festival_Kalakaleshwara_01.jpg/1920px-Gajendragad_Car_festival_Kalakaleshwara_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Gajendragad_Car_festival_Kalakaleshwara_01.jpg",
@@ -6915,6 +4362,15 @@ window.PHOTOS = {
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2011,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gajendragad_Kalkaleshwara_temple_3.jpg/1920px-Gajendragad_Kalkaleshwara_temple_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gajendragad_Kalkaleshwara_temple_3.jpg",
+   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "year": 2008,
    "from": "Wikimedia Commons"
   },
   {
@@ -6983,17 +4439,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "ron-historic-temples": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sudi_twin_tower_shiva_temple_1.jpg/1920px-Sudi_twin_tower_shiva_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sudi_twin_tower_shiva_temple_1.jpg",
-   "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  }
- ],
  "harti-basaveshwara-temple": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Harti_View.jpg/1920px-Harti_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7007,8 +4452,8 @@ window.PHOTOS = {
  ],
  "sudi-jodu-kalasa-temples": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sudi_twin_tower_shiva_temple_1.jpg/1920px-Sudi_twin_tower_shiva_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sudi_twin_tower_shiva_temple_1.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sudi_Mallikarjuna_temple_1.jpg/1920px-Sudi_Mallikarjuna_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sudi_Mallikarjuna_temple_1.jpg",
    "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
    "license": "Public domain",
    "licenseUrl": "",
@@ -7016,8 +4461,8 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sudi_Mallikarjuna_temple_1.jpg/1920px-Sudi_Mallikarjuna_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sudi_Mallikarjuna_temple_1.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sudi_twin_tower_shiva_temple_1.jpg/1920px-Sudi_twin_tower_shiva_temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sudi_twin_tower_shiva_temple_1.jpg",
    "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
    "license": "Public domain",
    "licenseUrl": "",
@@ -7088,15 +4533,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Chennakeshava_temple%2C_Belur_bhvrvb2k23_%28965%29.jpg/1920px-Chennakeshava_temple%2C_Belur_bhvrvb2k23_%28965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chennakeshava_temple,_Belur_bhvrvb2k23_(965).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "halebidu-hoysaleswara-temple": [
@@ -7121,24 +4557,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%28995%29.jpg/1920px-Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%28995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple,_Halebidu_bhvrvb2k23_(995).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%28969%29.jpg/1920px-Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%28969%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple,_Halebidu_bhvrvb2k23_(969).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%287%29.jpg/1920px-Hoysaleswara_Temple%2C_Halebidu_bhvrvb2k23_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple,_Halebidu_bhvrvb2k23_(7).jpg",
    "author": "Vinayaraj",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -7182,15 +4600,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Shravanabelagola_-_hamvrvb102k22_%2883%29.jpg/1920px-Shravanabelagola_-_hamvrvb102k22_%2883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shravanabelagola_-_hamvrvb102k22_(83).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "hasanamba-temple": [
@@ -7206,24 +4615,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_33.jpg/1920px-Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Sri_Hassanaamba_Devi_Jatra_Mahotsav,_Hassan,_Karnataka_(2026)_33.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_24.jpg/1920px-Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Hassanaamba_Devi_Jatra_Mahotsav,_Hassan,_Karnataka_(2026)_24.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_05.jpg/1920px-Sri_Hassanaamba_Devi_Jatra_Mahotsav%2C_Hassan%2C_Karnataka_%282026%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Hassanaamba_Devi_Jatra_Mahotsav,_Hassan,_Karnataka_(2026)_05.jpg",
    "author": "Gpkp",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -7251,15 +4642,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Doddagaddavalli_Lakshmi_temple_%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Doddagaddavalli_Lakshmi_temple_,_Karnataka.jpg",
-   "author": "SpeakingArch",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Lakshmi_Devi_Temple%2C_Doddagaddavalli_%2850359935612%29.jpg/1920px-Lakshmi_Devi_Temple%2C_Doddagaddavalli_%2850359935612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Lakshmi_Devi_Temple,_Doddagaddavalli_(50359935612).jpg",
    "author": "Lodo from Moscow, Russia",
@@ -7278,12 +4660,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Lakshmi_Devi_Temple%2C_Doddagaddavalli_%2850359071288%29.jpg/1920px-Lakshmi_Devi_Temple%2C_Doddagaddavalli_%2850359071288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lakshmi_Devi_Temple,_Doddagaddavalli_(50359071288).jpg",
-   "author": "Lodo from Moscow, Russia",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Doddagaddavalli_Lakshmi_temple_%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Doddagaddavalli_Lakshmi_temple_,_Karnataka.jpg",
+   "author": "SpeakingArch",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2026,
    "from": "Wikimedia Commons"
   }
  ],
@@ -7300,33 +4682,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Manjarabad_Fort_bhvrvb2k23_%2896%29.jpg/1920px-Manjarabad_Fort_bhvrvb2k23_%2896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(96).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Manjarabad_Fort_bhvrvb2k23_%2895%29.jpg/1920px-Manjarabad_Fort_bhvrvb2k23_%2895%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(95).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Manjarabad_Fort_bhvrvb2k23_%2894%29.jpg/1920px-Manjarabad_Fort_bhvrvb2k23_%2894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(94).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Manjarabad_Fort_bhvrvb2k23_%2892%29.jpg/1920px-Manjarabad_Fort_bhvrvb2k23_%2892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(92).jpg",
    "author": "Vinayaraj",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -7372,36 +4727,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Shettihalli_12.jpg/1920px-Shettihalli_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shettihalli_12.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Shettihalli_11.jpg/1920px-Shettihalli_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shettihalli_11.jpg",
-   "author": "Shyamal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "gorur-hemavathi-dam": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gorur.Honnagowdanahalli_-1.jpg/1920px-Gorur.Honnagowdanahalli_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gorur.Honnagowdanahalli_-1.jpg",
-   "author": "Prof tpms",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Hemavati_dam_gorur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Hemavati_dam_gorur.jpg",
@@ -7410,30 +4738,21 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2007,
    "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gorur.Honnagowdanahalli_-1.jpg/1920px-Gorur.Honnagowdanahalli_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gorur.Honnagowdanahalli_-1.jpg",
+   "author": "Prof tpms",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2017,
+   "from": "Wikimedia Commons"
   }
  ],
  "mosale-nageshvara-chennakeshava-temple": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Nageshvara_%28near%29_and_Chennakeshava_%28far%29_temples_at_Mosale.JPG/1920px-Nageshvara_%28near%29_and_Chennakeshava_%28far%29_temples_at_Mosale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Nageshvara_(near)_and_Chennakeshava_(far)_temples_at_Mosale.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg/1920px-Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg",
-   "author": "Bikashrd",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/A_shrine_inside_the_mantapa_%28hall%29_in_the_Chennakeshava_temple_at_Mosale.JPG/1920px-A_shrine_inside_the_mantapa_%28hall%29_in_the_Chennakeshava_temple_at_Mosale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_shrine_inside_the_mantapa_(hall)_in_the_Chennakeshava_temple_at_Mosale.JPG",
    "author": "Dineshkannambadi",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -7452,6 +4771,24 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ornate_bay_ceiling_in_mantapa_%28hall%29_of_Nageshvara_temple_at_Mosale.JPG/1920px-Ornate_bay_ceiling_in_mantapa_%28hall%29_of_Nageshvara_temple_at_Mosale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Ornate_bay_ceiling_in_mantapa_(hall)_of_Nageshvara_temple_at_Mosale.JPG",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg/1920px-Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Twin_Temples_Nageshswara_%26_Chenna_Kesava_Temple_-_Mosale.jpg",
+   "author": "Bikashrd",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2016,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/A_shrine_inside_the_mantapa_%28hall%29_in_the_Chennakeshava_temple_at_Mosale.JPG/1920px-A_shrine_inside_the_mantapa_%28hall%29_in_the_Chennakeshava_temple_at_Mosale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_shrine_inside_the_mantapa_(hall)_in_the_Chennakeshava_temple_at_Mosale.JPG",
    "author": "Dineshkannambadi",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -7629,27 +4966,9 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2010,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Natur_-_panoramio.jpg/1920px-Natur_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Natur_-_panoramio.jpg",
-   "author": "Alex Ang",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2003,
-   "from": "Wikimedia Commons"
   }
  ],
  "galaganatha-galageshwara-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Galaganatha_group_of_monuments.jpg/1920px-Galaganatha_group_of_monuments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Galaganatha_group_of_monuments.jpg",
-   "author": "Manjunath Doddamani Gajendragad",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Galageshwara_temple_Galaganatha_1.jpg/1920px-Galageshwara_temple_Galaganatha_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Galageshwara_temple_Galaganatha_1.jpg",
@@ -7666,6 +4985,15 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2008,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Galaganatha_group_of_monuments.jpg/1920px-Galaganatha_group_of_monuments.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Galaganatha_group_of_monuments.jpg",
+   "author": "Manjunath Doddamani Gajendragad",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "year": 2012,
    "from": "Wikimedia Commons"
   },
   {
@@ -7736,39 +5064,12 @@ window.PHOTOS = {
  ],
  "haveri-siddheshwara-temple": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Government_Engineering_College%2C_Devagiri%2C_Haveri.jpg/1920px-Government_Engineering_College%2C_Devagiri%2C_Haveri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Government_Engineering_College,_Devagiri,_Haveri.jpg",
-   "author": "AppuSunkad",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Siddhesvara_Temple_Haveri.JPG/1920px-Siddhesvara_Temple_Haveri.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Siddhesvara_Temple_Haveri.JPG",
    "author": "Dineshkannambadi at English Wikipedia Later version(s) were uploaded by Redtigerxyz at en.wikipedia. (Original text: en:",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "year": 2007,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Kanakadasa_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kanakadasa_Palace.jpg",
-   "author": "Unknown authorUnknown author",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/ISS050-E-41538_-_View_of_Earth.jpg/1920px-ISS050-E-41538_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:ISS050-E-41538_-_View_of_Earth.jpg",
-   "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2017,
    "from": "Wikimedia Commons"
   }
  ],
@@ -7791,120 +5092,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2014,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gulbarga-fort": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sun_set_view.jpg/1920px-Sun_set_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sun_set_view.jpg",
-   "author": "Jyoti Hadapad03",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/11th_12th_century_Suryanarayana_Temple%2C_Kalgi%2C_Karnataka_India_-_4.jpg/1920px-11th_12th_century_Suryanarayana_Temple%2C_Kalgi%2C_Karnataka_India_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_12th_century_Suryanarayana_Temple,_Kalgi,_Karnataka_India_-_4.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/11th_century_Panchalingeshwara_temples_group%2C_Kalyani_Chalukya%2C_Sedam_Karnataka_India_-_78.jpg/1920px-11th_century_Panchalingeshwara_temples_group%2C_Kalyani_Chalukya%2C_Sedam_Karnataka_India_-_78.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:11th_century_Panchalingeshwara_temples_group,_Kalyani_Chalukya,_Sedam_Karnataka_India_-_78.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site%2C_Karnataka_India_-_65.jpg/1920px-3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site%2C_Karnataka_India_-_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:3rd_century_BCE_to_7th_century_CE_Sannathi_Sannati_Sonti_ancient_city_archaeological_site,_Karnataka_India_-_65.jpg",
-   "author": "Ms Sarah Welch",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/MOSQUE_IN_GULBARGA_CITY_IN_KARNATAKA..jpg/1920px-MOSQUE_IN_GULBARGA_CITY_IN_KARNATAKA..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:MOSQUE_IN_GULBARGA_CITY_IN_KARNATAKA..jpg",
-   "author": "Riyaz Ahmed Khan",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  }
- ],
- "jama-masjid-gulbarga": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/View_of_Gulbarga_Fort_from_Bala_Hisar.jpg/1920px-View_of_Gulbarga_Fort_from_Bala_Hisar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_of_Gulbarga_Fort_from_Bala_Hisar.jpg",
-   "author": "Rangan Datta Wiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/An_arched_atructure_inside_Gulabarga_Fort.jpg/1920px-An_arched_atructure_inside_Gulabarga_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:An_arched_atructure_inside_Gulabarga_Fort.jpg",
-   "author": "Rangan Datta Wiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bala_Hissar%2C_or_Ranamandal_in_Kalaburagi_Fort_05.jpg/1920px-Bala_Hissar%2C_or_Ranamandal_in_Kalaburagi_Fort_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bala_Hissar,_or_Ranamandal_in_Kalaburagi_Fort_05.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Information_board_Gulabarga_Fort.jpg/1920px-Information_board_Gulabarga_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Information_board_Gulabarga_Fort.jpg",
-   "author": "Rangan Datta Wiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Iron_canon_at_kalaburagi_fort.jpg/1920px-Iron_canon_at_kalaburagi_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Iron_canon_at_kalaburagi_fort.jpg",
-   "author": "Sujay sb",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  }
- ],
- "khwaja-bande-nawaz-dargah": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gulbarga-Dargah-maingate.JPG/1920px-Gulbarga-Dargah-maingate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gulbarga-Dargah-maingate.JPG",
-   "author": "Zaheer031",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Imammaturidi.jpg/1920px-Imammaturidi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Imammaturidi.jpg",
-   "author": "Original uploader was Oltantr (talk)",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
    "from": "Wikimedia Commons"
   }
  ],
@@ -7943,15 +5130,6 @@ window.PHOTOS = {
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%E0%AE%95%E0%AF%81%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%BE_%E0%AE%AA%E0%AF%8C%E0%AE%A4%E0%AF%8D%E0%AE%A4_%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%88.jpg/1920px-%E0%AE%95%E0%AF%81%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%BE_%E0%AE%AA%E0%AF%8C%E0%AE%A4%E0%AF%8D%E0%AE%A4_%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%AE%95%E0%AF%81%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%BE_%E0%AE%AA%E0%AF%8C%E0%AE%A4%E0%AF%8D%E0%AE%A4_%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%88.jpg",
-   "author": "Deepa arul",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
    "from": "Wikimedia Commons"
   }
  ],
@@ -7993,24 +5171,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Shri_Dutta_Nirguna_Mutt%2C_Ganagapura%2C_Kalaburagi%2C_Karnataka_%282024%29_10.jpg/1920px-Shri_Dutta_Nirguna_Mutt%2C_Ganagapura%2C_Kalaburagi%2C_Karnataka_%282024%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shri_Dutta_Nirguna_Mutt,_Ganagapura,_Kalaburagi,_Karnataka_(2024)_10.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Shri_Dutta_Nirguna_Mutt%2C_Ganagapura%2C_Kalaburagi%2C_Karnataka_%282024%29_29.jpg/1920px-Shri_Dutta_Nirguna_Mutt%2C_Ganagapura%2C_Kalaburagi%2C_Karnataka_%282024%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shri_Dutta_Nirguna_Mutt,_Ganagapura,_Kalaburagi,_Karnataka_(2024)_29.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
   }
  ],
  "chincholi-wildlife-sanctuary": [
@@ -8021,26 +5181,6 @@ window.PHOTOS = {
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  }
- ],
- "sedam-temples": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sedam_railway_station_entrance.jpg/1920px-Sedam_railway_station_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sedam_railway_station_entrance.jpg",
-   "author": "Sangappadyamani",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Sedam_railway_station.jpg/1920px-Sedam_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sedam_railway_station.jpg",
-   "author": "Sangappadyamani",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
    "from": "Wikimedia Commons"
   }
  ],
@@ -8071,24 +5211,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Abbey_falls_2.jpg/1920px-Abbey_falls_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Abbey_falls_2.jpg",
-   "author": "Shaangce",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Abbey_Falls_2022_4.jpg/1920px-Abbey_Falls_2022_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_2022_4.jpg",
-   "author": "Ajeeshkumar4u",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "rajas-seat-madikeri": [
@@ -8113,24 +5235,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Raja%27s_Seat_%28Madikeri%29_%288%29.jpg/1920px-Raja%27s_Seat_%28Madikeri%29_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Raja%27s_Seat_(Madikeri)_(8).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Raja%27s_Seat_%28Madikeri%29_%287%29.jpg/1920px-Raja%27s_Seat_%28Madikeri%29_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Raja%27s_Seat_(Madikeri)_(7).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Raja%27s_Seat_%28Madikeri%29_%286%29.jpg/1920px-Raja%27s_Seat_%28Madikeri%29_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Raja%27s_Seat_(Madikeri)_(6).jpg",
    "author": "Vinayaraj",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -8174,27 +5278,40 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
+  }
+ ],
+ "omkareshwara-temple-madikeri": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=152813897",
+   "author": "Craftofolio.media",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Raja_seat_7.jpg/1920px-Raja_seat_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Raja_seat_7.jpg",
-   "author": "Shaangce",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153218325",
+   "author": "Craftofolio.media",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
+ "talacauvery": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Talacauvery_AJT_Johnsingh.JPG",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=62714583",
+   "author": "A. J. T. Johnsingh, WWF-India and NCF",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "bhagamandala": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg/1920px-Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/TRIVENI_SANGAMA_CAUVERY_KANNIKE_SUJYOTHI.jpg/1920px-TRIVENI_SANGAMA_CAUVERY_KANNIKE_SUJYOTHI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:TRIVENI_SANGAMA_CAUVERY_KANNIKE_SUJYOTHI.jpg",
@@ -8202,6 +5319,15 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2015,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg/1920px-Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bhagamandala_Birdseye_View_Coorg_Feb24_A7C_09524.jpg",
+   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2024,
    "from": "Wikimedia Commons"
   },
   {
@@ -8241,33 +5367,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Dubare_elephant_camp_%284%29.jpg/1920px-Dubare_elephant_camp_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dubare_elephant_camp_(4).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dubare_elephant_camp_%283%29.jpg/1920px-Dubare_elephant_camp_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dubare_elephant_camp_(3).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Dubare_elephant_camp_%287%29.jpg/1920px-Dubare_elephant_camp_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Dubare_elephant_camp_(7).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
   }
  ],
  "nisargadhama-kushalnagar": [
@@ -8290,15 +5389,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kaveri_Nisargadhama_2022_%283%29.jpg/1920px-Kaveri_Nisargadhama_2022_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kaveri_Nisargadhama_2022_(3).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Nisargadhama_103.jpg/1920px-Nisargadhama_103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Nisargadhama_103.jpg",
    "author": "Shanmugamp7",
@@ -8314,35 +5404,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2018,
-   "from": "Wikimedia Commons"
-  }
- ],
- "iruppu-falls": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_from_Hanging_Bridge_Hunsur.jpg/1920px-View_from_Hanging_Bridge_Hunsur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_from_Hanging_Bridge_Hunsur.jpg",
-   "author": "Prof tpms",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B2%A3%E0%B2%A4%E0%B3%80%E0%B2%B0%E0%B3%8D%E0%B2%A5_%E0%B2%A8%E0%B2%A6%E0%B2%BF.jpg/1920px-%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B2%A3%E0%B2%A4%E0%B3%80%E0%B2%B0%E0%B3%8D%E0%B2%A5_%E0%B2%A8%E0%B2%A6%E0%B2%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B2%B2%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE%E0%B2%A3%E0%B2%A4%E0%B3%80%E0%B2%B0%E0%B3%8D%E0%B2%A5_%E0%B2%A8%E0%B2%A6%E0%B2%BF.jpg",
-   "author": "Harshavardhana.H.C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": null,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Narimalai_with_evergreen_forests_Cauvery_AJTJ.JPG/1920px-Narimalai_with_evergreen_forests_Cauvery_AJTJ.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Narimalai_with_evergreen_forests_Cauvery_AJTJ.JPG",
-   "author": "A. J. T. Johnsingh, WWF-India and NCF",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2007,
    "from": "Wikimedia Commons"
   }
  ],
@@ -8373,24 +5434,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tadiandamol_landscape_-_vrvkbgmtmk1024_%2897%29.jpg/1920px-Tadiandamol_landscape_-_vrvkbgmtmk1024_%2897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tadiandamol_landscape_-_vrvkbgmtmk1024_(97).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tadiandamol_landscape_-_vrvkbgmtmk1024_%2896%29.jpg/1920px-Tadiandamol_landscape_-_vrvkbgmtmk1024_%2896%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tadiandamol_landscape_-_vrvkbgmtmk1024_(96).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
   }
  ],
  "brahmagiri-wildlife-sanctuary": [
@@ -8411,91 +5454,17 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28997%29.jpg/1920px-Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28997%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_(997).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28996%29.jpg/1920px-Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28996%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_(996).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28995%29.jpg/1920px-Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_%28995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Thirunelli_to_Brahmagiri_Peak_trekking_-_40498kgb25_(995).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
- "kumara-parvatha-kodagu": [
+ "gaddige-rajas-tombs": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Golden_Temple%2C_Kodagu_pic_3.jpg/1920px-Golden_Temple%2C_Kodagu_pic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Golden_Temple,_Kodagu_pic_3.jpg",
-   "author": "Navi guy",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GADDIGE%27S_%28_Coorg_at_Madekeri_%29.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=72870032",
+   "author": "Wilsonraj1976",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tadiandamol_Valley%2C_Western_Ghats.jpg/1920px-Tadiandamol_Valley%2C_Western_Ghats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg",
-   "author": "Jyotirmoy",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Kodagu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kodagu.jpg",
-   "author": "Aneezone at ml.wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  }
- ],
- "nagarahole-national-park-kodagu": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Golden_Temple%2C_Kodagu_pic_3.jpg/1920px-Golden_Temple%2C_Kodagu_pic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Golden_Temple,_Kodagu_pic_3.jpg",
-   "author": "Navi guy",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tadiandamol_Valley%2C_Western_Ghats.jpg/1920px-Tadiandamol_Valley%2C_Western_Ghats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg",
-   "author": "Jyotirmoy",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Kodagu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kodagu.jpg",
-   "author": "Aneezone at ml.wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "chelavara-falls": [
@@ -8515,33 +5484,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Citrus_sinensis_2.jpg/1920px-Citrus_sinensis_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Citrus_sinensis_2.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Common_Cerulean_4.jpg/1920px-Common_Cerulean_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Common_Cerulean_4.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Common_Cerulean_3.jpg/1920px-Common_Cerulean_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Common_Cerulean_3.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
    "from": "Wikimedia Commons"
   }
  ],
@@ -8675,15 +5617,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2021,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nalknad_Palace_%28Kakkabe%29_-_Nalnad_Palace_%28108%29.jpg/1920px-Nalknad_Palace_%28Kakkabe%29_-_Nalnad_Palace_%28108%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Nalknad_Palace_(Kakkabe)_-_Nalnad_Palace_(108).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
   }
  ],
  "padi-igguthappa-temple": [
@@ -8702,15 +5635,6 @@ window.PHOTOS = {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Its_not_Day_time_%40Pushpagiri_Wildlife_Sanctuary.jpg/1920px-Its_not_Day_time_%40Pushpagiri_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Its_not_Day_time_@Pushpagiri_Wildlife_Sanctuary.jpg",
    "author": "Manamohana Holla K",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mandalpatti_Hills.jpg/1920px-Mandalpatti_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mandalpatti_Hills.jpg",
-   "author": "RN Satyanarayana rao",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
@@ -8752,24 +5676,6 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2006,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Trishula.jpg/1920px-Trishula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Trishula.jpg",
-   "author": "Skasturee",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Shiv_Linga.jpg/1920px-Shiv_Linga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shiv_Linga.jpg",
-   "author": "Skasturee",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   },
   {
@@ -8827,15 +5733,35 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2009,
    "from": "Wikimedia Commons"
+  }
+ ],
+ "kolaramma-temple-kolar": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/View_from_the_rear_of_the_Kolaramma_Temple_at_Kolar.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27811810",
+   "author": "Shailesh.patil",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/1_Antara_Gange_temple%2C_Kolar%2C_Karnataka.jpg/1920px-1_Antara_Gange_temple%2C_Kolar%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:1_Antara_Gange_temple,_Kolar,_Karnataka.jpg",
-   "author": "Sneha G Gupta",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Profile_of_the_Kolaramma_Temple_complex_at_Kolar.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=21299805",
+   "author": "Hariharan Arunachalam ( NIC )",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Close_up_view_of_open_entrance_mantapa_in_the_Kolaramma_Temple_at_Kolar.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=21299803",
+   "author": "Hariharan Arunachalam ( NIC )",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "someshwara-temple-kolar": [
@@ -8874,44 +5800,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2012,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Antharagange.JPG/1920px-Antharagange.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Antharagange.JPG",
-   "author": "Vedamurthy J",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  }
- ],
- "kolar-gold-fields-kgf": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Someshvara_temple_in_Kolar_%28rear_view%29.JPG/1920px-Someshvara_temple_in_Kolar_%28rear_view%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Someshvara_temple_in_Kolar_(rear_view).JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kolar_mine_waste_pano.jpg/1920px-Kolar_mine_waste_pano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kolar_mine_waste_pano.jpg",
-   "author": "Shyamal",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/View_of_open_entrance_mantapa_in_the_Kolarmma_Temple_at_Kolar.jpg/1920px-View_of_open_entrance_mantapa_in_the_Kolarmma_Temple_at_Kolar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_of_open_entrance_mantapa_in_the_Kolarmma_Temple_at_Kolar.jpg",
-   "author": "Hariharan Arunachalam ( NIC )",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
   }
  ],
  "avani-ramalingeshwara-temples": [
@@ -8927,15 +5815,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sri_Ramalingeshwara_temple_Avani_02.jpg/1920px-Sri_Ramalingeshwara_temple_Avani_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Sri_Ramalingeshwara_temple_Avani_02.jpg",
-   "author": "Darshanavenugopal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sri_Ramalingeshwara_temple_Avani_03.jpg/1920px-Sri_Ramalingeshwara_temple_Avani_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Ramalingeshwara_temple_Avani_03.jpg",
    "author": "Darshanavenugopal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -9008,100 +5887,26 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "budikote-fort-hyder-ali": [
+ "virupakshi-temple-mulbagal": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Old_history....jpg/1920px-Old_history....jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Old_history....jpg",
-   "author": "Shankar Rao G",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Thimmarayaswamy..._temples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Thimmarayaswamy..._temples.jpg",
-   "author": "Shankar Rao G",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/KAKV379-Virupakshi-Fort-Entrance-with_VirupakshaTemple_3D.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=141367216",
+   "author": "VasuVR",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
- "mulbagal-anjaneya-sripadaraja-mutt": [
+ "bethamangala-reservoir": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mulbagal_dargah.jpg/1920px-Mulbagal_dargah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mulbagal_dargah.jpg",
-   "author": "Hydersafdardargahofficial",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Someshvara_Temple_at_Mulbagal.JPG/1920px-Someshvara_Temple_at_Mulbagal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Someshvara_Temple_at_Mulbagal.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Photo_Baba_Hyder_Vali_Mulbagal_by_Ashfaq.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Photo_Baba_Hyder_Vali_Mulbagal_by_Ashfaq.JPG",
-   "author": "Unknown author",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "year": 2006,
-   "from": "Wikimedia Commons"
-  }
- ],
- "anjanadri-hill": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hanuman_Mandir_Darbar.jpg/1920px-Hanuman_Mandir_Darbar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hanuman_Mandir_Darbar.jpg",
-   "author": "Sntshkumar750",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bethamangala_Reservoir_backwaters%2C_Sri_Lakshmi_Venkateshwara_Swamy_Temple%2C_Bangaru_Tirupathi.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=105283628",
+   "author": "Vijethnbharadwaj",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hanumannagar-Hanuman_Temple-Gajendra-Gajur-art.png/1920px-Hanumannagar-Hanuman_Temple-Gajendra-Gajur-art.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hanumannagar-Hanuman_Temple-Gajendra-Gajur-art.png",
-   "author": "Gajendra Gajur",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hanuman_-_Hindu_deity.jpg/1920px-Hanuman_-_Hindu_deity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hanuman_-_Hindu_deity.jpg",
-   "author": "PVRMurty1944",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bade_Hanuman_ji.jpg/1920px-Bade_Hanuman_ji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bade_Hanuman_ji.jpg",
-   "author": "Vanshiikaa",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Wooden_processional_figure_of_Hanuman%2C_Vaishnava_Nambi_Temple%2C_Thirukkurungudi.jpg/1920px-Wooden_processional_figure_of_Hanuman%2C_Vaishnava_Nambi_Temple%2C_Thirukkurungudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wooden_processional_figure_of_Hanuman,_Vaishnava_Nambi_Temple,_Thirukkurungudi.jpg",
-   "author": "Niranjan Ramamurthy",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "anegundi-village-and-fort": [
@@ -9200,48 +6005,12 @@ window.PHOTOS = {
  ],
  "sanapur-lake": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%E0%B0%A4%E0%B1%81%E0%B0%82%E0%B0%97%E0%B0%AD%E0%B0%A6%E0%B1%8D%E0%B0%B0_%E0%B0%A8%E0%B0%A6%E0%B0%BF.jpg/1920px-%E0%B0%A4%E0%B1%81%E0%B0%82%E0%B0%97%E0%B0%AD%E0%B0%A6%E0%B1%8D%E0%B0%B0_%E0%B0%A8%E0%B0%A6%E0%B0%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%A4%E0%B1%81%E0%B0%82%E0%B0%97%E0%B0%AD%E0%B0%A6%E0%B1%8D%E0%B0%B0_%E0%B0%A8%E0%B0%A6%E0%B0%BF.jpg",
-   "author": "Jaganeddala",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Anegundi_-_Rice_Farmers_-_1.jpg/1920px-Anegundi_-_Rice_Farmers_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Rice_Farmers_-_1.jpg",
-   "author": "Ingo Mehling",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Anegundi_-_Rice_Farmers_-_2.jpg/1920px-Anegundi_-_Rice_Farmers_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Anegundi_-_Rice_Farmers_-_2.jpg",
-   "author": "Ingo Mehling",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sanapur_lake%2C_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Sanapur_lake,_Hampi.jpg",
    "author": "Christopher Soghoian",
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2005,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Echis_carinatus_carinatus_97904249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Echis_carinatus_carinatus_97904249.jpg",
-   "author": "Chayant Gonsalves",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2019,
    "from": "Wikimedia Commons"
   }
  ],
@@ -9258,33 +6027,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_5.jpg/1920px-12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:12th_century_Mahadeva_temple,_Itagi,_Karnataka_India_-_5.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_02.jpg/1920px-12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Mahadeva_temple,_Itagi,_Karnataka_India_-_02.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_01.jpg/1920px-12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Mahadeva_temple,_Itagi,_Karnataka_India_-_01.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_9.jpg/1920px-12th_century_Mahadeva_temple%2C_Itagi%2C_Karnataka_India_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:12th_century_Mahadeva_temple,_Itagi,_Karnataka_India_-_9.jpg",
    "author": "P. Madhusudan",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -9314,24 +6056,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_5.jpg/1920px-9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:9th_century_Navalinga_temple,_Kukkanur,_Karnataka_India_-_5.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_2.jpg/1920px-9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_century_Navalinga_temple,_Kukkanur,_Karnataka_India_-_2.jpg",
-   "author": "P. Madhusudan",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_11.jpg/1920px-9th_century_Navalinga_temple%2C_Kukkanur%2C_Karnataka_India_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:9th_century_Navalinga_temple,_Kukkanur,_Karnataka_India_-_11.jpg",
    "author": "P. Madhusudan",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -9395,21 +6119,12 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2018,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gavimath_Ashoka_Minor_Edict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Gavimath_Ashoka_Minor_Edict.jpg",
-   "author": "Partner",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
   }
  ],
  "gavimath-ashokan-edict": [
   {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Palkigundu_Ashoka_Minor_Edict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Palkigundu_Ashoka_Minor_Edict.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gavimath_Ashoka_Minor_Edict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gavimath_Ashoka_Minor_Edict.jpg",
    "author": "Partner",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -9417,8 +6132,8 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gavimath_Ashoka_Minor_Edict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Gavimath_Ashoka_Minor_Edict.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Palkigundu_Ashoka_Minor_Edict.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Palkigundu_Ashoka_Minor_Edict.jpg",
    "author": "Partner",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -9443,82 +6158,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/%E0%B0%AD%E0%B1%8B%E0%B0%97%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97.jpg/1920px-%E0%B0%AD%E0%B1%8B%E0%B0%97%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%AD%E0%B1%8B%E0%B0%97%E0%B0%BF_%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B1%81%E0%B0%97.jpg",
-   "author": "Pulipatiakshara",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gavisiddeshwara-mutt-koppal": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Night_view_of_Koppal_from_Gavi_math.jpg/1920px-Night_view_of_Koppal_from_Gavi_math.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_Koppal_from_Gavi_math.jpg",
-   "author": "Krishnakulkarni36",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Koppal_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Koppal_Fort.jpg",
-   "author": "Tanzeelahad",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  }
- ],
- "srirangapatna-ranganathaswamy-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sri_Nimishamba_Temple.jpg/1920px-Sri_Nimishamba_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Nimishamba_Temple.jpg",
-   "author": "Sanjay ach",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Gumbaz_-_Srirangapatna.jpg/1920px-Gumbaz_-_Srirangapatna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gumbaz_-_Srirangapatna.jpg",
-   "author": "Sumit Surai",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_08.jpg/1920px-Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Srirangapatnam,_the_historical_place_of_Tipu_Sultan_08.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_09.jpg/1920px-Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Srirangapatnam,_the_historical_place_of_Tipu_Sultan_09.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_07.jpg/1920px-Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Srirangapatnam,_the_historical_place_of_Tipu_Sultan_07.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -9569,54 +6208,16 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "tipu-sultan-gumbaz-srirangapatna": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Vellore_Tipu_Sultan_Fort.jpg/1920px-Vellore_Tipu_Sultan_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Vellore_Tipu_Sultan_Fort.jpg",
-   "author": "Hplboy11",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg/1920px-Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sword_mark_left_by_Tipu_Sultan_at_Madhur_temple.jpg/1920px-Sword_mark_left_by_Tipu_Sultan_at_Madhur_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sword_mark_left_by_Tipu_Sultan_at_Madhur_temple.jpg",
-   "author": "Shantham11",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tipu_Sultan_Birth_Place_Name_Board.jpg/1920px-Tipu_Sultan_Birth_Place_Name_Board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tipu_Sultan_Birth_Place_Name_Board.jpg",
-   "author": "Thiyavelu123",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%D9%85%D9%82%D8%A8%D8%B1%DB%81_2.jpg/1920px-%D9%85%D9%82%D8%A8%D8%B1%DB%81_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%82%D8%A8%D8%B1%DB%81_2.jpg",
-   "author": "Ardbd",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
  "daria-daulat-bagh-srirangapatna": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg/1920px-Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg",
+   "author": "Sharvarism",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2019,
+   "from": "Wikimedia Commons"
+  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg/1920px-Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Gardens_Tipu_Summer_Palace_Srirangapatna_Jan24_A7C_08975.jpg",
@@ -9652,27 +6253,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg/1920px-Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Colorful_Frescoes_of_Daria_Daulat_Bagh.jpg",
-   "author": "Sharvarism",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
   }
  ],
  "srirangapatna-fort": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sri_Nimishamba_Temple.jpg/1920px-Sri_Nimishamba_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Nimishamba_Temple.jpg",
-   "author": "Sanjay ach",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Gumbaz_-_Srirangapatna.jpg/1920px-Gumbaz_-_Srirangapatna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Gumbaz_-_Srirangapatna.jpg",
@@ -9694,15 +6277,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_09.jpg/1920px-Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Srirangapatnam,_the_historical_place_of_Tipu_Sultan_09.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_07.jpg/1920px-Srirangapatnam%2C_the_historical_place_of_Tipu_Sultan_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Srirangapatnam,_the_historical_place_of_Tipu_Sultan_07.jpg",
    "author": "Pinakpani",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
@@ -9730,30 +6304,21 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Krishnaraja_Sagar_Dam_%2810328803183%29.jpg/1920px-Krishnaraja_Sagar_Dam_%2810328803183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Krishnaraja_Sagar_Dam_(10328803183).jpg",
-   "author": "Ashwin Kumar from Bangalore, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/KRS_Dam_%2810326852484%29.jpg/1920px-KRS_Dam_%2810326852484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KRS_Dam_(10326852484).jpg",
-   "author": "Ashwin Kumar from Bangalore, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/India_-_Krishna_Raja_Sagara_04.jpg/1920px-India_-_Krishna_Raja_Sagara_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:India_-_Krishna_Raja_Sagara_04.jpg",
    "author": "Paweł 'pbm' Szubert (talk)",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Krishnaraja_Sagar_Dam_%2810328803183%29.jpg/1920px-Krishnaraja_Sagar_Dam_%2810328803183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Krishnaraja_Sagar_Dam_(10328803183).jpg",
+   "author": "Ashwin Kumar from Bangalore, India",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "year": 2013,
    "from": "Wikimedia Commons"
   }
  ],
@@ -9804,147 +6369,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "melukote-cheluvanarayana-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Melukote_mantap.jpg/1920px-Melukote_mantap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote_mantap.jpg",
-   "author": "Santhosh edits",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8284_(43844732165).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8290_(44035133484).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8291_(43844704485).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8326_(43847501505).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  }
- ],
- "melukote-yoga-narasimha-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Melukote_mantap.jpg/1920px-Melukote_mantap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote_mantap.jpg",
-   "author": "Santhosh edits",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8284_(43844732165).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8290_(44035133484).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8291_(43844704485).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8326_(43847501505).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  }
- ],
- "academy-of-sanskrit-research-melukote": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Melukote_mantap.jpg/1920px-Melukote_mantap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote_mantap.jpg",
-   "author": "Santhosh edits",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8284_%2843844732165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8284_(43844732165).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8290_%2844035133484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8290_(44035133484).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8291_%2843844704485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8291_(43844704485).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg/1920px-Melukote%2C_Karnataka_IMG_8326_%2843847501505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Melukote,_Karnataka_IMG_8326_(43847501505).jpg",
-   "author": "Haneesh K M.",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  }
- ],
  "shivanasamudra-gaganachukki-bharachukki": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Shivanasamudra_Falls_%28August_2018%29_2.jpg/1920px-Shivanasamudra_Falls_%28August_2018%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9962,15 +6386,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gagana_Chukki_%281%29.jpg/1920px-Gagana_Chukki_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gagana_Chukki_(1).jpg",
-   "author": "Rajeev Ganesh C",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10001,36 +6416,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2018,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Brahmeshvara_Temple%2C_Kikkeri_%2889%29.jpg/1920px-Brahmeshvara_Temple%2C_Kikkeri_%2889%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Brahmeshvara_Temple,_Kikkeri_(89).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Brahmeshvara_Temple%2C_Kikkeri_%2890%29.jpg/1920px-Brahmeshvara_Temple%2C_Kikkeri_%2890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Brahmeshvara_Temple,_Kikkeri_(90).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
   }
  ],
  "hosaholalu-lakshminarayana-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lakshminarayana_Temple.jpg/1920px-Lakshminarayana_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple.jpg",
-   "author": "Basavaraj M",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%28154%29.jpg/1920px-Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%28154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(154).jpg",
@@ -10050,21 +6438,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%284%29.jpg/1920px-Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(4).jpg",
-   "author": "Vinayaraj",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lakshminarayana_Temple.jpg/1920px-Lakshminarayana_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple.jpg",
+   "author": "Basavaraj M",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%28309%29.jpg/1920px-Lakshminarayana_Temple%2C_Hosaholalu_-_during_PHMSTBGP-2020_%28309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lakshminarayana_Temple,_Hosaholalu_-_during_PHMSTBGP-2020_(309).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
+   "year": 2025,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10104,15 +6483,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2021,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Maddur_railway_station.jpg/1920px-Maddur_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maddur_railway_station.jpg",
-   "author": "LittleT889",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
   }
  ],
  "shimsha-falls": [
@@ -10132,15 +6502,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ganalu_Falls_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Ganalu_Falls_(1).jpg",
-   "author": "Balrajhr",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2013,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10222,15 +6583,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flora_in_the_campus_of_Basaralu_temple.jpg/1920px-Flora_in_the_campus_of_Basaralu_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Flora_in_the_campus_of_Basaralu_temple.jpg",
-   "author": "Aranyaparva",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sculpture_on_Basaralu_temple_wall_-_1.jpg/1920px-Sculpture_on_Basaralu_temple_wall_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Sculpture_on_Basaralu_temple_wall_-_1.jpg",
    "author": "Aranyaparva",
@@ -10269,15 +6621,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/O_Research_Institute%2C_Mysore.jpg/1920px-O_Research_Institute%2C_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:O_Research_Institute,_Mysore.jpg",
-   "author": "MaximusPrasad",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Oriental_Research_Institute%2C_Mysore.jpg/1920px-Oriental_Research_Institute%2C_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Oriental_Research_Institute,_Mysore.jpg",
    "author": "Nishanth Gowda",
@@ -10287,23 +6630,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Oriental_Research_Institute%2C_Mysore_04.jpg/1920px-Oriental_Research_Institute%2C_Mysore_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Oriental_Research_Institute,_Mysore_04.jpg",
-   "author": "Christopher J. Fynn",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
-  }
- ],
- "lingambudhi-lake-mysuru": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Common_Bluetail_Ischnura_senegalensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Common_Bluetail_Ischnura_senegalensis.jpg",
-   "author": "Samartha S G",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/O_Research_Institute%2C_Mysore.jpg/1920px-O_Research_Institute%2C_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:O_Research_Institute,_Mysore.jpg",
+   "author": "MaximusPrasad",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "year": 2022,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10336,32 +6668,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kabani_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kabani_River.jpg",
-   "author": "Vinodnellackal at en.wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2007,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kabini_reservoir.jpg/1920px-Kabini_reservoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Kabini_reservoir.jpg",
    "author": "ashwin kumar",
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2011,
-   "from": "Wikimedia Commons"
-  }
- ],
- "mudukuthore": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/View_from_Siva_Temple%2C_near_Bangalore_%2848186333506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:View_from_Siva_Temple,_near_Bangalore_(48186333506).jpg",
-   "author": "Abhiman Singh",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10401,27 +6713,20 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2018,
    "from": "Wikimedia Commons"
-  },
+  }
+ ],
+ "melody-world-wax-museum-mysuru": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/St._Bartholomew%27s_Church_in_Mysore_03.jpg/1920px-St._Bartholomew%27s_Church_in_Mysore_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Bartholomew%27s_Church_in_Mysore_03.jpg",
-   "author": "Pinakpani",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Melody_World_Wax_Museum_at_Mysore.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=107050323",
+   "author": "Melodyworld",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "mysuru-palace": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg/1920px-%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg",
-   "author": "রহিম সৈকত",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mysuru_Palace_-_North_Gates_-_1.jpg/1920px-Mysuru_Palace_-_North_Gates_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Mysuru_Palace_-_North_Gates_-_1.jpg",
@@ -10477,72 +6782,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2833%29.jpg/1920px-Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_(33).jpg",
-   "author": "Dr Murali Mohan Gurram",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2831%29.jpg/1920px-Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_(31).jpg",
-   "author": "Dr Murali Mohan Gurram",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2830%29.jpg/1920px-Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Devi_Temple-Dr._Murali_Mohan_Gurram_(30).jpg",
-   "author": "Dr Murali Mohan Gurram",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
   }
  ],
  "mysuru-zoo": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Entrance_of_Mysore_Zoo.jpg/1920px-Entrance_of_Mysore_Zoo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Mysore_Zoo.jpg",
-   "author": "SlowPhoton",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mysore_Zoo_Entrance.jpg/1920px-Mysore_Zoo_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Zoo_Entrance.jpg",
-   "author": "Iamvivekkj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Main_Loop_Mysore_Zoo_India_Feb23_R16_07006.jpg/1920px-Main_Loop_Mysore_Zoo_India_Feb23_R16_07006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Main_Loop_Mysore_Zoo_India_Feb23_R16_07006.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Statue_located_at_Mysore_Zoo_%28Mysuru_Zoo%29_20180127_085606.jpg/1920px-Statue_located_at_Mysore_Zoo_%28Mysuru_Zoo%29_20180127_085606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Statue_located_at_Mysore_Zoo_(Mysuru_Zoo)_20180127_085606.jpg",
-   "author": "Tulsi Bhagat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sri_Chamarajendra_Zoological_Gardens.jpg/1920px-Sri_Chamarajendra_Zoological_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Sri_Chamarajendra_Zoological_Gardens.jpg",
@@ -10571,33 +6813,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Somanathapura_Temple_visit_33.jpg/1920px-Somanathapura_Temple_visit_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Somanathapura_Temple_visit_33.jpg",
-   "author": "SweetuTeNonu",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Somanathapura_Temple_visit_30.jpg/1920px-Somanathapura_Temple_visit_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Somanathapura_Temple_visit_30.jpg",
-   "author": "SweetuTeNonu",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Somanathapura_Temple_visit_25.jpg/1920px-Somanathapura_Temple_visit_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Somanathapura_Temple_visit_25.jpg",
-   "author": "SweetuTeNonu",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
  "bylakuppe-namdroling-golden-temple": [
@@ -10617,80 +6832,6 @@ window.PHOTOS = {
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Namdroling_Monastery_Golden_Temple_2.jpg/1920px-Namdroling_Monastery_Golden_Temple_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2.jpg",
-   "author": "Myuoh kaka roi",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Namdroling_Monastery_Golden_Temple_2022_%287%29.jpg/1920px-Namdroling_Monastery_Golden_Temple_2022_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2022_(7).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Namdroling_Monastery_Golden_Temple_2022_%286%29.jpg/1920px-Namdroling_Monastery_Golden_Temple_2022_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Namdroling_Monastery_Golden_Temple_2022_(6).jpg",
-   "author": "Vinayaraj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
- "jaganmohan-palace-art-gallery": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg/1920px-%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg",
-   "author": "রহিম সৈকত",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mysore_Palace_-_central_archways.jpg/1920px-Mysore_Palace_-_central_archways.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_-_central_archways.jpg",
-   "author": "Jonosunde",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mysore_Palace_full_front_view.jpg/1920px-Mysore_Palace_full_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_full_front_view.jpg",
-   "author": "Raiabhinav24",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mysore_palace_June2025_02.jpg/1920px-Mysore_palace_June2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_02.jpg",
-   "author": "Wanderlust Megha",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mysore_palace_June2025_13.jpg/1920px-Mysore_palace_June2025_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_13.jpg",
-   "author": "Wanderlust Megha",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10768,24 +6909,6 @@ window.PHOTOS = {
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sri_Srikanteswara_Swamy_Temple%2CNanjangud%2C_Karnataka_18.jpg/1920px-Sri_Srikanteswara_Swamy_Temple%2CNanjangud%2C_Karnataka_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Srikanteswara_Swamy_Temple,Nanjangud,_Karnataka_18.jpg",
-   "author": "A.Murali",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sri_Srikanteswara_Swamy_Temple%2CNanjangud%2C_Karnataka_14.jpg/1920px-Sri_Srikanteswara_Swamy_Temple%2CNanjangud%2C_Karnataka_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sri_Srikanteswara_Swamy_Temple,Nanjangud,_Karnataka_14.jpg",
-   "author": "A.Murali",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2024,
-   "from": "Wikimedia Commons"
   }
  ],
  "st-philomenas-cathedral-mysuru": [
@@ -10796,24 +6919,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/St._Philomena%27s_Church%2C_Mysore_%282025%29_02.jpg/1920px-St._Philomena%27s_Church%2C_Mysore_%282025%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Philomena%27s_Church,_Mysore_(2025)_02.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/St._Philomena%27s_Church%2C_Mysore_%282025%29_03.jpg/1920px-St._Philomena%27s_Church%2C_Mysore_%282025%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Philomena%27s_Church,_Mysore_(2025)_03.jpg",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
    "from": "Wikimedia Commons"
   },
   {
@@ -10832,6 +6937,24 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2019,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/St._Philomena%27s_Church%2C_Mysore_%282025%29_02.jpg/1920px-St._Philomena%27s_Church%2C_Mysore_%282025%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Philomena%27s_Church,_Mysore_(2025)_02.jpg",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/St._Philomena%27s_Church%2C_Mysore_%282025%29_03.jpg/1920px-St._Philomena%27s_Church%2C_Mysore_%282025%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Philomena%27s_Church,_Mysore_(2025)_03.jpg",
+   "author": "Gpkp",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
    "from": "Wikimedia Commons"
   }
  ],
@@ -10929,51 +7052,33 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "lalitha-mahal-palace": [
+ "mysuru-rail-museum": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg/1920px-%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%B9%E0%A7%80%E0%A6%B6%E0%A7%82%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%BF_%E0%A6%AB%E0%A6%9F%E0%A6%95.jpg",
-   "author": "রহিম সৈকত",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mysuru_Rail_Museum_entrance.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=91841265",
+   "author": "Cleanrailwaymysuru",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mysore_Palace_-_central_archways.jpg/1920px-Mysore_Palace_-_central_archways.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_-_central_archways.jpg",
-   "author": "Jonosunde",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Mysuru_rail_museum_entrance.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=149423758",
+   "author": "KeralianEditor",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Mysuru_Rail_Museum_-_IMG20240125142432.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=148483136",
+   "author": "Ranjithsiji",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mysore_Palace_full_front_view.jpg/1920px-Mysore_Palace_full_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_full_front_view.jpg",
-   "author": "Raiabhinav24",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mysore_palace_June2025_02.jpg/1920px-Mysore_palace_June2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_02.jpg",
-   "author": "Wanderlust Megha",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mysore_palace_June2025_13.jpg/1920px-Mysore_palace_June2025_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_13.jpg",
-   "author": "Wanderlust Megha",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "mysuru-folklore-museum": [
@@ -10988,15 +7093,6 @@ window.PHOTOS = {
   }
  ],
  "chunchanakatte-falls": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chunchanakatte_Falls.jpg/1920px-Chunchanakatte_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Falls.jpg",
-   "author": "Rks 80",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2006,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chunchanakatte_Sri._Kodanda_Rama.jpg/1920px-Chunchanakatte_Sri._Kodanda_Rama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Sri._Kodanda_Rama.jpg",
@@ -11014,18 +7110,18 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2011,
    "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Chunchanakatte_Falls.jpg/1920px-Chunchanakatte_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Chunchanakatte_Falls.jpg",
+   "author": "Rks 80",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "year": 2006,
+   "from": "Wikimedia Commons"
   }
  ],
  "regional-museum-natural-history-mysuru": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Main_Building_RMNH_Mysore_Aug24_A7CR_02127.jpg/1920px-Main_Building_RMNH_Mysore_Aug24_A7CR_02127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Main_Building_RMNH_Mysore_Aug24_A7CR_02127.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Regional_Museum_of_Natural_History_Mysore.jpg/1920px-Regional_Museum_of_Natural_History_Mysore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Regional_Museum_of_Natural_History_Mysore.jpg",
@@ -11033,33 +7129,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Main_Building_RMNH_Mysore_Aug24_A7CR_02111.jpg/1920px-Main_Building_RMNH_Mysore_Aug24_A7CR_02111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Main_Building_RMNH_Mysore_Aug24_A7CR_02111.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/North_Bridge_Butterfly_Park_Mysore_Aug24_A7CR_02114.jpg/1920px-North_Bridge_Butterfly_Park_Mysore_Aug24_A7CR_02114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:North_Bridge_Butterfly_Park_Mysore_Aug24_A7CR_02114.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bench_Butterfly_Park_Mysore_Aug24_A7CR_02123.jpg/1920px-Bench_Butterfly_Park_Mysore_Aug24_A7CR_02123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bench_Butterfly_Park_Mysore_Aug24_A7CR_02123.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
    "from": "Wikimedia Commons"
   }
  ],
@@ -11090,63 +7159,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2011,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Oriental_Darter_Anhinga_melanogaster_by_Dr._Raju_Kasambe_DSCN6435_%283%29.jpg/1920px-Oriental_Darter_Anhinga_melanogaster_by_Dr._Raju_Kasambe_DSCN6435_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Oriental_Darter_Anhinga_melanogaster_by_Dr._Raju_Kasambe_DSCN6435_(3).jpg",
-   "author": "Dr. Raju Kasambe",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Starr_030418-0058_Bougainvillea_spectabilis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Starr_030418-0058_Bougainvillea_spectabilis.jpg",
-   "author": "Forest & Kim Starr",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2003,
-   "from": "Wikimedia Commons"
   }
  ],
  "mysore-sand-sculpture-museum": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sign_Mysore_Sports_Club_May23_A7C_04922.jpg/1920px-Sign_Mysore_Sports_Club_May23_A7C_04922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sign_Mysore_Sports_Club_May23_A7C_04922.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04920.jpg/1920px-Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04920.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04919.jpg/1920px-Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Entrance_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04919.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sign_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04918.jpg/1920px-Sign_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sign_Abdul_Nazir_Sab_Institute_Mysore_May23_A7C_04918.jpg",
-   "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IMG_MYSORE_SAND_ART_MEUSEUM_DSC002.jpg/1920px-IMG_MYSORE_SAND_ART_MEUSEUM_DSC002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:IMG_MYSORE_SAND_ART_MEUSEUM_DSC002.jpg",
@@ -11154,17 +7169,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "ksic-mysore-silk-factory": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mysore_Silk_Saree.jpg/1920px-Mysore_Silk_Saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mysore_Silk_Saree.jpg",
-   "author": "Kiranravikumar",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2010,
    "from": "Wikimedia Commons"
   }
  ],
@@ -11233,15 +7237,6 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2009,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mudgal_fort_5.jpg/1920px-Mudgal_fort_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mudgal_fort_5.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2009,
-   "from": "Wikimedia Commons"
   }
  ],
  "maski-ashokan-edict": [
@@ -11270,15 +7265,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Maski_government_college.jpg/1920px-Maski_government_college.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maski_government_college.jpg",
-   "author": "NinadMysuru",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2019,
    "from": "Wikimedia Commons"
   },
   {
@@ -11320,33 +7306,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_27.jpg/1920px-PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_110429494.MP_Jog_Falls,_Karnataka_577435_27.jpg",
-   "author": "Sourabh.biswas003",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_21.jpg/1920px-PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_110429494.MP_Jog_Falls,_Karnataka_577435_21.jpg",
-   "author": "Sourabh.biswas003",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_20.jpg/1920px-PXL_20260104_110429494.MP_Jog_Falls%2C_Karnataka_577435_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_110429494.MP_Jog_Falls,_Karnataka_577435_20.jpg",
-   "author": "Sourabh.biswas003",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
   }
  ],
  "agumbe": [
@@ -11357,33 +7316,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Agumbe_Shringeri_road_%2853488529751%29.jpg/1920px-Agumbe_Shringeri_road_%2853488529751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Agumbe_Shringeri_road_(53488529751).jpg",
-   "author": "Dinesh Valke from Thane, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Agumbe_Shringeri_Road_%2853490354981%29.jpg/1920px-Agumbe_Shringeri_Road_%2853490354981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Agumbe_Shringeri_Road_(53490354981).jpg",
-   "author": "Dinesh Valke from Thane, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Agumbe_Shringeri_Road_%2853490505853%29.jpg/1920px-Agumbe_Shringeri_Road_%2853490505853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Agumbe_Shringeri_Road_(53490505853).jpg",
-   "author": "Dinesh Valke from Thane, India",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2024,
    "from": "Wikimedia Commons"
   },
   {
@@ -11414,33 +7346,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2012,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mountain_view_11-09-2024_%282%29.jpg/1920px-Mountain_view_11-09-2024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mountain_view_11-09-2024_(2).jpg",
-   "author": "Anjana Vinod",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Magnetic_Stone.jpg/1920px-Magnetic_Stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Magnetic_Stone.jpg",
-   "author": "George Muttathil Pulikurumba",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kodachadri%21_%2849006184132%29.jpg/1920px-Kodachadri%21_%2849006184132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kodachadri!_(49006184132).jpg",
-   "author": "solarisgirl",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
   }
  ],
  "tyavarekoppa-lion-tiger-safari": [
@@ -11470,71 +7375,66 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2008,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wildlife_Safari_-_17.jpg/1920px-Wildlife_Safari_-_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wildlife_Safari_-_17.jpg",
-   "author": "Vinodtiwari2608",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wildlife_Safari_-_15.jpg/1920px-Wildlife_Safari_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wildlife_Safari_-_15.jpg",
-   "author": "Vinodtiwari2608",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2008,
-   "from": "Wikimedia Commons"
   }
  ],
- "keladi-temples": [
+ "kavaledurga-fort": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Aerial_view_of_Kavale_Durga_Fort%2C_Thirthahalli%2C_Shimoga.jpg/1920px-Aerial_view_of_Kavale_Durga_Fort%2C_Thirthahalli%2C_Shimoga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kavale_Durga_Fort,_Thirthahalli,_Shimoga.jpg",
-   "author": "Manjeshpv",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aghoreshwara_temple_at_Ikkeri.jpg/1920px-Aghoreshwara_temple_at_Ikkeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Aghoreshwara_temple_at_Ikkeri.jpg",
-   "author": "Suvarnini Konale",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg/1920px-Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg",
-   "author": "No machine-readable author provided. VASANTH S.N. assumed (based on copyright claims).",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg/1920px-Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Close_up_of_Nandi_mantapa_from_the_entrance_to_the_Aghoreshwara_temple_at_Ikkeri.jpg",
-   "author": "No machine-readable author provided. VASANTH S.N. assumed (based on copyright claims).",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shivappa_Nayaka_Palace_and_garden.JPG/1920px-Shivappa_Nayaka_Palace_and_garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shivappa_Nayaka_Palace_and_garden.JPG",
-   "author": "Dineshkannambadi",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kavaledurga_Fort%2C_Shivamogga_District%2C_Karnataka%2C_India_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=174897445",
+   "author": "Theroyal ram",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kavaledurga_Fort%2C_Shivamogga_District%2C_Karnataka%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=174897447",
+   "author": "Theroyal ram",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
+ "ikkeri-aghoreshwara-temple": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Yali_balustrade_in_Aghoreshwara_Temple_in_Ikkeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=17280908",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/View_from_the_Nandi_mantapa_in_the_Aghoreshwara_temple_at_Ikkeri.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=4122131",
+   "author": "Dineshkannambadi (talk) / Dineshkannambadi at en.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Granite_pillars_in_hall_%28mantapa%29_of_Aghoreshwara_Temple_in_Ikkeri.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=17280907",
+   "author": "Dineshkannambadi (talk)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
+ "kundadri-hill": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Grass_sample_in_Kundadri_hill.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=49541667",
+   "author": "Chidambara",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "linganamakki-dam": [
@@ -11555,15 +7455,6 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2017,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Krishna_raja_sagara_dam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Krishna_raja_sagara_dam.JPG",
-   "author": "Vaishu2",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
   }
  ],
  "gajanur-dam": [
@@ -11571,15 +7462,6 @@ window.PHOTOS = {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gajanur_dam.jpg/1920px-Gajanur_dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Gajanur_dam.jpg",
    "author": "Hareesh ks",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Beauty_of_Thunga.jpg/1920px-Beauty_of_Thunga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Beauty_of_Thunga.jpg",
-   "author": "Renjunairva",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
@@ -11693,15 +7575,6 @@ window.PHOTOS = {
  ],
  "gudavi-bird-sanctuary": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/GDV1.jpg/1920px-GDV1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:GDV1.jpg",
-   "author": "Atulbhats",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Black-headed_Ibis_at_Gudavi.jpg/1920px-Black-headed_Ibis_at_Gudavi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Black-headed_Ibis_at_Gudavi.jpg",
    "author": "Atulbhats",
@@ -11727,24 +7600,6 @@ window.PHOTOS = {
    "author": "Prakashmatada",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Panoramic_view_of_Sharavathi_Wildlife_Sanctuary.jpg/1920px-Panoramic_view_of_Sharavathi_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Sharavathi_Wildlife_Sanctuary.jpg",
-   "author": "Chidambara",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Grass_at_Sharavathi_Wildlife_Sanctuary.jpg/1920px-Grass_at_Sharavathi_Wildlife_Sanctuary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Grass_at_Sharavathi_Wildlife_Sanctuary.jpg",
-   "author": "Chidambara",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2014,
    "from": "Wikimedia Commons"
   }
@@ -11785,15 +7640,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Talagunda_fragment2_Inscription01.jpg/1920px-Talagunda_fragment2_Inscription01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Talagunda_fragment2_Inscription01.jpg",
-   "author": "Bengaluru Inscriptions Digital Conservation Team",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
   }
  ],
  "balligavi-kedareshwara-temple": [
@@ -11804,6 +7650,15 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kedaresvara_Temple_at_Balligavi_Shivamogga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Kedaresvara_Temple_at_Balligavi_Shivamogga.jpg",
+   "author": "Dineshkannambadi at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "year": 2007,
    "from": "Wikimedia Commons"
   },
   {
@@ -11831,15 +7686,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kedaresvara_Temple_at_Balligavi_Shivamogga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kedaresvara_Temple_at_Balligavi_Shivamogga.jpg",
-   "author": "Dineshkannambadi at English Wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "year": 2007,
    "from": "Wikimedia Commons"
   }
  ],
@@ -11879,27 +7725,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2015,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Guru_Mandir_-_Mandargiri_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Guru_Mandir_-_Mandargiri_Hill.jpg",
-   "author": "Sumanth M S",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "devarayanadurga": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/View_of_Devarayanadurga_hills_from_Janastu_campus.jpg/1920px-View_of_Devarayanadurga_hills_from_Janastu_campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:View_of_Devarayanadurga_hills_from_Janastu_campus.jpg",
-   "author": "Psubhashish",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Devarayanadurga_hills.jpg/1920px-Devarayanadurga_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Devarayanadurga_hills.jpg",
@@ -11937,44 +7765,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "siddaganga-mutt": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/UBL_WDG_-_4D_%2826991865203%29.jpg/1920px-UBL_WDG_-_4D_%2826991865203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:UBL_WDG_-_4D_(26991865203).jpg",
-   "author": "Belur Ashok from Secunderabad, India",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SBC_-_SMET_ICE_%2827627350211%29.jpg/1920px-SBC_-_SMET_ICE_%2827627350211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:SBC_-_SMET_ICE_(27627350211).jpg",
-   "author": "Belur Ashok from Secunderabad, India",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/SBC_-_SMET_Pass_%2827741795725%29.jpg/1920px-SBC_-_SMET_Pass_%2827741795725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:SBC_-_SMET_Pass_(27741795725).jpg",
-   "author": "Belur Ashok from Secunderabad, India",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sree_Shivakumara_Swamiji_Dr_Abdul_Kalam.png/1920px-Sree_Shivakumara_Swamiji_Dr_Abdul_Kalam.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sree_Shivakumara_Swamiji_Dr_Abdul_Kalam.png",
-   "author": "KNM",
-   "license": "CC BY 2.5",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-   "year": 2007,
-   "from": "Wikimedia Commons"
-  }
- ],
  "namada-chilume": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Namada_Chilume.jpg/1920px-Namada_Chilume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11983,15 +7773,6 @@ window.PHOTOS = {
    "license": "Public domain",
    "licenseUrl": "",
    "year": 2007,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Namada_Chilume_Road_Devarayana_durga.jpg/1920px-Namada_Chilume_Road_Devarayana_durga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Namada_Chilume_Road_Devarayana_durga.jpg",
-   "author": "Raj.shimoga",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
    "from": "Wikimedia Commons"
   },
   {
@@ -12010,15 +7791,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Staring_Langoor.jpg/1920px-Staring_Langoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Staring_Langoor.jpg",
-   "author": "Avinash.raju10",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2015,
    "from": "Wikimedia Commons"
   }
  ],
@@ -12107,33 +7879,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Guru_Mandir_-_Mandargiri_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Guru_Mandir_-_Mandargiri_Hill.jpg",
-   "author": "Sumanth M S",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_Palm_Tree.jpg/1920px-A_Palm_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Palm_Tree.jpg",
-   "author": "Sumanth M S",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Old_Ruins.jpg/1920px-Old_Ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Old_Ruins.jpg",
-   "author": "Sumanth M S",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
   }
  ],
  "channarayana-durga": [
@@ -12165,15 +7910,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/PXL_20230722_014215062.jpg/1920px-PXL_20230722_014215062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20230722_014215062.jpg",
-   "author": "Narayannaidu",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Channarayanadurga2.jpg/1920px-Channarayanadurga2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Channarayanadurga2.jpg",
    "author": "Vikashegde",
@@ -12201,53 +7937,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2013,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mallik_Rehan_Dargah_5.JPG/1920px-Mallik_Rehan_Dargah_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mallik_Rehan_Dargah_5.JPG",
-   "author": "Manjeshpv",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mallik_Rehan_Dargah_3.JPG/1920px-Mallik_Rehan_Dargah_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mallik_Rehan_Dargah_3.JPG",
-   "author": "Manjeshpv",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mallik_Rehan_Dargah_2.JPG/1920px-Mallik_Rehan_Dargah_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mallik_Rehan_Dargah_2.JPG",
-   "author": "Manjeshpv",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2013,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gubbi-gosala-channabasaveshwara-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/William_Arthur_Church.jpg/1920px-William_Arthur_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:William_Arthur_Church.jpg",
-   "author": "Bharatahs",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mahalakshmi_Temple_%2C_gubbi.jpg/1920px-Mahalakshmi_Temple_%2C_gubbi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mahalakshmi_Temple_,_gubbi.jpg",
-   "author": "Mahalakshmi gubbi",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
   }
  ],
  "gubbi-william-arthur-memorial-church": [
@@ -12258,15 +7947,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mahalakshmi_Temple_%2C_gubbi.jpg/1920px-Mahalakshmi_Temple_%2C_gubbi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mahalakshmi_Temple_,_gubbi.jpg",
-   "author": "Mahalakshmi gubbi",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2009,
    "from": "Wikimedia Commons"
   }
  ],
@@ -12286,24 +7966,6 @@ window.PHOTOS = {
    "author": "Shajinss",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Shri_Krishna_Matha_Udupi.jpg/1920px-Shri_Krishna_Matha_Udupi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_Matha_Udupi.jpg",
-   "author": "Shajinss",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Udupi_Krishna_Temple_with_Chariot.jpg/1920px-Udupi_Krishna_Temple_with_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Temple_with_Chariot.jpg",
-   "author": "Starstuffseyyon",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2026,
    "from": "Wikimedia Commons"
   },
@@ -12377,33 +8039,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/St._Mary%27s_island_25.jpg/1920px-St._Mary%27s_island_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_island_25.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/St._Mary%27s_island_24.jpg/1920px-St._Mary%27s_island_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_island_24.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/St._Mary%27s_island_23.jpg/1920px-St._Mary%27s_island_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_island_23.jpg",
-   "author": "Nativeplants garden",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/St._Mary%27s_island_22.jpg/1920px-St._Mary%27s_island_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St._Mary%27s_island_22.jpg",
    "author": "Nativeplants garden",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -12494,15 +8129,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "year": 2025,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sowparnika_Theertham.jpg/1920px-Sowparnika_Theertham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sowparnika_Theertham.jpg",
-   "author": "Shajinss",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
   }
  ],
  "karkala-gomateshwara": [
@@ -12522,33 +8148,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Koti_Chennaya_Theme_Park_Karkala_39.jpg/1920px-Koti_Chennaya_Theme_Park_Karkala_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Koti_Chennaya_Theme_Park_Karkala_39.jpg",
-   "author": "Pavanaja",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_great_manustamba.jpg/1920px-The_great_manustamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_great_manustamba.jpg",
-   "author": "Shravan Nayak k",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Karkala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Karkala.jpg",
-   "author": "Priydarshini.R.mujagond",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
    "from": "Wikimedia Commons"
   }
  ],
@@ -12570,33 +8169,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2024,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bahubali_at_Karkala.jpg/1920px-Bahubali_at_Karkala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bahubali_at_Karkala.jpg",
-   "author": "Thejeshgn",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Koti_Chennaya_Theme_Park_Karkala_39.jpg/1920px-Koti_Chennaya_Theme_Park_Karkala_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Koti_Chennaya_Theme_Park_Karkala_39.jpg",
-   "author": "Pavanaja",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_great_manustamba.jpg/1920px-The_great_manustamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_great_manustamba.jpg",
-   "author": "Shravan Nayak k",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
   }
  ],
  "varanga-kere-basadi": [
@@ -12610,53 +8182,6 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "manipal-lake": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Smriti_Bhavan_Manipal.jpg/1920px-Smriti_Bhavan_Manipal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Smriti_Bhavan_Manipal.jpg",
-   "author": "Mahaveer Indra",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Night_in_Manipal.jpg/1920px-Night_in_Manipal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Night_in_Manipal.jpg",
-   "author": "shantheri",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/MIT_Manipal_Campus.jpg/1920px-MIT_Manipal_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:MIT_Manipal_Campus.jpg",
-   "author": "KshitizBathwal / Skyscape Photography",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/MIT_Food_Court_2_20220317_125108.jpg/1920px-MIT_Food_Court_2_20220317_125108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:MIT_Food_Court_2_20220317_125108.jpg",
-   "author": "Premkudva",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Academic_Block_5_20220821_123611.jpg/1920px-Academic_Block_5_20220821_123611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Academic_Block_5_20220821_123611.jpg",
-   "author": "Premkudva",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
  "someshwara-wildlife-sanctuary": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Someshwara_WLS_welecom_sign%2C_Agumbe_Ghat_%28top_end%29_%2816043204810%29.jpg/1920px-Someshwara_WLS_welecom_sign%2C_Agumbe_Ghat_%28top_end%29_%2816043204810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12665,15 +8190,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Polypedates_occidentalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Polypedates_occidentalis.jpg",
-   "author": "Seshadri.K.S",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
    "from": "Wikimedia Commons"
   }
  ],
@@ -12699,24 +8215,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Maravanthe_Beach_7.jpg/1920px-Maravanthe_Beach_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_7.jpg",
-   "author": "JosephAssisFernandes",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Maravanthe_Beach_6.jpg/1920px-Maravanthe_Beach_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_6.jpg",
-   "author": "JosephAssisFernandes",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maravanthe_Beach_5.jpg/1920px-Maravanthe_Beach_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_5.jpg",
    "author": "JosephAssisFernandes",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -12751,24 +8249,26 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
+  }
+ ],
+ "anegudde-vinayaka-temple": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Anegudde_Sri_Vinayaka_Temple_22_08_46_945000.jpeg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=157489302",
+   "author": "Yakshitha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ramachandra_Pathardi_Temple.jpg/1920px-Ramachandra_Pathardi_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ramachandra_Pathardi_Temple.jpg",
-   "author": "Rudolph.A.furtado",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mogaveera_Kula_Maha_Sthree_Amma_temple_illuminated_at_night..jpg/1920px-Mogaveera_Kula_Maha_Sthree_Amma_temple_illuminated_at_night..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mogaveera_Kula_Maha_Sthree_Amma_temple_illuminated_at_night..jpg",
-   "author": "Rudolph.A.furtado",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Anegudde_Sri_Vinayaka_Temple_22_08_26_260000.jpeg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=157489292",
+   "author": "Yakshitha",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "attur-st-lawrence-church": [
@@ -12798,65 +8298,9 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/St_Lawrence_Church_Karkala_10.jpg/1920px-St_Lawrence_Church_Karkala_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St_Lawrence_Church_Karkala_10.jpg",
-   "author": "Pavanaja",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/St_Lawrence_Church_Karkala_09.jpg/1920px-St_Lawrence_Church_Karkala_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:St_Lawrence_Church_Karkala_09.jpg",
-   "author": "Pavanaja",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  }
- ],
- "pajaka-kshetra": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Temple_of_Madhvacharya_feet.jpg/1920px-Temple_of_Madhvacharya_feet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Madhvacharya_feet.jpg",
-   "author": "Bgadicha",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
   }
  ],
  "byndoor-someshwara-beach": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mangalore_yogesa_01.JPG/1920px-Mangalore_yogesa_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mangalore_yogesa_01.JPG",
-   "author": "Yogesa",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Fire_station_byndoor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Fire_station_byndoor.png",
-   "author": "Stanyserra",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mookambika_Temple.jpg/1920px-Mookambika_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Mookambika_Temple.jpg",
-   "author": "Vedamurthy.j",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2009,
-   "from": "Wikimedia Commons"
-  },
   {
    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kshitija_Nesara_Dhama%2C_Byndoor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Kshitija_Nesara_Dhama,_Byndoor.jpg",
@@ -12864,53 +8308,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gokarna-mahabaleshwar-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Sunset_time_at_Gokarna_beach.jpg/1920px-Sunset_time_at_Gokarna_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sunset_time_at_Gokarna_beach.jpg",
-   "author": "Adityamadhav83",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/GOKARNA_5.jpeg/1920px-GOKARNA_5.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:GOKARNA_5.jpeg",
-   "author": "Unknown author",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Laterite_quarry_in_Gokarna%2C_Karnataka.jpg/1920px-Laterite_quarry_in_Gokarna%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Laterite_quarry_in_Gokarna,_Karnataka.jpg",
-   "author": "Alexey Komarov",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/A_Senior_Indian_couple_on_a_scooty.jpg/1920px-A_Senior_Indian_couple_on_a_scooty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Senior_Indian_couple_on_a_scooty.jpg",
-   "author": "Ashuagni",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Gokarna_Bus_Stand_IMG_20181130_111110.jpg/1920px-Gokarna_Bus_Stand_IMG_20181130_111110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gokarna_Bus_Stand_IMG_20181130_111110.jpg",
-   "author": "Ambadyanands",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -12922,24 +8319,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Murudeshwar_temple%2C_Karnataka_Shopping_space_%26_Parking_Area.jpg/1920px-Murudeshwar_temple%2C_Karnataka_Shopping_space_%26_Parking_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Murudeshwar_temple,_Karnataka_Shopping_space_%26_Parking_Area.jpg",
-   "author": "Venkatakrishna.K",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Murudeshwar_temple%2C_Karnataka%2C_Sea_View.jpg/1920px-Murudeshwar_temple%2C_Karnataka%2C_Sea_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Murudeshwar_temple,_Karnataka,_Sea_View.jpg",
-   "author": "Venkatakrishna.K",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   },
   {
@@ -12958,53 +8337,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2011,
-   "from": "Wikimedia Commons"
-  }
- ],
- "dandeli-white-water-rafting": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Forest_Wagtail%2C_Dandeli.jpg/1920px-Forest_Wagtail%2C_Dandeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Forest_Wagtail,_Dandeli.jpg",
-   "author": "E. W. Lewis",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Brown_Boobook_at_Dandeli%2C_Karnataka.jpg/1920px-Brown_Boobook_at_Dandeli%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Brown_Boobook_at_Dandeli,_Karnataka.jpg",
-   "author": "Drashokk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Foxtail_orchids_from_dandeli.jpg/1920px-Foxtail_orchids_from_dandeli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Foxtail_orchids_from_dandeli.jpg",
-   "author": "Chinmayisk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Greater_racket-tailed_Drongo_at_Dandeli%2C_Karnataka.jpg/1920px-Greater_racket-tailed_Drongo_at_Dandeli%2C_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Greater_racket-tailed_Drongo_at_Dandeli,_Karnataka.jpg",
-   "author": "Drashokk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Malabar-pied_Hornbill_at_Dandeli%2C_Karnataka_05.jpg/1920px-Malabar-pied_Hornbill_at_Dandeli%2C_Karnataka_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Malabar-pied_Hornbill_at_Dandeli,_Karnataka_05.jpg",
-   "author": "Drashokk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
    "from": "Wikimedia Commons"
   }
  ],
@@ -13042,15 +8374,6 @@ window.PHOTOS = {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kuli_magod_falls.jpg/1920px-Kuli_magod_falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Kuli_magod_falls.jpg",
    "author": "Mr Sangamesh pallakki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kavadikeri.jpg/1920px-Kavadikeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kavadikeri.jpg",
-   "author": "Sangamesh pallakki",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2020,
@@ -13101,24 +8424,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/A_Senior_Indian_couple_on_a_scooty.jpg/1920px-A_Senior_Indian_couple_on_a_scooty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Senior_Indian_couple_on_a_scooty.jpg",
-   "author": "Ashuagni",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Gokarna_Bus_Stand_IMG_20181130_111110.jpg/1920px-Gokarna_Bus_Stand_IMG_20181130_111110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gokarna_Bus_Stand_IMG_20181130_111110.jpg",
-   "author": "Ambadyanands",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
    "from": "Wikimedia Commons"
   }
  ],
@@ -13171,24 +8476,6 @@ window.PHOTOS = {
  ],
  "karwar-rabindranath-tagore-beach": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/KW23-0797-Karwar-RockGarden-CelebrationSculpture1_3D.jpg/1920px-KW23-0797-Karwar-RockGarden-CelebrationSculpture1_3D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KW23-0797-Karwar-RockGarden-CelebrationSculpture1_3D.jpg",
-   "author": "VasuVR",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Majali_Beach%2C_Devabhaga%2C_Karwar.jpg/1920px-Majali_Beach%2C_Devabhaga%2C_Karwar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Majali_Beach,_Devabhaga,_Karwar.jpg",
-   "author": "Kondephy",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Glazing_Rays_on_Rabindranath_Tagore_Beach%2C_Karwar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "page": "https://commons.wikimedia.org/wiki/File:Glazing_Rays_on_Rabindranath_Tagore_Beach,_Karwar.jpg",
    "author": "OmWiki101",
@@ -13204,15 +8491,6 @@ window.PHOTOS = {
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "year": 2013,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Karwar%2C_India_%28Unsplash%29.jpg/1920px-Karwar%2C_India_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Karwar,_India_(Unsplash).jpg",
-   "author": "Bharathi Raja raasa",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2016,
    "from": "Wikimedia Commons"
   }
  ],
@@ -13300,15 +8578,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2016,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kali_River_Karwar_Karnataka_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kali_River_Karwar_Karnataka_India.jpg",
-   "author": "solarisgirl from pune, india",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2013,
    "from": "Wikimedia Commons"
   }
  ],
@@ -13435,33 +8704,6 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2022,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sahasr_linga_sirsi.jpg/1920px-Sahasr_linga_sirsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Sahasr_linga_sirsi.jpg",
-   "author": "Prash146",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/River_side_%2848014336836%29.jpg/1920px-River_side_%2848014336836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:River_side_(48014336836).jpg",
-   "author": "solarisgirl",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bridge_%2848014347653%29.jpg/1920px-Bridge_%2848014347653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bridge_(48014347653).jpg",
-   "author": "solarisgirl",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2019,
-   "from": "Wikimedia Commons"
   }
  ],
  "banavasi-madhukeshwara-temple": [
@@ -13560,15 +8802,6 @@ window.PHOTOS = {
  ],
  "sharavathi-backwaters-honnavar": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg/1920px-PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg",
-   "author": "Sourabh.biswas003",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_13.jpg/1920px-PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_13.jpg",
    "author": "Sourabh.biswas003",
@@ -13587,17 +8820,8 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_12.jpg/1920px-PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_12.jpg",
-   "author": "Sourabh.biswas003",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_08.jpg/1920px-PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar,_Kasarkoda,_Karnataka_581342_08.jpg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg/1920px-PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:PXL_20260104_053515762.MP_Honnavar_Backwater_Boating_at_Badagani_River_and_Mangrove_Forest_25.jpg",
    "author": "Sourabh.biswas003",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -13616,30 +8840,12 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/IMG_beach1234.jpg/1920px-IMG_beach1234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:IMG_beach1234.jpg",
-   "author": "Vikram singh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Apsarakonda_Falls.jpg/1920px-Apsarakonda_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Apsarakonda_Falls.jpg",
    "author": "Tiruka.yatrika",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Apsarkonda_Beach.jpg/1920px-Apsarkonda_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Apsarkonda_Beach.jpg",
-   "author": "Akasmita",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
    "from": "Wikimedia Commons"
   },
   {
@@ -13669,35 +8875,6 @@ window.PHOTOS = {
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "year": 2017,
-   "from": "Wikimedia Commons"
-  }
- ],
- "bhatkal-jain-basadis-and-old-town": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bhatkal_Taluk.png/1920px-Bhatkal_Taluk.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bhatkal_Taluk.png",
-   "author": "FakeInfoDetector",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ganeshotsava_Bailuru%2CBhatkal.jpg/1920px-Ganeshotsava_Bailuru%2CBhatkal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ganeshotsava_Bailuru,Bhatkal.jpg",
-   "author": "Devendradevadiga",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2017,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Anjuman_Institute_of_Technology_and_Management%2C_Bhatkal.jpg/1920px-Anjuman_Institute_of_Technology_and_Management%2C_Bhatkal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Anjuman_Institute_of_Technology_and_Management,_Bhatkal.jpg",
-   "author": "Shrishailbhat",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2016,
    "from": "Wikimedia Commons"
   }
  ],
@@ -13748,6 +8925,64 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
+ "vittala-temple-hampi": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hampi%2C_Vittala_Temple%2C_chariot_%289881832023%29.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=47414138",
+   "author": "Arian Zwegers from Brussels, Belgium",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/THE_STONE_CHARIOT%2C_HAMPI_01.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=72596972",
+   "author": "Naveekadamphotography",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stone_Chariot_Hampi.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=51345313",
+   "author": "Manoj kulal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
+ "hemakuta-hill-hampi": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/An_unknown_temple_at_the_sunsetpoint_of_Hemakuta_hill_%2802%29.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153320294",
+   "author": "iMahesh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/An_unknown_temple_at_the_sunsetpoint_of_Hemakuta_hill_%2801%29.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153320295",
+   "author": "iMahesh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Temples_and_Mandapas_on_Hemakuta_hill_complex.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153320981",
+   "author": "iMahesh",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
  "lotus-mahal-zenana-enclosure-hampi": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg/1920px-Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13795,84 +9030,50 @@ window.PHOTOS = {
    "from": "Wikimedia Commons"
   }
  ],
- "matanga-hill-hampi": [
+ "elephant-stables-hampi": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Between_North_Mandapa_and_Garbhagriha_of_Hazara_Rama_Temple.jpg/1920px-Between_North_Mandapa_and_Garbhagriha_of_Hazara_Rama_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Between_North_Mandapa_and_Garbhagriha_of_Hazara_Rama_Temple.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Panorama_of_Elephant_Stables%2C_Hampi.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153356148",
    "author": "iMahesh",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Perspective_view_of_North_Mandapa_in_Hazara_Rama_Temple.jpg/1920px-Perspective_view_of_North_Mandapa_in_Hazara_Rama_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Perspective_view_of_North_Mandapa_in_Hazara_Rama_Temple.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Flat_Elevation_of_Sri_Parshwanatha_Jaina_Basadi_near_Elephant_stables.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153358301",
    "author": "iMahesh",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/A_Mandapa_to_the_West_of_Garbhagriha_in_Hazara_Rama_Temple.jpg/1920px-A_Mandapa_to_the_West_of_Garbhagriha_in_Hazara_Rama_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_Mandapa_to_the_West_of_Garbhagriha_in_Hazara_Rama_Temple.jpg",
-   "author": "iMahesh",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Elephant_Stable_%28Rear_view%29_%2C_Hampi_01.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=153307794",
+   "author": "Rohit14400",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
+  }
+ ],
+ "queens-bath-hampi": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Garbhagriha_of_Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg/1920px-Garbhagriha_of_Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Garbhagriha_of_Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg",
-   "author": "iMahesh",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Queen%27s_Bath_in_Hampi_-_Rupesh_Sarkar_-1.jpg",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=123028218",
+   "author": "Rupeshsarkar",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg/1920px-Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hazara_Rama_Temple_from_the_West_part_of_the_complex.jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "year": null,
+   "from": "Openverse (wikimedia)"
   }
  ],
  "hampi-bazaar": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Closeup_of_Elephant_Stables%2C_Hampi.jpg/1920px-Closeup_of_Elephant_Stables%2C_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_Elephant_Stables,_Hampi.jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Complex_of_Virupaksha_Temple%2C_Hampi_%2801%29.jpg/1920px-Complex_of_Virupaksha_Temple%2C_Hampi_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(01).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg/1920px-Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Flat_elevation_of_Lotus_Mahal,_Hampi_(Closeup).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple%2C_Hampi_%2801%29.jpg/1920px-Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple%2C_Hampi_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple,_Hampi_(01).jpg",
    "author": "iMahesh",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -13902,33 +9103,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%E0%B0%B9%E0%B0%82%E0%B0%AA%E0%B0%BF_%E0%B0%A8%E0%B0%AE%E0%B1%82%E0%B0%A8%E0%B0%BE_%E0%B0%9A%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82.jpg/1920px-%E0%B0%B9%E0%B0%82%E0%B0%AA%E0%B0%BF_%E0%B0%A8%E0%B0%AE%E0%B1%82%E0%B0%A8%E0%B0%BE_%E0%B0%9A%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%B9%E0%B0%82%E0%B0%AA%E0%B0%BF_%E0%B0%A8%E0%B0%AE%E0%B1%82%E0%B0%A8%E0%B0%BE_%E0%B0%9A%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82.jpg",
-   "author": "Jaganeddala",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B2.jpg/1920px-%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B2.jpg",
-   "author": "Jaganeddala",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B22.jpg/1920px-%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%9A%E0%B1%80%E0%B0%A8_%E0%B0%B2%E0%B1%8B%E0%B0%B9_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81_-_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%A8%E0%B0%B6%E0%B0%BE%E0%B0%B22.jpg",
-   "author": "Jaganeddala",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E0%B0%A8%E0%B0%B5%E0%B1%80%E0%B0%A8_%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B0%BE%E0%B0%AF%E0%B1%81%E0%B0%97.jpg/1920px-%E0%B0%A8%E0%B0%B5%E0%B1%80%E0%B0%A8_%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B0%BE%E0%B0%AF%E0%B1%81%E0%B0%97.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:%E0%B0%A8%E0%B0%B5%E0%B1%80%E0%B0%A8_%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B0%BE%E0%B0%AF%E0%B1%81%E0%B0%97.jpg",
    "author": "Jaganeddala",
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -13967,15 +9141,6 @@ window.PHOTOS = {
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tungabhadra_Dam%2C_Hosur%2C_Karnataka_state_06.jpg/1920px-Tungabhadra_Dam%2C_Hosur%2C_Karnataka_state_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "page": "https://commons.wikimedia.org/wiki/File:Tungabhadra_Dam,_Hosur,_Karnataka_state_06.jpg",
-   "author": "A.Murali",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2023,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Tungabhadra_Dam%2C_Hosur%2C_Karnataka_state_05.jpg/1920px-Tungabhadra_Dam%2C_Hosur%2C_Karnataka_state_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tungabhadra_Dam,_Hosur,_Karnataka_state_05.jpg",
    "author": "A.Murali",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -14039,1084 +9204,6 @@ window.PHOTOS = {
    "licenseUrl": "",
    "year": 2008,
    "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mylara_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Mylara_4.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mylara_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Mylara_2.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mylara_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Mylara_5.jpg",
-   "author": "Manjunath Doddamani Gajendragad at English Wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  }
- ],
- "bagali-kalleshwara-temple": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG/1920px-Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalleshvara_temple_(1057_AD)_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Nandimantapa_(bull%27s_hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  }
- ],
- "monolithic-bull-nandi-hampi": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Closeup_of_Elephant_Stables%2C_Hampi.jpg/1920px-Closeup_of_Elephant_Stables%2C_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_Elephant_Stables,_Hampi.jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Complex_of_Virupaksha_Temple%2C_Hampi_%2801%29.jpg/1920px-Complex_of_Virupaksha_Temple%2C_Hampi_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(01).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg/1920px-Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Flat_elevation_of_Lotus_Mahal,_Hampi_(Closeup).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple%2C_Hampi_%2801%29.jpg/1920px-Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple%2C_Hampi_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ornate_Carvings_on_Garbhagriha_of_Hazara_Rama_Temple,_Hampi_(01).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1920px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "from": "Wikimedia Commons"
-  }
- ],
- "hampi-utsav": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lotus_Temple_Hampi.jpg/1920px-Lotus_Temple_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lotus_Temple_Hampi.jpg",
-   "author": "Debkanta99",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg/1920px-The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg",
-   "author": "Mbigul",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Old_stone_ruins_and_rocky_paths_of_Hampi.jpg/1920px-Old_stone_ruins_and_rocky_paths_of_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Old_stone_ruins_and_rocky_paths_of_Hampi.jpg",
-   "author": "Mbigul",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/VIEW_OF_HAMPI.jpg/1920px-VIEW_OF_HAMPI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:VIEW_OF_HAMPI.jpg",
-   "author": "Dipakguruji",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hampi_2022_sunset.jpg/1920px-Hampi_2022_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hampi_2022_sunset.jpg",
-   "author": "Nrr1729",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2022,
-   "from": "Wikimedia Commons"
-  }
- ],
- "kalleshwara-temple-hire-hadagali": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG/1920px-Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Kalleshvara_temple_(1057_AD)_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Nandimantapa_(bull%27s_hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gol-gumbaz": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_12.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_12.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_08.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_08.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_06.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_06.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_01.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_01.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gol_Gumbaz%2C_Bijapur_1.jpg/1920px-Gol_Gumbaz%2C_Bijapur_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_Bijapur_1.jpg",
-   "author": "Rangan Datta Wiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "ibrahim-rauza": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_18.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_18.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_17.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_17.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_16.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_16.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "bara-kaman": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Bara_Kaman_2.jpg/1920px-Bara_Kaman_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman_2.jpg",
-   "author": "Rangan Datta Wiki",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_27.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_27.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_26.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_26.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_25.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_25.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_24.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_24.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "vijayapura-fort": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/GolGumbaz2.jpg/1920px-GolGumbaz2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:GolGumbaz2.jpg",
-   "author": "Ashwatham at English Wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2004,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/BarakamanDSC03712.JPG/1920px-BarakamanDSC03712.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:BarakamanDSC03712.JPG",
-   "author": "Ksprabhukumar37",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2011,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Asar_mahal_01.jpg/1920px-Asar_mahal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Asar_mahal_01.jpg",
-   "author": "Akshatha",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ibrahim_Rouza.jpg/1920px-Ibrahim_Rouza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rouza.jpg",
-   "author": "Akshatha",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "year": 2012,
-   "from": "Wikimedia Commons"
-  }
- ],
- "almatti-dam": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Samarpane_The_Golden_hour.jpg/1920px-Samarpane_The_Golden_hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Samarpane_The_Golden_hour.jpg",
-   "author": "SoumyaKammar4",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Almatti_Dam_26.jpg/1920px-Almatti_Dam_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_26.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Almatti_Dam_20.jpg/1920px-Almatti_Dam_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_20.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Almatti_Dam_21.jpg/1920px-Almatti_Dam_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_21.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Almatti_Dam_27.jpg/1920px-Almatti_Dam_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_27.jpg",
-   "author": "Akshatha Inamdar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  }
- ],
- "basavana-bagewadi": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Kudalasangama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Kudalasangama_3.jpg",
-   "author": "Manjunath Doddamani Gajendragad at en.wikipedia",
-   "license": "Public domain",
-   "licenseUrl": "",
-   "year": 2008,
-   "from": "Wikimedia Commons"
-  }
- ],
- "jama-masjid-vijayapura": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_28.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_28.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_27.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_27.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_24.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_24.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_22.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_22.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_21.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_21.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "gagan-mahal": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gagan_Mahal%2C_a_national_heritage_in_Bijapur_02.jpg/1920px-Gagan_Mahal%2C_a_national_heritage_in_Bijapur_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal,_a_national_heritage_in_Bijapur_02.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gagan_Mahal_Bijapura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal_Bijapura.jpg",
-   "author": "SWE-Yaatrik",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Street_vendors_in_Karnataka_%2844106%29.jpg/1920px-Street_vendors_in_Karnataka_%2844106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Street_vendors_in_Karnataka_(44106).jpg",
-   "author": "Shagil Kannur",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Street_vendors_in_Karnataka_%2812253%29.jpg/1920px-Street_vendors_in_Karnataka_%2812253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Street_vendors_in_Karnataka_(12253).jpg",
-   "author": "Shagil Kannur",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Street_vendors_in_Karnataka.jpg/1920px-Street_vendors_in_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Street_vendors_in_Karnataka.jpg",
-   "author": "Shagil Kannur",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "jod-gumbaz": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bijapur_-_Jod_Gumbaz.jpg/1920px-Bijapur_-_Jod_Gumbaz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Bijapur_-_Jod_Gumbaz.jpg",
-   "author": "Venkygrams",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2018,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_20.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_20.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_11.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_11.jpg",
-   "author": "Pinakpani",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "yadgir-fort": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Yadgir_Fort.png/1920px-Yadgir_Fort.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Yadgir_Fort.png",
-   "author": "Asim Rasool",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2021,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Yadgir_town_view_from_fort.jpg/1920px-Yadgir_town_view_from_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Yadgir_town_view_from_fort.jpg",
-   "author": "Mahesh d k",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2014,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lafzon_ki_Mahek_written_by_Dr_Rafeeq_Saudagar_%28Yadgir%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Lafzon_ki_Mahek_written_by_Dr_Rafeeq_Saudagar_(Yadgir).jpg",
-   "author": "Dr Rafeeq Saudagar",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Yadagiri_Railway_Station_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Yadagiri_Railway_Station_(2010).jpg",
-   "author": "Dushan7k",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mylapura_hill%2C_Yadagiri_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Mylapura_hill,_Yadagiri_(2010).jpg",
-   "author": "Dushan7k",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2010,
-   "from": "Wikimedia Commons"
-  }
- ],
- "basavasagar-narayanpur-dam": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Narayanpura_Dam_Krishna_River_Karnataka_India.jpg/1920px-Narayanpura_Dam_Krishna_River_Karnataka_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Narayanpura_Dam_Krishna_River_Karnataka_India.jpg",
-   "author": "Vraj Acharya, WELL Labs",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2025,
-   "from": "Wikimedia Commons"
-  }
- ],
- "map-museum-of-art-photography": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Entrance_of_Museum_of_Art_and_Photography_Bangalore.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=150927433",
-   "author": "Saiphani02",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/A_view_of_a_gallery_in_MAP.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=134670203",
-   "author": "Arjunaraoc",
-   "license": "CC0",
-   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Plate_with_map_of_Japan%2C_Japan%2C_Arita_region%2C_Saga%2C_1800-1868%2C_porcelain_with_cobalt_decoration_-_Asian_Art_Museum_of_San_Francisco_-_DSC01492.JPG",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=37194979",
-   "author": "Daderot",
-   "license": "CC0",
-   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "jawaharlal-nehru-planetarium-bengaluru": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jawaharlal_Nehru_Planetarium%2C_Bengaluru.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=14652063",
-   "author": "Rajeshodayanchal at Malayalam Wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Jawaharlal_Nehru_Planetarium%2C_Bangalore_02.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=112779445",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Jawaharlal_Nehru_Planetarium%2C_Bangalore_06.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=112779454",
-   "author": "Gpkp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "mullayanagiri": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Peaks_of_Mullayanagiri.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=87422713",
-   "author": "Nagmys12",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/View_of_Mullayanagiri_and_Bababudangiri%2C_Chikkamagaluru.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=49753338",
-   "author": "Ashwin Geet Dsa",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Chikkamagaluru_as_seen_from_Mullayanagiri_-_panoramio.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=58681515",
-   "author": "Likhith N.P",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "omkareshwara-temple-madikeri": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=152813897",
-   "author": "Craftofolio.media",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Omkareshwara_Temple%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153218325",
-   "author": "Craftofolio.media",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "talacauvery": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Talacauvery_AJT_Johnsingh.JPG",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=62714583",
-   "author": "A. J. T. Johnsingh, WWF-India and NCF",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "gaddige-rajas-tombs": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Raja%27s_Tomb%2C_Madikeri%2C_Kodagu_%28Coorg%29%2C_Karnataka%2C_India.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=152814023",
-   "author": "Craftofolio.media",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Raja%27s_Tomb%2C_Madikeri%2C_Kodagu%2C_Karnataka%2C_India.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=152814127",
-   "author": "Craftofolio.media",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GADDIGE%27S_%28_Coorg_at_Madekeri_%29.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=72870032",
-   "author": "Wilsonraj1976",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "kolaramma-temple-kolar": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/View_from_the_rear_of_the_Kolaramma_Temple_at_Kolar.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=27811810",
-   "author": "Shailesh.patil",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Profile_of_the_Kolaramma_Temple_complex_at_Kolar.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=21299805",
-   "author": "Hariharan Arunachalam ( NIC )",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Close_up_view_of_open_entrance_mantapa_in_the_Kolaramma_Temple_at_Kolar.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=21299803",
-   "author": "Hariharan Arunachalam ( NIC )",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "virupakshi-temple-mulbagal": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/KAKV379-Virupakshi-Fort-Entrance-with_VirupakshaTemple_3D.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=141367216",
-   "author": "VasuVR",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "bethamangala-reservoir": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bethamangala_Reservoir_backwaters%2C_Sri_Lakshmi_Venkateshwara_Swamy_Temple%2C_Bangaru_Tirupathi.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=105283628",
-   "author": "Vijethnbharadwaj",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "melody-world-wax-museum-mysuru": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Melody_World_Wax_Museum_at_Mysore.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=107050323",
-   "author": "Melodyworld",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "happy-man-park-mysuru": [
-  {
-   "src": "https://cdn.stocksnap.io/img-thumbs/960w/QBTSCYCIZE.jpg",
-   "page": "https://stocksnap.io/photo/relaxed-man-QBTSCYCIZE",
-   "author": "Bruce Mars",
-   "license": "CC0",
-   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "year": null,
-   "from": "Openverse (stocksnap)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/HK_Happy_Valley_Tsui_Man_Street_Car_Park_n_Mazda_Premacy.JPG",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=4844076",
-   "author": "ShingBoning",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "mysuru-rail-museum": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mysuru_Rail_Museum_entrance.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=91841265",
-   "author": "Cleanrailwaymysuru",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Mysuru_rail_museum_entrance.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=149423758",
-   "author": "KeralianEditor",
-   "license": "CC0",
-   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Mysuru_Rail_Museum_-_IMG20240125142432.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=148483136",
-   "author": "Ranjithsiji",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "kavaledurga-fort": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Kavaledurga_Fort%2C_Shivamogga_District%2C_Karnataka%2C_India_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=174897445",
-   "author": "Theroyal ram",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kavaledurga_Fort%2C_Shivamogga_District%2C_Karnataka%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=174897447",
-   "author": "Theroyal ram",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "ikkeri-aghoreshwara-temple": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Yali_balustrade_in_Aghoreshwara_Temple_in_Ikkeri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=17280908",
-   "author": "Dineshkannambadi",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/View_from_the_Nandi_mantapa_in_the_Aghoreshwara_temple_at_Ikkeri.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=4122131",
-   "author": "Dineshkannambadi (talk) / Dineshkannambadi at en.wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Granite_pillars_in_hall_%28mantapa%29_of_Aghoreshwara_Temple_in_Ikkeri.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=17280907",
-   "author": "Dineshkannambadi (talk)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "kundadri-hill": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Grass_sample_in_Kundadri_hill.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=49541667",
-   "author": "Chidambara",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "anegudde-vinayaka-temple": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Anegudde_Sri_Vinayaka_Temple_22_08_46_945000.jpeg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=157489302",
-   "author": "Yakshitha",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Anegudde_Sri_Vinayaka_Temple_22_08_26_260000.jpeg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=157489292",
-   "author": "Yakshitha",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Anegudde_Sri_Vinayaka_Temple_22_08_37_641000.jpeg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=157489294",
-   "author": "Yakshitha",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "vittala-temple-hampi": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/THE_STONE_CHARIOT%2C_HAMPI_01.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=72596972",
-   "author": "Naveekadamphotography",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hampi%2C_Vittala_Temple%2C_chariot_%289881832023%29.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=47414138",
-   "author": "Arian Zwegers from Brussels, Belgium",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stone_Chariot_Hampi.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=51345313",
-   "author": "Manoj kulal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "hemakuta-hill-hampi": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/An_unknown_temple_at_the_sunsetpoint_of_Hemakuta_hill_%2802%29.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153320294",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/An_unknown_temple_at_the_sunsetpoint_of_Hemakuta_hill_%2801%29.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153320295",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Temples_and_Mandapas_on_Hemakuta_hill_complex.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153320981",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "elephant-stables-hampi": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Panorama_of_Elephant_Stables%2C_Hampi.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153356148",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Elephant_Stable_%28Rear_view%29_%2C_Hampi_01.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153307794",
-   "author": "Rohit14400",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  },
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Flat_Elevation_of_Sri_Parshwanatha_Jaina_Basadi_near_Elephant_stables.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=153358301",
-   "author": "iMahesh",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
-  }
- ],
- "queens-bath-hampi": [
-  {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Queen%27s_Bath_in_Hampi_-_Rupesh_Sarkar_-1.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=123028218",
-   "author": "Rupeshsarkar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
   }
  ],
  "hazara-rama-temple-hampi": [
@@ -15226,15 +9313,298 @@ window.PHOTOS = {
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
    "year": null,
    "from": "Openverse (wikimedia)"
+  }
+ ],
+ "hampi-utsav": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lotus_Temple_Hampi.jpg/1920px-Lotus_Temple_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Lotus_Temple_Hampi.jpg",
+   "author": "Debkanta99",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
   },
   {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/16th_century_Pattabhirama_temple%2C_Hampi_Hindu_monuments_Karnataka.jpg",
-   "page": "https://commons.wikimedia.org/w/index.php?curid=62803993",
-   "author": "Ms Sarah Welch",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg/1920px-The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_calm_water_of_the_Tungabhadra_River_at_Hampi.jpg",
+   "author": "Mbigul",
    "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "year": null,
-   "from": "Openverse (wikimedia)"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2022,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Old_stone_ruins_and_rocky_paths_of_Hampi.jpg/1920px-Old_stone_ruins_and_rocky_paths_of_Hampi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_stone_ruins_and_rocky_paths_of_Hampi.jpg",
+   "author": "Mbigul",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2022,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/VIEW_OF_HAMPI.jpg/1920px-VIEW_OF_HAMPI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:VIEW_OF_HAMPI.jpg",
+   "author": "Dipakguruji",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2022,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hampi_2022_sunset.jpg/1920px-Hampi_2022_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hampi_2022_sunset.jpg",
+   "author": "Nrr1729",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2022,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "kalleshwara-temple-hire-hadagali": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG/1920px-Kalleshvara_temple_%281057_AD%29_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalleshvara_temple_(1057_AD)_at_Hire_Hadagali.JPG",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Nandimantapa_%28bull%27s_hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nandimantapa_(bull%27s_hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Open_mantapa_%28hall%29_in_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Open_mantapa_(hall)_in_Kalleshvara_temple_at_Hire_Hadagali.JPG",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG/1920px-Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ornate_porch_entrance_into_Kalleshvara_temple_at_Hire_Hadagali.JPG",
+   "author": "Dineshkannambadi",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "year": 2012,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "gol-gumbaz": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_12.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_12.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_08.jpg/1920px-Gol_Gumbaz%2C_the_mausoleum_of_Mohammed_Adil_Shah%2C_in_Vijaypura_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_the_mausoleum_of_Mohammed_Adil_Shah,_in_Vijaypura_08.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gol_Gumbaz%2C_Bijapur_1.jpg/1920px-Gol_Gumbaz%2C_Bijapur_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_Gumbaz,_Bijapur_1.jpg",
+   "author": "Rangan Datta Wiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "ibrahim-rauza": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_24.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg/1920px-Ibrahim_Rauza_complex%2C_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrahim_Rauza_complex,_structure_of_Indo-Islamic_monuments_of_the_Adil_Shahi_dynasty_19.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "bara-kaman": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Bara_Kaman_2.jpg/1920px-Bara_Kaman_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman_2.jpg",
+   "author": "Rangan Datta Wiki",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_27.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_27.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_26.jpg/1920px-Bara_Kaman%2C_a_heritage_monument_in_Bijapur%2C_Karnataka_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bara_Kaman,_a_heritage_monument_in_Bijapur,_Karnataka_26.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "almatti-dam": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Almatti_Dam_26.jpg/1920px-Almatti_Dam_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_26.jpg",
+   "author": "Akshatha Inamdar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2014,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Almatti_Dam_20.jpg/1920px-Almatti_Dam_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Almatti_Dam_20.jpg",
+   "author": "Akshatha Inamdar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2014,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "jama-masjid-vijayapura": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_28.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_28.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jama_Masjid_complex_in_Bijapur%2C_Karnataka_27.jpg/1920px-Jama_Masjid_complex_in_Bijapur%2C_Karnataka_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_complex_in_Bijapur,_Karnataka_27.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "gagan-mahal": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gagan_Mahal%2C_a_national_heritage_in_Bijapur_02.jpg/1920px-Gagan_Mahal%2C_a_national_heritage_in_Bijapur_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal,_a_national_heritage_in_Bijapur_02.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gagan_Mahal_Bijapura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gagan_Mahal_Bijapura.jpg",
+   "author": "SWE-Yaatrik",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2021,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "jod-gumbaz": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bijapur_-_Jod_Gumbaz.jpg/1920px-Bijapur_-_Jod_Gumbaz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bijapur_-_Jod_Gumbaz.jpg",
+   "author": "Venkygrams",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2018,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_22.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg/1920px-Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tombs_in_Jod_Gumbaz_complex_in_Bijapur_21.jpg",
+   "author": "Pinakpani",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "yadgir-fort": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Yadgir_Fort.png/1920px-Yadgir_Fort.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yadgir_Fort.png",
+   "author": "Asim Rasool",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2021,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Yadgir_town_view_from_fort.jpg/1920px-Yadgir_town_view_from_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yadgir_town_view_from_fort.jpg",
+   "author": "Mahesh d k",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2014,
+   "from": "Wikimedia Commons"
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lafzon_ki_Mahek_written_by_Dr_Rafeeq_Saudagar_%28Yadgir%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lafzon_ki_Mahek_written_by_Dr_Rafeeq_Saudagar_(Yadgir).jpg",
+   "author": "Dr Rafeeq Saudagar",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "year": 2010,
+   "from": "Wikimedia Commons"
+  }
+ ],
+ "basavasagar-narayanpur-dam": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Narayanpura_Dam_Krishna_River_Karnataka_India.jpg/1920px-Narayanpura_Dam_Krishna_River_Karnataka_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Narayanpura_Dam_Krishna_River_Karnataka_India.jpg",
+   "author": "Vraj Acharya, WELL Labs",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2025,
+   "from": "Wikimedia Commons"
   }
  ]
 };
