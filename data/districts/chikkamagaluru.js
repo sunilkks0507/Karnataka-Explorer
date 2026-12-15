@@ -596,7 +596,7 @@ KA.add({
       ],
       "time": "1-2 hrs",
       "timings": "Daylight hours. Not confirmed.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Aug-Dec",
       "effort": "Moderate",
       "fromBlr": "≈265 km (Karnataka Tourism)",
@@ -657,8 +657,8 @@ KA.add({
         "Bhadra reservoir boating"
       ],
       "time": "3-4 hrs for a safari",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Safari 6:30 to 8:30 am and 4 to 6 pm daily (Holidify)",
+      "entry": "Jeep ₹400 per person for a group of 6; bus ₹300 per person for a group of 25 (Holidify)",
       "best": "Nov-May",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -673,6 +673,10 @@ KA.add({
         [
           "Safari timings, fees and booking",
           "Not confirmed. Check the official Bhadra Tiger Reserve announcements. Wikipedia says the reserve covers about 892 sq km. Karnataka Tourism says over 30 tigers and 20 leopards live there."
+        ],
+        [
+          "Safari times and prices",
+          "Only Holidify states these and it may be out of date. Confirm with the Bhadra Tiger Reserve office or Forest Department before you go."
         ]
       ],
       "mapQuery": "Muthodi Bhadra Tiger Reserve, Chikkamagaluru, Karnataka",
@@ -697,6 +701,10 @@ KA.add({
         [
           "Wikipedia, Bhadra Wildlife Sanctuary",
           "https://en.wikipedia.org/wiki/Bhadra_Wildlife_Sanctuary"
+        ],
+        [
+          "Holidify, Bhadra Wildlife Sanctuary",
+          "https://www.holidify.com/places/chikmagalur/bhadra-wildlife-sanctuary-sightseeing-1570.html"
         ]
       ],
       "top": true,
@@ -868,8 +876,8 @@ KA.add({
         "Gateway to Horanadu and Kudremukh"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈310 km (Wikipedia)",
@@ -933,8 +941,8 @@ KA.add({
         "Udbhava Ganapathi temple nearby"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -983,8 +991,8 @@ KA.add({
         "Quiet setting near Bhadra"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed. 50 km from Shivamogga on NH 206 (Wikipedia).",
@@ -1041,8 +1049,8 @@ KA.add({
         "Quiet roadside stop"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1090,8 +1098,8 @@ KA.add({
         "Hill views"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Plan for daylight hours; forest-managed hills may restrict entry times.",
+      "entry": "Not confirmed. A forest entry or parking fee may apply; ask at the check post.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1138,8 +1146,8 @@ KA.add({
         "Town stop"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Museums usually keep daytime hours and close one day a week; call or ask locally first.",
+      "entry": "Not confirmed. Small museums charge a nominal fee or none; ask at the counter.",
       "best": "All year",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1185,8 +1193,8 @@ KA.add({
         "Close to town"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "All year",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1244,8 +1252,8 @@ KA.add({
         "Bhadra River bank"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1297,8 +1305,8 @@ KA.add({
         "Swimming"
       ],
       "time": "Half a day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Operators set their own hours; book ahead and confirm.",
+      "entry": "Not confirmed. Activity prices are set by the operator and change by season; ask before booking.",
       "best": "Not confirmed",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1348,8 +1356,8 @@ KA.add({
         "Hillock temples"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Parks usually open morning to evening; ask locally.",
+      "entry": "Not confirmed. Municipal parks often charge a small ticket; ask at the gate.",
       "best": "All year",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1394,8 +1402,8 @@ KA.add({
         "Hoysala legend site"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1440,8 +1448,8 @@ KA.add({
         "Lake views"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Aug-Jan",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1500,7 +1508,7 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "Kemmangundi gardens are open 6 am to 6 pm (Karnataka Tourism). Trail hours not confirmed.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A forest entry or parking fee may apply; ask at the check post.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Kemmangundi is ≈246 km from Bengaluru (Karnataka Tourism).",
@@ -1555,8 +1563,8 @@ KA.add({
         "Waterfall in the monsoon"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Jul-Nov",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1611,8 +1619,8 @@ KA.add({
         "Boating (Karnataka Tourism)"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Oct-Feb",
       "fromHq": "≈11 km from Chikkamagaluru railway station (Karnataka Tourism)",
       "reach": "By Hirekolale Road from Chikkamagaluru town, about 11 km from the railway station (Karnataka Tourism).",
@@ -1766,8 +1774,8 @@ KA.add({
         "View over Kalasa town and valley"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Plan for daylight hours; forest-managed hills may restrict entry times.",
+      "entry": "Not confirmed. A forest entry or parking fee may apply; ask at the check post.",
       "best": "Oct-Feb",
       "fromHq": "Kalasa is ≈85 km from Chikkamagaluru (Wikipedia)",
       "reach": "In Kalasa town. Route not confirmed.",
@@ -1867,8 +1875,8 @@ KA.add({
         "Mixed Hoysala and Vijayanagara architecture"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Free (not confirmed)",
+      "timings": "7 am to 8 pm daily (india-guide.in, a third-party guide)",
+      "entry": "Free (india-guide.in)",
       "best": "Oct-Feb",
       "fromHq": "≈100 km from Chikkamagaluru (district page, existing entry)",
       "reach": "In Sringeri town, next to the Sharada Peetha.",
@@ -1884,6 +1892,10 @@ KA.add({
         [
           "Karnataka Tourism, Sringeri Sharada Peetham",
           "https://karnatakatourism.org/en/attractions/sringeri-sharada-peetham/"
+        ],
+        [
+          "india-guide.in, Sringeri timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/sringeri/timings"
         ]
       ],
       "verified": "15 Dec 2026"
@@ -1914,8 +1926,8 @@ KA.add({
         "Forest waterfall near Sringeri"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm daily (india-guide.in, a third-party guide)",
+      "entry": "₹10 (india-guide.in)",
       "best": "Jul-Dec",
       "fromHq": "Not confirmed",
       "reach": "By road near Sringeri.",
@@ -1931,6 +1943,10 @@ KA.add({
         [
           "Karnataka Tourism, Barkana Falls",
           "https://karnatakatourism.org/en/attractions/barkana-falls/"
+        ],
+        [
+          "india-guide.in, Sringeri timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/sringeri/timings"
         ]
       ],
       "verified": "15 Dec 2026"
@@ -1941,6 +1957,10 @@ KA.add({
         [
           "Access",
           "Not confirmed."
+        ],
+        [
+          "Hours and ticket price",
+          "Only a third-party guide states these. Confirm at the gate."
         ]
       ],
       "fromBlr": "Not confirmed",
@@ -1961,8 +1981,8 @@ KA.add({
         "Waterfall in Kudremukh forest"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm daily (india-guide.in, a third-party guide)",
+      "entry": "₹50 (india-guide.in)",
       "best": "Jul-Dec",
       "fromHq": "Not confirmed",
       "reach": "By road from Kalasa. Route not confirmed.",
@@ -1978,6 +1998,10 @@ KA.add({
         [
           "Karnataka Tourism, Kudremukh trek",
           "https://karnatakatourism.org/en/experiences/kudremukh-trek/"
+        ],
+        [
+          "india-guide.in, Sringeri timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/sringeri/timings"
         ]
       ],
       "verified": "15 Dec 2026"

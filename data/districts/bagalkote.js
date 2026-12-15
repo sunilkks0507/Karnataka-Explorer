@@ -129,8 +129,8 @@ KA.add({
         "Views of the cave cliff from the water's edge"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. The lake and temples are open-air and lie next to the Badami cave site (caves 9 am to 5:30 pm per Trawell); ask locally.",
+      "entry": "Not confirmed. No fee was listed for the lake itself; the caves nearby are ticketed.",
       "best": "Oct-Feb",
       "fromBlr": "≈589 km · about 9 hr",
       "fromHq": "≈30 km from Bagalkote town",
@@ -185,8 +185,8 @@ KA.add({
         "Panoramic view of the town and lake"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6:30 am to 5:30 pm (Incredible India, for Malegitti Shivalaya fort)",
+      "entry": "Not confirmed. Incredible India lists no fee; ASI sites at Badami charge a small ticket, so check at the gate.",
       "best": "Oct-Feb",
       "fromBlr": "≈589 km · about 9 hr",
       "fromHq": "≈30 km from Bagalkote town",
@@ -205,6 +205,10 @@ KA.add({
         [
           "Wikipedia, Badami",
           "https://en.wikipedia.org/wiki/Badami"
+        ],
+        [
+          "Incredible India, Malegitti Shivalaya Fort",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/malegitti-shivalaya-fort"
         ]
       ]
     },
@@ -236,8 +240,8 @@ KA.add({
         "Chalukya inscriptions"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm; closed on Fridays (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "fromBlr": "≈589 km · about 9 hr",
       "fromHq": "≈30 km from Bagalkote town",
@@ -255,6 +259,10 @@ KA.add({
         [
           "Tusk Travel, Badami Cave Temples",
           "https://www.tusktravel.com/blog/?p=8306"
+        ],
+        [
+          "Incredible India, Badami Archaeological Museum",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/archaeological-museum"
         ]
       ]
     },
@@ -264,6 +272,10 @@ KA.add({
         [
           "Entry fee and hours",
           "Way to India says fee sources differ and gives no hours. Check at the Durga temple ticket counter."
+        ],
+        [
+          "Aihole hours and fee",
+          "Incredible India says 6 am to 6 pm; Trawell says 9 am to 5 pm and a ₹5 ticket for one temple group. Way to India gives ₹20 to ₹30. Check at the ticket counter."
         ]
       ],
       "effort": "Easy",
@@ -290,7 +302,7 @@ KA.add({
         "ASI museum in the Durga complex"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed (ASI site; Way to India gives no hours)",
+      "timings": "6 am to 6 pm (Incredible India)",
       "entry": "About ₹20 to ₹30 for Indians and about ₹300 for foreigners (Way to India, which says sources differ)",
       "best": "Oct-Feb",
       "fromBlr": "≈590 km",
@@ -319,6 +331,14 @@ KA.add({
         [
           "Way to India, Badami Aihole Pattadakal (fees and timings)",
           "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
+        ],
+        [
+          "Incredible India, Aihole",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/aihole"
+        ],
+        [
+          "Trawell, Suryanarayana Gudi, Aihole",
+          "https://www.trawell.in/karnataka/aihole/suryanarayana-gudi"
         ]
       ]
     },
@@ -351,7 +371,7 @@ KA.add({
         "Short walk from the Durga temple complex"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
+      "timings": "Aihole monuments are listed as 6 am to 6 pm (Incredible India) or 9 am to 5 pm (Trawell)",
       "entry": "Not confirmed (likely covered by the Aihole ASI ticket)",
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
@@ -371,6 +391,10 @@ KA.add({
         [
           "Karnataka Tourism, Aihole",
           "https://karnatakatourism.org/tour-item/aihole/"
+        ],
+        [
+          "Incredible India, Aihole",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/aihole"
         ]
       ]
     },
@@ -471,7 +495,7 @@ KA.add({
         "Combine with Badami caves"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "6 am to 1 pm and 3 pm to 9 pm (Incredible India, Trawell)",
       "entry": "Free (not confirmed)",
       "best": "Oct-Feb",
       "fromBlr": "≈590 km · about 9 hr",
@@ -491,6 +515,14 @@ KA.add({
         [
           "Tusk Travel, Badami Cave Temples",
           "https://www.tusktravel.com/blog/?p=8306"
+        ],
+        [
+          "Incredible India, Banashankari Temple",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/banashankari-temple"
+        ],
+        [
+          "Trawell, Banashankari Temple, Badami",
+          "https://www.trawell.in/karnataka/badami/banashankari-temple"
         ]
       ]
     },
@@ -525,8 +557,8 @@ KA.add({
         "Papavinasha Tirtha"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 8 pm (Incredible India); Trawell lists no hours",
+      "entry": "Not confirmed. Incredible India and Trawell list no fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
       "reach": "Near Badami. Distance and transport were not confirmed. Ask for a taxi or auto in Badami.",
@@ -543,6 +575,10 @@ KA.add({
         [
           "Incredible India, Badami",
           "https://www.incredibleindia.gov.in/en/karnataka/badami"
+        ],
+        [
+          "Incredible India, Mahakuta Temples",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/mahakuta-temples"
         ]
       ]
     },
@@ -576,8 +612,8 @@ KA.add({
         "Ranna Stadium"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "≈60 km from Bagalkote (Wikipedia)",
       "reach": "By road from Bagalkote (about 60 km) or Jamkhandi (about 25 km).",
@@ -632,7 +668,7 @@ KA.add({
         "The river meeting point"
       ],
       "time": "1.5 hrs",
-      "timings": "Not confirmed",
+      "timings": "6 am to 6 pm (Incredible India)",
       "entry": "Free (not confirmed)",
       "fromBlr": "≈450 km (Karnataka Tourism)",
       "fromHq": "≈51 km from Bagalkote (Karnataka Tourism)",
@@ -692,8 +728,8 @@ KA.add({
         "Katti Kere lake garden"
       ],
       "time": "1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "≈90 km from Bagalkote (Wikipedia)",
       "reach": "By road from Bagalkote (about 90 km) or Mudhol (about 25 km).",
@@ -742,7 +778,7 @@ KA.add({
         "Shri Vijay Mahantesh math"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
       "entry": "Free",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
@@ -796,7 +832,7 @@ KA.add({
         "Megaliths on Meguti hill (Wikipedia district photo caption)",
         "Sunset views"
       ],
-      "timings": "Not confirmed (ASI site)",
+      "timings": "Not confirmed. Aihole monuments are listed as 6 am to 6 pm (Incredible India) or 9 am to 5 pm (Trawell); the Meguti hill path may close earlier.",
       "entry": "Not confirmed (Way to India says Aihole fees are about ₹20 to ₹30 for Indians and about ₹300 for foreigners)",
       "fromBlr": "≈590 km",
       "fromHq": "≈35 km from Badami (Aihole)",
@@ -819,6 +855,10 @@ KA.add({
         [
           "Way to India, Badami Aihole Pattadakal (fees and timings)",
           "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
+        ],
+        [
+          "Incredible India, Aihole",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/aihole"
         ]
       ]
     },
@@ -854,7 +894,7 @@ KA.add({
         "Turret on the roof, a step toward later towers",
         "Next to the Durga temple"
       ],
-      "timings": "Not confirmed (ASI site)",
+      "timings": "Aihole monuments are listed as 6 am to 6 pm (Incredible India) or 9 am to 5 pm (Trawell)",
       "entry": "Not confirmed (about ₹20 to ₹30 for Indians at Aihole per Way to India)",
       "fromBlr": "≈590 km",
       "fromHq": "≈35 km from Badami (Aihole)",
@@ -873,6 +913,10 @@ KA.add({
         [
           "Karnataka Tourism, Aihole",
           "https://karnatakatourism.org/tour-item/aihole/"
+        ],
+        [
+          "Incredible India, Aihole",
+          "https://www.incredibleindia.gov.in/en/karnataka/badami/aihole"
         ]
       ]
     },
@@ -966,7 +1010,7 @@ KA.add({
         "Best in the monsoon"
       ],
       "timings": "Daylight hours",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "≈3 km from Guledagudda town (Deccan Herald)",
       "reach": "Reach Guledagudda by road in Bagalkot district, then go about 3 km by the motorable road or the hill trek.",
@@ -1023,8 +1067,8 @@ KA.add({
         "Spring and seasonal waterfall",
         "Saptamatrike shrine"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "Between Kelur and Aihole (Aihole is ≈35 km from Badami)",
       "reach": "By road from Aihole or Kelur. The blogger describes a small hand-painted turn board, then a dirt road and a flagstone road that descends like a ghat.",
@@ -1075,8 +1119,8 @@ KA.add({
         "Krishna and Ghataprabha confluence",
         "Sangamanath temple"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
       "reach": "Not confirmed. The district website gives no route; ask in Jamkhandi or Bagalkote.",

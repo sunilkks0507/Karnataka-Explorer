@@ -448,8 +448,8 @@ KA.add({
         "The Chandralamba temple",
         "The Bhima river bank"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Distance not confirmed",
       "reach": "By road from Kalaburagi via Chittapur taluk. Exact route and distance Not confirmed. Use a cab.",
       "tips": [
@@ -504,8 +504,8 @@ KA.add({
         "Where the Raya Asoko relief was found",
         "Short hop from Sannati"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Distance not confirmed",
       "reach": "3 km from Sannati. Nalwar is the nearest railway station (about 19 km) and Chittapur the nearest city (Wikipedia). Use a cab from Kalaburagi.",
       "tips": [
@@ -564,8 +564,8 @@ KA.add({
         "The Uttaradi Math and Jayatirtha brindavana",
         "The Kagina river bank"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "≈40 km south-east of Kalaburagi",
       "reach": "By road, about 40 km from Kalaburagi and 18 km from Sedam (Wikipedia). Use a cab or state bus.",
       "tips": [
@@ -620,7 +620,7 @@ KA.add({
         "The Bhima-Amarja confluence",
         "The Audumbar tree and Nirguna Math"
       ],
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "fromHq": "Distance not confirmed",
       "reach": "State buses run from Kalaburagi (Wikipedia). Ganagapur Road railway station is 22 km away (district website). Kalaburagi airport is about 52 km away (Wikipedia).",
@@ -676,8 +676,8 @@ KA.add({
         "The island",
         "Forest around the dam"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "fromHq": "Distance not confirmed",
       "reach": "By road via Chincholi taluk. Distance and route Not confirmed.",
       "tips": [
@@ -699,8 +699,8 @@ KA.add({
     },
     {
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually have fixed visiting hours and may need a Forest Department permit or ticket; ask the local forest office before going.",
+      "entry": "Not confirmed. Ask the local forest office about fees and permits.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -755,8 +755,8 @@ KA.add({
     },
     {
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen by day and mostly in or after the monsoon; ask locally about access.",
+      "entry": "Not confirmed. Ask locally whether any fee applies.",
       "best": "Aug-Oct (not confirmed)",
       "effort": "Moderate",
       "tips": [
@@ -803,8 +803,8 @@ KA.add({
     },
     {
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Treat as a daylight visit and avoid the heat of the day; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any fee or permission applies.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -851,8 +851,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -903,8 +903,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -952,8 +952,8 @@ KA.add({
     },
     {
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -1001,8 +1001,8 @@ KA.add({
     },
     {
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -1053,8 +1053,8 @@ KA.add({
     },
     {
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Treat as a daylight visit and avoid the heat of the day; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any fee or permission applies.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [

@@ -310,8 +310,8 @@ KA.add({
         "The water-filled cave passage",
         "The Narasimha sanctum"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "Distance not confirmed",
       "reach": "Near Bidar. Exact location and distance Not confirmed. Ask locally.",
       "tips": [
@@ -411,8 +411,8 @@ KA.add({
         "Watching inlay and engraving, if a workshop allows",
         "Buying small pieces from craftspeople"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally for opening hours.",
+      "entry": "Not confirmed. Ask locally for any fee.",
       "fromHq": "In the city",
       "reach": "Workshops are in Bidar town. Names and addresses Not confirmed. Ask at your hotel.",
       "tips": [
@@ -468,8 +468,8 @@ KA.add({
         "The 33 m Basava statue",
         "Caves carved in laterite rock"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Distance not confirmed",
       "reach": "By road from Bidar. Distance Not confirmed. MakeMyTrip calls Basavakalyan a day-trip option from the Kalaburagi side.",
       "tips": [
@@ -520,8 +520,8 @@ KA.add({
         "The jatra, if you time it",
         "Manik Prabhu temple nearby"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "≈60 km from Bidar (Wikipedia)",
       "reach": "On NH 50 and NH 65 with a Bidar to Kalaburagi rail line via Humnabad (Wikipedia).",
       "tips": [
@@ -593,7 +593,7 @@ KA.add({
     {
       "time": "1-2 hrs",
       "timings": "9 am to 5 pm (Incredible India)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb; Shivratri for crowds",
       "effort": "Easy",
       "tips": [
@@ -644,8 +644,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -699,7 +699,7 @@ KA.add({
     {
       "time": "30-60 min",
       "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -750,7 +750,7 @@ KA.add({
     {
       "time": "30 min",
       "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -796,7 +796,7 @@ KA.add({
     {
       "time": "30 min",
       "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -844,7 +844,7 @@ KA.add({
     {
       "time": "1 hr",
       "timings": "9 am to 6 pm (Karnataka Tourism, for the fort)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [

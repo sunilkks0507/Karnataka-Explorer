@@ -52,6 +52,10 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
+          "Temple entry",
+          "hampi.in lists ₹2 entry. Everything Everywhere lists the Virupaksha Temple as free. It is not on the single ticket with the Vittala Temple and Zenana Enclosure. Carry small change."
+        ],
+        [
           "Opening hours",
           "Karnataka Tourism lists 6 am to 1 pm and 5 pm to 9 pm. hampi.in says sunrise to sunset. Ask at the gate."
         ],
@@ -85,7 +89,7 @@ KA.add({
       ],
       "time": "1-1.5 hrs",
       "timings": "6 am to 1 pm and 5 pm to 9 pm (Karnataka Tourism). hampi.in says sunrise to sunset.",
-      "entry": "Free. ₹50 for a still camera, ₹500 for a movie camera (hampi.in).",
+      "entry": "Free for the temple in most sources. hampi.in lists ₹2 at the gate. ₹50 for a still camera, ₹500 for a movie camera (hampi.in).",
       "fromHq": "≈13 km from Hosapete",
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi and get down at the temple.",
       "tips": [
@@ -111,6 +115,10 @@ KA.add({
         [
           "Vijayanagara district website, tourist places",
           "https://vijayanagara.nic.in/en/tourist-places/"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -119,8 +127,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Entry fee",
-          "hampi.in gives ₹30 and ₹500. ASI fees have been revised before, so check the ticket counter."
+          "Ticket fee",
+          "hampi.in gives ₹30 for Indians and ₹500 for others, valid the same day for the Vittala Temple, Zenana Enclosure, Lotus Mahal and Elephant Stables. Everything Everywhere gives ₹40. ASI fees get revised, so confirm at the counter."
         ],
         [
           "Battery vehicle",
@@ -182,6 +190,10 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -229,6 +241,14 @@ KA.add({
         [
           "Wikipedia, Vijayanagara district",
           "https://en.wikipedia.org/wiki/Vijayanagara_district"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -275,6 +295,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -331,6 +359,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -339,8 +375,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Entry fee and timings",
-          "The sources used here do not give a separate fee or hours for the enclosure. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ]
       ],
       "effort": "Easy",
@@ -367,8 +403,8 @@ KA.add({
         "Views to the Lotus Mahal side"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Sunrise to sunset (hampi.in says Hampi sites are open sunrise to sunset)",
-      "entry": "Not confirmed. hampi.in gives no separate fee for the Royal Enclosure.",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "fromHq": "≈13 km from Hosapete",
       "reach": "Reach Hampi first, then go on by bicycle, auto or on foot. Exact distance from the bazaar is not confirmed. Check a map.",
       "tips": [
@@ -393,6 +429,14 @@ KA.add({
         [
           "hampi.in, tour cost and budget",
           "https://hampi.in/hampi-tour-cost-and-budget"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -401,8 +445,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Ticket",
-          "ASI fees may have changed. Check at the counter."
+          "Ticket fee",
+          "hampi.in gives ₹30 for Indians and ₹500 for others, valid the same day for the Vittala Temple, Zenana Enclosure, Lotus Mahal and Elephant Stables. Everything Everywhere gives ₹40. ASI fees get revised, so confirm at the counter."
         ]
       ],
       "effort": "Easy",
@@ -454,13 +498,22 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
     {
       "fromBlr": "≈340 km (Karnataka Tourism)",
       "verified": "15 Dec 2026",
-      "checkFirst": [],
+      "checkFirst": [
+        [
+          "Ticket fee",
+          "hampi.in gives ₹30 for Indians and ₹500 for others, valid the same day for the Vittala Temple, Zenana Enclosure, Lotus Mahal and Elephant Stables. Everything Everywhere gives ₹40. ASI fees get revised, so confirm at the counter."
+        ]
+      ],
       "effort": "Easy",
       "best": "Oct-Feb",
       "id": "elephant-stables-hampi",
@@ -504,6 +557,10 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -514,6 +571,10 @@ KA.add({
         [
           "Distance",
           "Distance from Hampi Bazaar is not given in the sources used. Check a map before you go."
+        ],
+        [
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ]
       ],
       "effort": "Easy",
@@ -553,6 +614,10 @@ KA.add({
         [
           "hampi.in, monument timings and fees",
           "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -560,6 +625,10 @@ KA.add({
       "fromBlr": "≈340 km (Karnataka Tourism)",
       "verified": "15 Dec 2026",
       "checkFirst": [
+        [
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
+        ],
         [
           "Access hours",
           "Sources used here do not confirm current access timings for Matanga Hill. Ask a local guide before climbing in the dark."
@@ -588,8 +657,8 @@ KA.add({
         "Temple at the top"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Free",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "fromHq": "≈13 km from Hosapete",
       "reach": "Reach Hampi Bazaar first, then ask locally for the path up. Not confirmed in sources.",
       "tips": [
@@ -611,6 +680,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -646,7 +723,7 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "Heritage Museum 10 am to 1 pm and 3 pm to 6 pm (hampi.in)",
-      "entry": "Free",
+      "entry": "Free to walk. Heritage Museum free (hampi.in).",
       "fromHq": "≈13 km from Hosapete",
       "reach": "Hosapete is the main hub, about 12-13 km away. Buses, autos and taxis run from there.",
       "tips": [
@@ -667,6 +744,10 @@ KA.add({
         [
           "Wikipedia, Hampi",
           "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -726,6 +807,10 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
+          "Museum ticket",
+          "hampi.in gives a separate ₹5 (children up to 15 free). Everything Everywhere says the single ticket covers the museum too. Ask at the counter."
+        ],
+        [
           "Name and location",
           "Wikipedia calls it an ASI Hampi museum. hampi.in calls it the Archaeology Museum, Kamalapura."
         ]
@@ -769,6 +854,10 @@ KA.add({
         [
           "Wikipedia, Hampi",
           "https://en.wikipedia.org/wiki/Hampi"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ]
     },
@@ -813,7 +902,7 @@ KA.add({
       ],
       "time": "1-2 hrs",
       "timings": "Dam lighting 7:15 pm to 8:30 pm daily. May be off on public holidays or when the water level is low (Karnataka Tourism). Garden hours not confirmed.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "fromHq": "≈6 km from Hosapete railway station (Karnataka Tourism)",
       "reach": "Auto or taxi from Hosapete, about 6 km from the station. Jindal Vijayanagara airport is about 40 km away. KSTDC runs Hotel Mayura Vijayanagara at the dam (Karnataka Tourism).",
       "tips": [
@@ -874,8 +963,8 @@ KA.add({
         "Village inscriptions"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Not confirmed",
       "reach": "The village is on the Tungabhadra bank. Puratattva gives ≈10 km from Halavagal, 36 km from Ranebennur and 30 km from Harihar. Reach by road from Hosapete or Davanagere.",
       "tips": [
@@ -928,8 +1017,8 @@ KA.add({
         "Local pilgrimage site"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "Not confirmed",
       "reach": "By road from Hosapete or Huvina Hadagali. Exact route not confirmed.",
       "tips": [
@@ -979,8 +1068,8 @@ KA.add({
         "Old trading town"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "Not confirmed",
       "reach": "By road. Kotturu is a town in the district.",
       "tips": [
@@ -1029,8 +1118,8 @@ KA.add({
         "Close to Harapanahalli"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Not confirmed",
       "reach": "About 8 km from Harapanahalli, near SH-25 (Wikipedia).",
       "tips": [
@@ -1122,8 +1211,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "45 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1131,8 +1220,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1152,6 +1241,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "hazara-rama-temple-hampi",
@@ -1185,8 +1282,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "1 hr",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1194,8 +1291,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1215,6 +1312,14 @@ KA.add({
         [
           "Deccan Herald, Amid funding woes, Hampi's heritage hangs in balance (19 Jun 2024)",
           "https://www.deccanherald.com/india/karnataka/amid-funding-woes-hampi-s-heritage-hangs-in-balance-3071801"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "achyutaraya-temple-hampi",
@@ -1248,8 +1353,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "1 hr",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1257,8 +1362,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1278,6 +1383,14 @@ KA.add({
         [
           "Deccan Herald, Amid funding woes, Hampi's heritage hangs in balance (19 Jun 2024)",
           "https://www.deccanherald.com/india/karnataka/amid-funding-woes-hampi-s-heritage-hangs-in-balance-3071801"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "krishna-temple-bazaar-hampi",
@@ -1309,8 +1422,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "1-1.5 hrs",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1318,8 +1431,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1339,6 +1452,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "malyavanta-raghunatha-temple-hampi",
@@ -1369,8 +1490,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "20 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1378,8 +1499,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1399,6 +1520,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "purandaradasa-mandapa-hampi",
@@ -1429,8 +1558,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "15 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. It is an open gateway; no fee is listed in the sources used.",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1438,8 +1567,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and timings",
-          "No source used here states a fee or hours. Ask at the Vittala ticket counter."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1459,6 +1588,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "kings-balance-hampi",
@@ -1489,8 +1626,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "45 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1498,8 +1635,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1515,6 +1652,14 @@ KA.add({
         [
           "Vijayanagara district website, places of interest",
           "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "underground-shiva-temple-hampi",
@@ -1544,8 +1689,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "20 min",
-      "timings": "Open access (outdoor monument). Not confirmed.",
-      "entry": "Not confirmed. No fee is listed in the sources used.",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1553,8 +1698,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1570,6 +1715,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "monolithic-bull-nandi-hampi",
@@ -1600,8 +1753,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "20 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1609,8 +1762,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1626,6 +1779,14 @@ KA.add({
         [
           "Vijayanagara district website, places of interest",
           "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "chandramouleshwara-temple-hampi",
@@ -1654,8 +1815,8 @@ KA.add({
       "cat": "heritage",
       "area": "Hampi, Hosapete taluk",
       "time": "15 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1663,8 +1824,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1680,6 +1841,14 @@ KA.add({
         [
           "Karnataka Tourism, Hampi",
           "https://karnatakatourism.org/destinations/hampi"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "talarigatta-gate-hampi",
@@ -1710,8 +1879,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "45 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1719,8 +1888,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1736,6 +1905,14 @@ KA.add({
         [
           "Vijayanagara district website, places of interest",
           "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "kodandarama-temple-chakratirtha-hampi",
@@ -1767,8 +1944,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "30 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1776,8 +1953,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1793,6 +1970,14 @@ KA.add({
         [
           "Vijayanagara district website, places of interest",
           "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "pattabhirama-temple-kamalapura",
@@ -1822,8 +2007,8 @@ KA.add({
       "cat": "worship",
       "area": "Hampi, Hosapete taluk",
       "time": "30 min",
-      "timings": "Not confirmed. hampi.in says Hampi sites are open sunrise to sunset.",
-      "entry": "Not confirmed. Ask at the gate (see Check first).",
+      "timings": "Sunrise to sunset (hampi.in). Open ruin with no gate.",
+      "entry": "Free. Hampi ruins other than the Vittala Temple and Zenana Enclosure need no ticket (hampi.in, Everything Everywhere).",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km (Karnataka Tourism)",
@@ -1831,8 +2016,8 @@ KA.add({
       "reach": "Hosapete is the nearest railway station and bus hub, about 12-13 km away. Take a bus, auto or taxi to Hampi, then walk, cycle or hire an auto between monuments.",
       "checkFirst": [
         [
-          "Entry fee and hours",
-          "No source used here gives a separate fee or hours for this monument. hampi.in (Vittala ticket page) lists ₹30 for Indians and ₹500 for others on the main ticketed ASI monuments, valid the same day. Ask at the gate."
+          "Ticket rule",
+          "Hampi ticket rule (hampi.in, Everything Everywhere): only the Vittala Temple and the Zenana Enclosure (with Lotus Mahal and Elephant Stables) are ticketed, on one same-day ticket (hampi.in: ₹30 Indians, ₹500 others; one other guide says ₹40). Other Hampi ruins, including this one, have no entry fee."
         ],
         [
           "District",
@@ -1848,6 +2033,14 @@ KA.add({
         [
           "Vijayanagara district website, places of interest",
           "https://vijayanagara.nic.in/en/places-of-interest/"
+        ],
+        [
+          "hampi.in, Hampi monument timings",
+          "https://hampi.in/hampi-monument-timings"
+        ],
+        [
+          "Everything Everywhere, Visiting the Group of Monuments at Hampi",
+          "https://everything-everywhere.com/hampi-group-monuments-india/"
         ]
       ],
       "id": "ganigitti-jain-temple-hampi",
@@ -1968,8 +2161,8 @@ KA.add({
         "Egrets, storks, spoonbills and pelicans"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually have fixed visiting hours and may need a Forest Department permit or ticket; ask the local forest office before going.",
+      "entry": "Not confirmed. Ask the local forest office about fees and permits.",
       "fromHq": "Not confirmed",
       "reach": "By road from Hosapete, Hagaribommanahalli taluk. Distance and bus access not confirmed. Use a taxi.",
       "tips": [
@@ -2024,8 +2217,8 @@ KA.add({
         "Siddheshwara temple"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "Not confirmed",
       "reach": "By road in Kotturu taluk. Distance and bus access not confirmed.",
       "tips": [
@@ -2076,8 +2269,8 @@ KA.add({
         "Venkataramanaswami temple"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "Not confirmed",
       "reach": "Harapanahalli is a taluk town on the road network of Vijayanagara district. Reach it by bus or taxi from Hosapete or Davanagere.",
       "tips": [
@@ -2127,8 +2320,8 @@ KA.add({
         "Views from the top (not confirmed)"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Treat as a daylight visit and avoid the heat of the day; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any fee or permission applies.",
       "fromHq": "≈28 km from Harapanahalli",
       "reach": "Road from Harapanahalli. Public transport is limited; use a taxi.",
       "tips": [
@@ -2180,8 +2373,8 @@ KA.add({
         "Nandi mandapa outside"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "fromHq": "≈17 km from Huvina Hadagali (district website)",
       "reach": "Road from Huvina Hadagali (about 17 km south-west). Use a taxi for flexibility.",
       "tips": [
@@ -2230,8 +2423,8 @@ KA.add({
         "Black soapstone Chalukyan temple"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "fromHq": "≈25 km from Hadagali",
       "reach": "Road from Huvina Hadagali. Use a taxi or ask for the bus at Hadagali.",
       "tips": [

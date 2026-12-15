@@ -54,7 +54,7 @@ KA.add({
         "Boating (mainly weekends and holidays)"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed (see Check first)",
+      "timings": "8 am to 8 pm (Trawell)",
       "entry": "₹20 adults, ₹10 children; boating extra",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -70,6 +70,10 @@ KA.add({
         [
           "Opening hours",
           "Karnataka Tourism's quick-info table says 8 am to 8 pm daily, but its text gives 6 to 9 am and 4 to 8 pm."
+        ],
+        [
+          "Unkal Lake fee",
+          "Trawell says entry is free and the lake is open 8 am to 8 pm; an earlier source gave ₹20 adults and ₹10 children. Check at the gate."
         ]
       ],
       "mapQuery": "Unkal Lake, Hubballi, Karnataka",
@@ -82,6 +86,10 @@ KA.add({
         [
           "Wikipedia, Dharwad district",
           "https://en.wikipedia.org/wiki/Dharwad_district"
+        ],
+        [
+          "Trawell, Unkal Lake",
+          "https://www.trawell.in/karnataka/hubli/unkal-lake"
         ]
       ]
     },
@@ -106,8 +114,8 @@ KA.add({
         "Combine with Unkal Lake"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 to 11 am and 5 to 7:30 pm (Incredible India)",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -141,6 +149,10 @@ KA.add({
         [
           "Incredible India, Chandramouleshwara Temple",
           "https://incredibleindia.gov.in/en/karnataka/dharwad/chandramouleshwara-temple"
+        ],
+        [
+          "Incredible India, Chandramouleshwara Temple",
+          "https://www.incredibleindia.gov.in/en/karnataka/dharwad/chandramouleshwara-temple"
         ]
       ]
     },
@@ -324,8 +336,8 @@ KA.add({
         "Link to Adikavi Pampa"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -384,8 +396,8 @@ KA.add({
         "Kundgol's music history"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -434,7 +446,7 @@ KA.add({
         "Ratha Mahotsav on Hanuman Jayanti"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -485,7 +497,7 @@ KA.add({
         "Toy train photo spot"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed (open until about 7 pm per a 2023 blog)",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
       "entry": "₹30 per person (2023 blog)",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -585,8 +597,8 @@ KA.add({
         "Cave temple (one source)"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -617,8 +629,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air sites like this are usually best visited in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -675,7 +687,7 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
       "entry": "Not confirmed (campus; no ticket reported)",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -726,8 +738,8 @@ KA.add({
     },
     {
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 8 pm (Incredible India)",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -779,8 +791,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",

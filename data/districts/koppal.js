@@ -78,7 +78,7 @@ KA.add({
         "Sunrise and sunset light (recommended by the police guide)"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Treat as a daylight visit and avoid the heat of the day; ask locally.",
       "entry": "Free (Karnataka Tourism: no entry ticket for the temple)",
       "best": "Oct-Feb; sunrise or sunset",
       "effort": "Moderate",
@@ -146,8 +146,8 @@ KA.add({
         "Banana fibre workshop"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈350 km · 6 hr",
@@ -210,7 +210,7 @@ KA.add({
       ],
       "time": "1-2 hrs",
       "timings": "Not confirmed (priests cross at 7 am and return before noon, per Wikipedia)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈350 km · 6 hr",
@@ -261,8 +261,8 @@ KA.add({
         "Vijayalakshmi Devi temple nearby"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈350 km · 6 hr",
@@ -315,8 +315,8 @@ KA.add({
         "Coracle rides (listed by travel sites, not confirmed)"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈340 km · 6 hr",
@@ -376,8 +376,8 @@ KA.add({
         "The 1112 CE inscription"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈370 km · 6.5 hr",
@@ -435,8 +435,8 @@ KA.add({
         "Kalleshvara and Mallikarjuna temples"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈380 km · 7 hr",
@@ -492,8 +492,8 @@ KA.add({
         "The Phalguna jatra"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb; jatra in Feb-Mar",
       "effort": "Easy",
       "fromBlr": "≈380 km · 7 hr",
@@ -544,8 +544,8 @@ KA.add({
         "Rough steps to the top"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈390 km · 7 hr",
@@ -599,8 +599,8 @@ KA.add({
         "The rock canopy"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈390 km · 7 hr",
@@ -624,8 +624,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -675,8 +675,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -725,8 +725,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -773,8 +773,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally for opening hours.",
+      "entry": "Not confirmed. Ask locally for any fee.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -823,8 +823,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [

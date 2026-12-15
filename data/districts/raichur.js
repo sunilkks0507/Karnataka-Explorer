@@ -76,8 +76,8 @@ KA.add({
         "Many multilingual inscriptions"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈409 km (Wikipedia)",
@@ -134,8 +134,8 @@ KA.add({
         "Piklihal Neolithic site about 5 km south (district page)"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "≈450 km (approximate)",
@@ -187,8 +187,8 @@ KA.add({
         "Sunset views"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈425 km (Wikipedia)",
@@ -212,8 +212,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -263,8 +263,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -311,8 +311,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -359,8 +359,8 @@ KA.add({
     },
     {
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -409,8 +409,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -458,8 +458,8 @@ KA.add({
     },
     {
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -508,8 +508,8 @@ KA.add({
     },
     {
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -557,8 +557,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen by day and mostly in or after the monsoon; ask locally about access.",
+      "entry": "Not confirmed. Ask locally whether any fee applies.",
       "best": "Jul-Oct (monsoon, not confirmed)",
       "effort": "Easy",
       "tips": [
@@ -605,8 +605,8 @@ KA.add({
     },
     {
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally.",
+      "entry": "Not confirmed. Ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -651,8 +651,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -698,8 +698,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Dasara (Sep-Oct)",
       "effort": "Easy",
       "tips": [
@@ -746,8 +746,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [

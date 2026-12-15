@@ -71,7 +71,7 @@ KA.add({
         "Carved gateway and pillared halls",
         "Walk through the old fort town around the temple"
       ],
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       "entry": "Free (not confirmed)",
       "fromBlr": "≈125-130 km · 2.5-3 hr",
       "fromHq": "≈75 km from Mandya city",
@@ -198,7 +198,7 @@ KA.add({
         "Garden around the tomb"
       ],
       "timings": "8 am to 6:30 pm (TripXL). Not confirmed by an official source.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Check locally before going",
       "fromBlr": "≈125-130 km · 2.5-3 hr",
       "fromHq": "≈75 km from Mandya city",
       "reach": "At Ganjam, about 3 km from Srirangapatna railway station and bus stand. Autos and taxis are easy to find.",
@@ -251,8 +251,8 @@ KA.add({
         "Garden setting",
         "Museum displays about Tipu Sultan's era"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments run by ASI or the state usually open from about 9 am to 5:30 pm; check the board at the gate",
+      "entry": "Not confirmed. Ticketed monuments charge a small fee; many hill forts are free",
       "fromBlr": "≈125-130 km · 2.5-3 hr",
       "fromHq": "≈75 km from Mandya city",
       "reach": "On the Srirangapatna to Mysuru road, close to the Gumbaz. Autos and taxis from the town.",
@@ -305,7 +305,7 @@ KA.add({
         "Ranganathaswamy temple inside"
       ],
       "timings": "8:30 am to 5:30 pm (TripXL, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Ticketed monuments charge a small fee; many hill forts are free",
       "fromBlr": "≈125-130 km · 2.5-3 hr",
       "fromHq": "≈75 km from Mandya city",
       "reach": "By road or rail to Srirangapatna, then autos around the island.",
@@ -540,8 +540,8 @@ KA.add({
         "Hilltop shrine",
         "Stone steps"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈133 km · 3 hr",
       "fromHq": "≈36 km from Mandya city",
       "reach": "Same as Melukote. Walk up from the town.",
@@ -591,8 +591,8 @@ KA.add({
         "Manuscript library",
         "Campus in the temple town"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Museums usually open mid-morning to late afternoon and close one day a week; call ahead",
+      "entry": "Not confirmed. A small ticket is usually charged; ask at the counter",
       "fromBlr": "≈133 km · 3 hr",
       "fromHq": "≈36 km from Mandya city",
       "reach": "In Melukote town. See the temple entry for road access.",
@@ -654,7 +654,7 @@ KA.add({
         "Old hydro power station (1902)"
       ],
       "timings": "8 am to 5 pm (TripXL, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small parking or forest entry fee may apply; check at the gate",
       "fromBlr": "≈130 km · 3 hr",
       "fromHq": "≈70 km from Mandya city",
       "reach": "By road from Bengaluru via Kanakapura and Malavalli. The falls are about 25 km from Malavalli. No rail.",
@@ -711,7 +711,7 @@ KA.add({
         "Picnic spots"
       ],
       "timings": "6 am to 7 pm (TripXL)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small parking or forest entry fee may apply; check at the gate",
       "fromBlr": "≈135 km · 3 hr",
       "fromHq": "≈75 km from Mandya city",
       "reach": "By road from Srirangapatna, about 12 km. Auto or taxi.",
@@ -760,8 +760,8 @@ KA.add({
         "Hilltop temple",
         "View over the Kaveri valley"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈130 km · 3 hr",
       "fromHq": "≈75 km from Mandya city",
       "reach": "By road from Srirangapatna, about 5 km.",
@@ -811,8 +811,8 @@ KA.add({
         "Nesting birds in village trees",
         "Hero stones in the village"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check locally before going",
+      "entry": "Not confirmed. Check locally before going",
       "fromBlr": "≈110 km · 2.5 hr",
       "fromHq": "≈30 km from Mandya city",
       "reach": "By road from Maddur (about 12 km) on the Bengaluru-Mysuru highway.",
@@ -867,7 +867,7 @@ KA.add({
         "Quiet setting"
       ],
       "timings": "Open all day (TripXL, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small parking or forest entry fee may apply; check at the gate",
       "fromBlr": "≈150 km · 3.5 hr",
       "fromHq": "≈45 km from Mandya city",
       "reach": "By road via K.R. Pete. Last stretch may be rough.",
@@ -920,7 +920,7 @@ KA.add({
         "Nagarakallu snake rock",
         "Peacock sanctuary"
       ],
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Hills and forest areas usually allow entry in daylight only; check the forest department for permits and bans",
       "entry": "Free (not confirmed)",
       "fromBlr": "≈110 km · 2.5 hr",
       "fromHq": "≈65 km from Mandya city",
@@ -971,7 +971,7 @@ KA.add({
         "Quiet village setting"
       ],
       "timings": "Open all day (TripXL, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈135 km · 3 hr",
       "fromHq": "≈45 km from Mandya city",
       "reach": "By road from K.R. Pete.",
@@ -1021,7 +1021,7 @@ KA.add({
         "Quiet setting"
       ],
       "timings": "Open all day (TripXL, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈135 km · 3 hr",
       "fromHq": "≈45 km from Mandya city",
       "reach": "By road from K.R. Pete.",
@@ -1071,8 +1071,8 @@ KA.add({
         "Varadaraja temple",
         "Maddur vada"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈80 km · 2 hr",
       "fromHq": "≈18 km from Mandya city",
       "reach": "On the Bengaluru-Mysuru road. Maddur has a railway station.",
@@ -1122,8 +1122,8 @@ KA.add({
         "108-pillar hall",
         "Amrutheshwara temple"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈120 km · 2.5-3 hr",
       "fromHq": "≈37 km from Mandya city",
       "reach": "By road from Malavalli, about 2 km.",
@@ -1171,8 +1171,8 @@ KA.add({
         "Waterfall and gorge",
         "Hanging bridge"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Waterfalls are usually visited in daylight; check the viewpoint and any forest or police restrictions locally",
+      "entry": "Not confirmed. A small parking or forest entry fee may apply; check at the gate",
       "fromBlr": "≈130 km · 3 hr",
       "fromHq": "≈70 km from Mandya city",
       "reach": "By road from Malavalli.",
@@ -1221,8 +1221,8 @@ KA.add({
         "Memorial building",
         "Roadside stop"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check locally before going",
+      "entry": "Not confirmed. Check locally before going",
       "fromBlr": "≈85 km · 2 hr",
       "fromHq": "≈25 km from Mandya city",
       "reach": "On the highway near Maddur.",
@@ -1270,8 +1270,8 @@ KA.add({
         "Old temples",
         "Fort remains"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈100 km · 2 hr",
       "fromHq": "≈45 km from Mandya city",
       "reach": "On NH75 (Bengaluru-Hassan).",
@@ -1318,8 +1318,8 @@ KA.add({
       "highlights": [
         "Hoysala temple"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈135 km · 3 hr",
       "fromHq": "≈40 km from Mandya city",
       "reach": "By road near KRS.",
@@ -1366,8 +1366,8 @@ KA.add({
       "highlights": [
         "Jain basadis"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈120 km · 2.5 hr",
       "fromHq": "≈50 km from Mandya city",
       "reach": "By road from Nagamangala.",

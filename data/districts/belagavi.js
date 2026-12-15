@@ -127,8 +127,8 @@ KA.add({
         "Old walls and moat"
       ],
       "time": "1-1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Kamal Basadi: 5:30 am to 12 pm and 4 to 8 pm, Monday to Saturday (Incredible India). Fort: no hours listed.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -163,6 +163,14 @@ KA.add({
         [
           "Incredible India, Belgaum Fort",
           "https://incredibleindia.gov.in/en/karnataka/belagavi/belgaum-fort"
+        ],
+        [
+          "Incredible India, Kamal Basti",
+          "https://www.incredibleindia.gov.in/en/karnataka/belagavi/kamal-basti"
+        ],
+        [
+          "Incredible India, Belgaum Fort",
+          "https://www.incredibleindia.gov.in/en/karnataka/belagavi/belgaum-fort"
         ]
       ]
     },
@@ -189,8 +197,8 @@ KA.add({
         "Rani Chennamma history"
       ],
       "time": "1-1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9:30 am to 5:30 pm (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -222,6 +230,10 @@ KA.add({
         [
           "Incredible India, Kittur Fort and Palace",
           "https://www.incredibleindia.gov.in/en/karnataka/belagavi/kittur-fort-and-palace"
+        ],
+        [
+          "Incredible India, Kittur Fort and Palace",
+          "https://incredibleindia.gov.in/en/karnataka/belagavi/kittur-fort-and-palace"
         ]
       ]
     },
@@ -246,7 +258,7 @@ KA.add({
         "Tank at the base of the hill"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Incredible India lists no hours. Large temples here usually open early morning and run through the day; ask locally.",
       "entry": "Free (darshan). Special darshan fees: Not confirmed",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -302,8 +314,8 @@ KA.add({
         "Bhimgad fort ruins"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually allow entry in daylight hours only; check with the Forest Department office before going.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -355,8 +367,8 @@ KA.add({
         "Forest walk from the village"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Open all day; no gate or set hours (eNidhi blog, Nov 2021 visit)",
+      "entry": "Free; no entry or parking charge reported (eNidhi blog, Nov 2021 visit)",
       "best": "Jul-Oct",
       "effort": "Moderate",
       "fromBlr": "≈538 km",
@@ -379,6 +391,10 @@ KA.add({
         [
           "Access 2026",
           "DH (12 Jul 2026) says access to Gokak and Markandeya falls is already restricted. Check current rules before you go."
+        ],
+        [
+          "Gate and fee",
+          "The free, no-gate report is from a 2021 visit. Check locally, as rules can change."
         ]
       ],
       "mapQuery": "Godchinamalaki Falls, Belagavi, Karnataka",
@@ -395,6 +411,10 @@ KA.add({
         [
           "Karnataka Tourism, Places to see in Belagavi",
           "https://karnatakatourism.org/places-to-see-in-belagavi/"
+        ],
+        [
+          "eNidhi, Godachinmalki Falls visitor info",
+          "https://www.enidhi.net/2021/11/godachinmalki-falls-belgaum-visitor-info.html"
         ]
       ]
     },
@@ -419,8 +439,8 @@ KA.add({
         "Ruined Jain temple"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "5 am to 12 pm and 4 to 8 pm (Incredible India, Halasi)",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -446,6 +466,10 @@ KA.add({
         [
           "Incredible India, Belagavi",
           "https://www.incredibleindia.gov.in/en/karnataka/belagavi"
+        ],
+        [
+          "Incredible India, Halasi",
+          "https://www.incredibleindia.gov.in/en/karnataka/belagavi/halasi"
         ]
       ]
     },
@@ -469,8 +493,8 @@ KA.add({
         "Short drive from Belagavi"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air sites like this are usually best visited in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "May-Sep",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -523,8 +547,8 @@ KA.add({
         "Reservoir"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air sites like this are usually best visited in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Not confirmed",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -573,8 +597,8 @@ KA.add({
         "Mahashivratri"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -636,7 +660,7 @@ KA.add({
         "Shravana month crowds"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "In Belagavi city (Shahapur area). Autos and city buses run from the bus stand and railway station.",
       "tips": [
@@ -688,8 +712,8 @@ KA.add({
         "Steep stair to the inner gate"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments like this usually allow visits in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "In Saundatti town, reached by road from Belagavi (about 83 km) or Dharwad. Buses run to Saundatti; the Yellamma temple is nearby.",
       "tips": [
         "Wear shoes with grip. The approach has steep steps.",
@@ -740,8 +764,8 @@ KA.add({
         "Step descent to Yadravi via Ramatheertha"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments like this usually allow visits in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "Go to Saundatti by road, then about 2 km south to the foot of the hill.",
       "tips": [
         "The climb is rocky and has prickly pear brush. Wear closed shoes.",
@@ -793,7 +817,7 @@ KA.add({
         "Part of the Parasgad step path"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "From Saundatti, take the road to Yadravi or the step path from Parasgad Fort. Ask locally for the Ramatheertha stop.",
       "tips": [
@@ -845,8 +869,8 @@ KA.add({
         "Winter session in the city"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "On the Bengaluru-Pune highway side of Belagavi at Halga-Bastwad, about 10 km from the city. Take an auto or taxi.",
       "tips": [
         "Interior access for visitors is not confirmed. Ask the district administration.",
@@ -897,7 +921,7 @@ KA.add({
         "Krishna river village"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "Take the road to Chikkodi, then a local road to Yadur on the Krishna river. Buses run from Belagavi to Chikkodi.",
       "tips": [
@@ -953,8 +977,8 @@ KA.add({
         "Gateway to Chikale, Parwad and Vajrapoha falls"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually allow entry in daylight hours only; check with the Forest Department office before going.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "By road from Belagavi via Khanapur. Own vehicle or taxi is best; bus service is limited.",
       "tips": [
         "Forest areas have restrictions. Check with the Forest Department before going to any fall.",
@@ -1007,8 +1031,8 @@ KA.add({
         "Monsoon waterfalls nearby"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "By road from Belagavi via Khanapur. Own vehicle or taxi is best.",
       "tips": [
         "Ask the Forest Department about restrictions before trekking.",
@@ -1215,8 +1239,8 @@ KA.add({
         "Village temples"
       ],
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 7 pm (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "By road from Belagavi towards Yellur. Own vehicle or taxi is easiest.",
       "tips": [
         "Wear shoes with grip.",
@@ -1231,6 +1255,10 @@ KA.add({
         [
           "Karnataka Tourism, Belagavi",
           "https://karnatakatourism.org/tour-item/belagavi/"
+        ],
+        [
+          "Incredible India, Rajhansgad Yellur Fort",
+          "https://www.incredibleindia.gov.in/en/karnataka/belagavi/rajhansgad-yellur-fort"
         ]
       ]
     },
@@ -1267,7 +1295,7 @@ KA.add({
         "Fort ruins"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "Road access from Belagavi district roads. Not confirmed by the sources read.",
       "tips": [

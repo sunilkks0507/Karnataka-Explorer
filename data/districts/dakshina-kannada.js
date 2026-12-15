@@ -190,6 +190,10 @@ KA.add({
         [
           "Visiting hours",
           "Not given on the pages opened. Confirm at the basadi."
+        ],
+        [
+          "Hours and ticket price",
+          "Only a third-party guide states these. Ask at the basadi gate; the foreigner price in particular looks high."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -216,8 +220,8 @@ KA.add({
         "Walk between the other basadis in town"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 6 pm daily (india-guide.in, a third-party guide)",
+      "entry": "₹20 for Indians and ₹500 for foreigners (india-guide.in). No official page seen.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈34 km northeast of Mangaluru via NH 169 (Wikipedia)",
@@ -240,6 +244,10 @@ KA.add({
         [
           "Wikivoyage, Dakshina Kannada",
           "https://en.wikivoyage.org/wiki/Dakshina_Kannada"
+        ],
+        [
+          "india-guide.in, Moodbidri timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/moodbidri/timings/"
         ]
       ]
     },
@@ -404,8 +412,8 @@ KA.add({
         "Jathra festival in January"
       ],
       "time": "1-1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "5:30 am to 1 pm and 4 to 8 pm (Yatradham)",
+      "entry": "No entry fee is mentioned by Yatradham or Karnataka Tourism. Temples here are normally free to enter; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈5 km from central Mangaluru (Karnataka Tourism)",
@@ -432,6 +440,10 @@ KA.add({
         [
           "Karnataka Tourism, Kadri Manjunatha Temple",
           "https://karnatakatourism.org/en/attractions/kadri-manjunatha-temple/"
+        ],
+        [
+          "Yatradham, Kadri Manjunatha temple timings",
+          "https://temple.yatradham.org/temple/kadri-shree-manjunatha-temple"
         ]
       ]
     },
@@ -464,7 +476,7 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "Wikipedia gives two versions: 6 am to 10 am, 12 to 1 pm and 4 to 8 pm; or 6 am to 1 pm and 4 to 8:30 pm",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct (Navaratri) or Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈3 km southwest of the city centre (Wikipedia)",
@@ -516,8 +528,8 @@ KA.add({
         "Colourful temple architecture"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Sep-Oct (Dasara)",
       "effort": "Easy",
       "fromHq": "In Mangaluru city",
@@ -573,7 +585,7 @@ KA.add({
       ],
       "time": "30-45 min",
       "timings": "9:30 am to 1 pm and 3 pm to 5:30 pm, all days (Karnataka Tourism)",
-      "entry": "Not confirmed. No fee is mentioned by Karnataka Tourism.",
+      "entry": "Not confirmed. Karnataka Tourism lists no fee; chapels like this are normally free to enter, so ask at the gate.",
       "best": "Year round",
       "effort": "Easy",
       "fromHq": "In the city centre",
@@ -623,7 +635,7 @@ KA.add({
         "Historic Catholic church in the city centre"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "best": "Year round",
       "effort": "Easy",
@@ -677,8 +689,8 @@ KA.add({
         "Ferry to Tannirbhavi"
       ],
       "time": "30-45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air watchtower; no gate hours found on Wikipedia or Trawell.",
+      "entry": "Not confirmed. Neither Wikipedia nor Trawell mentions a fee.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈4 to 5 km from the city centre",
@@ -728,7 +740,7 @@ KA.add({
         "Sunset"
       ],
       "time": "1.5-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
       "entry": "Beach free. Tree park ₹20 per person (blog, not confirmed).",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -793,8 +805,8 @@ KA.add({
         "Someshwara temple and Abbakka fort ruins"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈5 km from Ullal; Mangaluru Central station ≈15 km (Karnataka Tourism)",
@@ -853,8 +865,8 @@ KA.add({
         "Surf culture"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈23 km north of Mangaluru city centre (Karnataka Tourism)",
@@ -914,8 +926,8 @@ KA.add({
         "Lighthouse nearby"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈25 km from Mangaluru airport; Surathkal station ≈5 km (Karnataka Tourism)",
@@ -973,8 +985,8 @@ KA.add({
         "Riverside setting"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "Not confirmed",
@@ -1023,8 +1035,8 @@ KA.add({
         "Yakshagana tradition"
       ],
       "time": "1-1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromHq": "≈20.6 km from Mangaluru (Wikipedia)",
@@ -1077,8 +1089,8 @@ KA.add({
         "Annual jaatra (March to April)"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromHq": "Not confirmed",
@@ -1130,7 +1142,7 @@ KA.add({
       ],
       "time": "45 min",
       "timings": "6 am to 9:30 pm (Trawell, not confirmed elsewhere)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromHq": "Not confirmed. About 30 km from Udupi (Trawell).",
@@ -1179,8 +1191,8 @@ KA.add({
         "Trek base for Charmadi ranges"
       ],
       "time": "1 hr (more for treks)",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈86 km from Mangaluru Central station (Wikipedia)",
@@ -1369,7 +1381,7 @@ KA.add({
         "Forest trek"
       ],
       "time": "7-8 hrs return",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
       "entry": "Not confirmed. Karnataka Tourism says it can only be reached by trekking (Ballalarayana Durga route). Forest permission may apply.",
       "best": "Sep-Feb (Karnataka Tourism)",
       "effort": "Hard",
@@ -1429,8 +1441,8 @@ KA.add({
         "Small falls near the road end (2021 report)"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "After the monsoon (Wikivoyage)",
       "effort": "Moderate",
       "fromHq": "Not confirmed",
@@ -1479,8 +1491,8 @@ KA.add({
         "Manuscripts"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Museums usually keep daytime hours and close one day a week; call or ask locally first.",
+      "entry": "Not confirmed. Small museums charge a nominal fee or none; ask at the counter.",
       "best": "Year round",
       "effort": "Easy",
       "fromHq": "≈1 km east of the KSRTC bus stand",
@@ -1521,7 +1533,7 @@ KA.add({
         "Ullal beach nearby"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -1630,7 +1642,7 @@ KA.add({
         "Forest views from the top"
       ],
       "time": "2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (no ticket reported)",
       "best": "Oct-Feb",
       "effort": "Moderate",

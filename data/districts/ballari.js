@@ -77,7 +77,7 @@ KA.add({
       ],
       "time": "2-3 hrs",
       "timings": "Wikipedia says 2 pm to 6 pm daily. Karnataka Tourism says 4 pm to 6 pm.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Ask the local forest office about fees and permits.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "≈330 km. Not confirmed",
@@ -139,8 +139,8 @@ KA.add({
         "Colonial buildings in the Lower Fort"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "≈300 km (Wikipedia)",
@@ -298,8 +298,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "≈7 km from Ballari (Wikipedia)",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "checkFirst": [
         [
           "Access, hours, fee",
@@ -352,8 +352,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "checkFirst": [
         [
           "Access and condition",
@@ -405,8 +405,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "checkFirst": [
         [
           "Festival month",
@@ -461,8 +461,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "5-7 km from Tekkalakote (Wikipedia)",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "checkFirst": [
         [
           "Exact location and access",
@@ -512,8 +512,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "checkFirst": [
         [
           "Location, hours",
@@ -561,8 +561,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "checkFirst": [
         [
           "Location, hours",
@@ -610,8 +610,8 @@ KA.add({
       "best": "Monsoon and after (blog)",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "checkFirst": [
         [
           "Access and hours",
@@ -662,8 +662,8 @@ KA.add({
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. This is a town, so there is no single opening time.",
+      "entry": "No entry fee for a town. Individual sights may charge.",
       "checkFirst": [
         [
           "Sights",

@@ -1119,7 +1119,7 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "Any time of day (Karnataka Tourism)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Jul-Nov",
       "effort": "Easy",
       "fromBlr": "≈260 km (Karnataka Tourism)",
@@ -1185,8 +1185,8 @@ KA.add({
         "trek"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Jul-Nov",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1304,8 +1304,8 @@ KA.add({
         "Sulimalthe"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1424,7 +1424,7 @@ KA.add({
         "Close to Tadiandamol and Nalaknad Palace"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "best": "Oct-Mar",
       "effort": "Easy",
@@ -1585,7 +1585,7 @@ KA.add({
         "Forest and coffee estate setting"
       ],
       "time": "2-3 hrs including briefing",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Operators set their own hours; book ahead and confirm.",
       "entry": "Not confirmed. Pay the operator.",
       "best": "Jul-Oct",
       "effort": "Moderate",

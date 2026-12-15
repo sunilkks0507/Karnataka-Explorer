@@ -72,8 +72,8 @@ KA.add({
         "Views over the surrounding rocky hills"
       ],
       "time": "2-3 hrs",
-      "timings": "Dawn to dusk, daily. Exact hours not confirmed.",
-      "entry": "Not confirmed. A ticket is needed.",
+      "timings": "6 am to 6 pm (Trawell)",
+      "entry": "₹25 for Indians, ₹300 for foreigners (Trawell). Tickets are bought by QR code on the ASI app at the gate (Deccan Herald).",
       "best": "Oct-Feb",
       "effort": "Hard",
       "fromBlr": "≈200 km · 3.5-4 hr",
@@ -97,6 +97,10 @@ KA.add({
         [
           "Distance from Bengaluru",
           "Wikipedia gives 180 km and 200 km in different places. Karnataka Tourism says about 200 km."
+        ],
+        [
+          "Fort hours and fee",
+          "Trawell gives 6 am to 6 pm and ₹25; Deccan Herald reports only app-based QR ticketing with poor mobile network at the gate and gives no base fee. Download the ASI app before you go."
         ]
       ],
       "mapQuery": "Chitradurga Fort, Chitradurga, Karnataka",
@@ -113,6 +117,10 @@ KA.add({
         [
           "Deccan Herald, visitors to Chitradurga fort find digital hurdle (28 Jul 2025)",
           "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fvisitors-to-c-durga-fort-find-digital-hurdle-difficult-to-breach-3651228"
+        ],
+        [
+          "Trawell, Chitradurga Fort",
+          "https://trawell.in/karnataka/chitradurga/chitradurga-fort"
         ]
       ]
     },
@@ -366,8 +374,8 @@ KA.add({
         "Possible water sports, if launched"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed.",
-      "entry": "Not confirmed.",
+      "timings": "8:30 am to 5 pm (Trawell)",
+      "entry": "Free (Trawell)",
       "best": "Oct-Jan",
       "effort": "Easy",
       "fromBlr": "≈180 km · 3.5 hr",
@@ -402,6 +410,10 @@ KA.add({
         [
           "Karnataka Tourism, Chitradurga",
           "https://karnatakatourism.org/en/destinations/chitradurga"
+        ],
+        [
+          "Trawell, Vani Vilasa Sagara Dam",
+          "https://www.trawell.in/karnataka/chitradurga/vani-vilasa-sagara-dam"
         ]
       ]
     },
@@ -425,8 +437,8 @@ KA.add({
         "Quiet picnic spot"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed.",
-      "entry": "Not confirmed.",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -532,7 +544,7 @@ KA.add({
         "Easy stop on the Bengaluru highway"
       ],
       "time": "30 min",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (temples usually are). Not confirmed.",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -584,8 +596,8 @@ KA.add({
         "Siddapura and Jatinga-Rameshwara edicts nearby"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed.",
-      "entry": "Not confirmed.",
+      "timings": "Not confirmed. Open-air sites like this are usually best visited in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -643,8 +655,8 @@ KA.add({
         "Ashokan edict site nearby"
       ],
       "time": "2 hrs",
-      "timings": "Not confirmed.",
-      "entry": "Not confirmed.",
+      "timings": "Not confirmed. Open-air sites like this are usually best visited in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -692,7 +704,7 @@ KA.add({
         "Hand-woven GI-tagged silk sarees"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
       "entry": "Free to browse.",
       "best": "Year-round",
       "effort": "Easy",
@@ -742,7 +754,7 @@ KA.add({
         "Nunkemale Siddeshwara temple nearby"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (temples usually are). Not confirmed.",
       "best": "Oct-Feb; Ramanavami for the festival",
       "effort": "Easy",
@@ -791,7 +803,7 @@ KA.add({
         "Annual jathara fair"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (temples usually are). Not confirmed.",
       "best": "Feb-Mar for the jathara",
       "effort": "Easy",
@@ -841,7 +853,7 @@ KA.add({
         "Jain history of the town"
       ],
       "time": "30 min",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Ask locally or call ahead before making a special trip.",
       "entry": "Free (temples usually are). Not confirmed.",
       "best": "Oct-Feb; Aug-Sep for Ganesha Chaturthi",
       "effort": "Easy",
@@ -889,7 +901,7 @@ KA.add({
         "Jain pilgrimage site"
       ],
       "time": "30 min",
-      "timings": "Not confirmed.",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (temples usually are). Not confirmed.",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -920,8 +932,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments like this usually allow visits in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",

@@ -943,8 +943,8 @@ KA.add({
         "View of the Kali river and bridge"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Mar",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1001,7 +1001,7 @@ KA.add({
         "January jatra"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
       "entry": "Not confirmed. Boat fares vary by season (Trawell).",
       "best": "Oct-Mar",
       "effort": "Moderate",
@@ -1062,8 +1062,8 @@ KA.add({
         "Sunset"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1120,8 +1120,8 @@ KA.add({
         "Coastal drive from Karwar"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1244,8 +1244,8 @@ KA.add({
         "Starting area for rafting"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1416,7 +1416,7 @@ KA.add({
         "Combines with Yana"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
       "entry": "Small fee set by the local panchayat. Amount not confirmed.",
       "best": "Oct-Jan",
       "effort": "Moderate",
@@ -1477,8 +1477,8 @@ KA.add({
         "Views from the viewpoints, if open"
       ],
       "time": "Half to full day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 5 pm daily (india-guide.in, a third-party guide)",
+      "entry": "₹10 for Indians and ₹500 for foreigners (india-guide.in)",
       "best": "Oct-Jan",
       "effort": "Moderate",
       "fromBlr": "≈440 km (Karnataka Tourism)",
@@ -1497,6 +1497,10 @@ KA.add({
         [
           "Distance from Sirsi",
           "30, 35 and 36 km are quoted by different sources."
+        ],
+        [
+          "Hours and ticket price",
+          "Only a third-party guide states these. Confirm at the forest check post."
         ]
       ],
       "mapQuery": "Unchalli Falls, Uttara Kannada, Karnataka",
@@ -1517,6 +1521,10 @@ KA.add({
         [
           "Karnataka Tourism, Unchalli Falls",
           "https://karnatakatourism.org/en/attractions/unchalli-falls/"
+        ],
+        [
+          "india-guide.in, Sirsi timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/sirsi/timings"
         ]
       ]
     },
@@ -1540,8 +1548,8 @@ KA.add({
         "Forest drive near Kodasalli dam"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Jul-Dec",
       "effort": "Moderate",
       "fromBlr": "≈452 km (Karnataka Tourism)",
@@ -1662,8 +1670,8 @@ KA.add({
         "Quiet waterfall near Sirsi"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Oct-Mar",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1724,8 +1732,8 @@ KA.add({
         "A waterfall in the Western Ghats forest"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Oct-Jan",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -1783,7 +1791,7 @@ KA.add({
       ],
       "time": "2-3 hrs",
       "timings": "8 am to 7 pm (Karnataka Tourism). Best October to December. Slippery and landslide-prone in the monsoon.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Oct-Dec",
       "effort": "Moderate",
       "fromBlr": "≈439 km (Karnataka Tourism)",
@@ -1842,8 +1850,8 @@ KA.add({
         "Town of Sirsi"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 9 pm (Trawell; india-guide.in)",
+      "entry": "Free (Trawell; india-guide.in)",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -1878,6 +1886,14 @@ KA.add({
         [
           "Trawell, Sirsi places to visit",
           "https://trawell.in/karnataka/sirsi/places-to-visit-things-to-do"
+        ],
+        [
+          "Trawell, Sri Marikamba Temple, Sirsi",
+          "https://trawell.in/karnataka/sirsi/sri-marikamba-temple"
+        ],
+        [
+          "india-guide.in, Sirsi timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/sirsi/timings"
         ]
       ]
     },
@@ -1960,8 +1976,8 @@ KA.add({
         "Short trip from Sirsi"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2019,8 +2035,8 @@ KA.add({
         "Near Sahasralinga"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2147,8 +2163,8 @@ KA.add({
         "Railway bridge over the river"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2208,8 +2224,8 @@ KA.add({
         "Maha Ganapati and Ugra Narasimha temples"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen in daylight; ask locally, as access can close in heavy rain.",
+      "entry": "Not confirmed. A small forest or panchayat fee may apply; pay at the gate and ask locally.",
       "best": "Jul-Dec",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2321,7 +2337,7 @@ KA.add({
         "Nearby Kandla mangrove boardwalk"
       ],
       "time": "1-3 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
       "entry": "Not confirmed. Karnataka Tourism says free or a nominal fee.",
       "best": "Oct-Mar",
       "effort": "Easy",
@@ -2381,8 +2397,8 @@ KA.add({
         "The history of Gersoppa"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2442,8 +2458,8 @@ KA.add({
         "Fishing harbour"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2498,8 +2514,8 @@ KA.add({
         "Tibetan food"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2560,7 +2576,7 @@ KA.add({
       ],
       "time": "2-3 hrs",
       "timings": "6 am to 6 pm, all days (Karnataka Tourism)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Forest entry and safari fees are set by the Forest Department; confirm before you go.",
       "best": "Nov-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2620,8 +2636,8 @@ KA.add({
         "Akka Nagalambike cave nearby"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most places of worship in Karnataka are free to enter; ask locally about any special darshan or camera charge.",
       "best": "Oct-Mar",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -2732,7 +2748,7 @@ KA.add({
         "Mid-January fair"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free",
       "best": "Oct-Feb",
       "effort": "Easy",

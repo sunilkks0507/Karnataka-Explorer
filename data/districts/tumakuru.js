@@ -93,7 +93,7 @@ KA.add({
         "Namada Chilume spring nearby"
       ],
       time: "2-4 hrs",
-      timings: "Temples: Not confirmed. Hill road open in daylight",
+      timings: "Temples have set darshan timings, usually opening early morning (Karnataka Tourism). Exact hours not confirmed. Hill road open in daylight",
       entry: "Free (temples); any forest trek fee not confirmed",
       best: "Oct-Feb",
       effort: "Moderate",
@@ -177,8 +177,8 @@ KA.add({
         "Shaded forest walks"
       ],
       time: "30-60 min",
-      timings: "Not confirmed",
-      entry: "Not confirmed",
+      timings: "Not confirmed. Check locally before going",
+      entry: "Not confirmed. Check locally before going",
       best: "Oct-Feb",
       effort: "Easy",
       fromBlr: "≈70 km · 1.5-2 hr",
@@ -254,7 +254,7 @@ KA.add({
         "Quiet village setting"
       ],
       time: "1 hr",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       entry: "Free",
       best: "Oct-Feb",
       effort: "Easy",
@@ -291,7 +291,7 @@ KA.add({
         "Nearby Gangadhareshwara temple"
       ],
       time: "45 min-1 hr",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       entry: "Free",
       best: "Oct-Feb",
       effort: "Easy",
@@ -329,7 +329,7 @@ KA.add({
         "Short, easy climb"
       ],
       time: "1-1.5 hrs",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       entry: "Free",
       best: "Oct-Feb",
       effort: "Easy",
@@ -367,7 +367,7 @@ KA.add({
         "Countryside drive through Koratagere"
       ],
       time: "1 hr (more on Fridays)",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       entry: "Free; special darshan tickets may apply",
       best: "Oct-Feb",
       effort: "Easy",
@@ -404,7 +404,7 @@ KA.add({
         "Annual rathotsava"
       ],
       time: "1 hr",
-      timings: "Not confirmed",
+      timings: "4:30 am to 8:30 pm (Karnataka Tourism)",
       entry: "Free",
       best: "Oct-Mar",
       effort: "Easy",
@@ -515,7 +515,7 @@ KA.add({
         "Old town lanes"
       ],
       time: "1-2 hrs",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Open around the daily prayers; ask before entering",
       entry: "Free",
       best: "Oct-Feb",
       effort: "Easy",
@@ -552,7 +552,7 @@ KA.add({
         "Nidugal fort nearby"
       ],
       time: "2-3 hrs",
-      timings: "Not confirmed",
+      timings: "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
       entry: "Free",
       best: "Oct-Feb",
       effort: "Easy",
@@ -625,7 +625,7 @@ KA.add({
       ],
       time: "15-30 min",
       timings: "Not open to casual visitors (not confirmed)",
-      entry: "Not confirmed",
+      entry: "Not confirmed. Check locally before going",
       best: "Oct-Feb",
       effort: "Easy",
       fromBlr: "≈70 km · 1.5-2 hr",
@@ -666,7 +666,7 @@ KA.add({
     "Sri Chidambarashrama nearby"
   ],
   "time": "1 hr",
-  "timings": "Not confirmed",
+  "timings": "Not confirmed. Check locally before going",
   "entry": "Free (not confirmed)",
   "fromBlr": "≈90 km · 2 hr",
   "fromHq": "≈20 km from Tumakuru",

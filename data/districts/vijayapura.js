@@ -378,7 +378,7 @@ KA.add({
         "Shiva shrine in the city centre"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "In the city centre.",
       "tips": [
@@ -407,6 +407,10 @@ KA.add({
         [
           "Garden timings and fee",
           "Not confirmed."
+        ],
+        [
+          "Garden hours and fees",
+          "Trawell says 9 am to 7 pm and ₹50 adults; Audiala says about 10 am to 5 pm with no official timetable. Fees come from a third-party site. Confirm at the gate; access can be restricted without notice."
         ]
       ],
       "effort": "Easy",
@@ -433,8 +437,8 @@ KA.add({
         "Gardens below the dam (not confirmed)"
       ],
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 7 pm, musical fountain 7:30 pm (Trawell); another listing says about 10 am to 5 pm (Audiala)",
+      "entry": "₹50 adults, ₹25 children; musical fountain ₹20; boating ₹20 (Trawell)",
       "reach": "Road from Vijayapura, about 56 km. The nearest railway station and bus details were not confirmed.",
       "tips": [
         "The reservoir is fullest after the monsoon.",
@@ -449,6 +453,14 @@ KA.add({
         [
           "Wikipedia, Vijayapura district",
           "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Trawell, Almatti Dam",
+          "https://trawell.in/karnataka/bijapur/almatti-dam"
+        ],
+        [
+          "Audiala, Almatti Dam",
+          "https://audiala.com/en/india/karnataka/almatti-dam/"
         ]
       ]
     },
@@ -487,7 +499,7 @@ KA.add({
         "Pilgrimage atmosphere on festival days"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "10 am to 8 pm (Incredible India listing; temple hours may differ)",
       "entry": "Free (not confirmed)",
       "reach": "On NH 13, about 42-44 km from Vijayapura. Buses run from Vijayapura.",
       "tips": [
@@ -503,6 +515,10 @@ KA.add({
         [
           "Wikipedia, Vijayapura district",
           "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Incredible India, Basavana Bagewadi",
+          "https://incredibleindia.gov.in/en/karnataka/vijayapura/basavana-bagewadi"
         ]
       ]
     },
@@ -538,8 +554,8 @@ KA.add({
         "Mahalaxmi temple"
       ],
       "time": "1.5 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments like this usually allow visits in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "By auto or cab from Vijayapura.",
       "tips": [
         "Hire a vehicle for the round trip.",
@@ -592,8 +608,8 @@ KA.add({
         "Parshwanath Basadi black stone idol"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Active temples are usually free to enter, but no source states a fee; ask locally.",
       "reach": "By auto from the city.",
       "tips": [
         "Dress modestly at the basadi.",
@@ -703,8 +719,8 @@ KA.add({
         "Short walk from Malik-e-Maidan"
       ],
       "time": "30 min",
-      "timings": "Not confirmed (India Guide lists 9 am to 5 pm for Malik-e-Maidan nearby)",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments like this usually allow visits in daylight hours; ask locally.",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "In the fort area of Vijayapura. Auto-rickshaws and taxis from the railway station or bus stand reach it quickly.",
       "tips": [
         "The stair has uneven steps. Go slowly.",
@@ -754,8 +770,8 @@ KA.add({
         "Fort-area stop on the Vijayapura circuit"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6:30 am to 8:30 pm (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "In the Vijayapura city monument area. Autos and taxis go from the railway station.",
       "tips": [
         "Ask locally about access before you go, as interior access rules were not confirmed.",
@@ -770,6 +786,10 @@ KA.add({
         [
           "Karnataka Tourism, Vijayapura",
           "https://karnatakatourism.org/tour-item/vijayapura/"
+        ],
+        [
+          "Incredible India, Asar Mahal",
+          "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/asar-mahal"
         ]
       ]
     },
@@ -804,8 +824,8 @@ KA.add({
         "Temple on the opposite side"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 8 pm (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "In Vijayapura city near the fort area. Ask for Taj Bawdi or Chand Bawdi at the autostand.",
       "tips": [
         "Do not go down wet steps. Moss makes them slippery.",
@@ -824,6 +844,10 @@ KA.add({
         [
           "Wikipedia, Bijapur Fort",
           "https://en.wikipedia.org/wiki/Bijapur_Fort"
+        ],
+        [
+          "Incredible India, Taj Bawdi",
+          "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/taj-bawdi"
         ]
       ]
     },
@@ -860,8 +884,8 @@ KA.add({
         "Women's galleries"
       ],
       "time": "30 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 6 pm (Incredible India)",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "Inside Vijayapura Fort. Taxis and autos from the city centre reach the fort area.",
       "tips": [
         "Go in the morning. There is little shade.",
@@ -876,6 +900,10 @@ KA.add({
         [
           "Wikivoyage, Bijapur (Karnataka)",
           "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Incredible India, Gagan Mahal",
+          "https://incredibleindia.gov.in/en/karnataka/vijayapura/gagan-mahal"
         ]
       ]
     },
@@ -917,7 +945,7 @@ KA.add({
       ],
       "time": "30-45 min",
       "timings": "10 am to 5 pm (Traveltriangle; not confirmed)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "In Vijayapura city. Autos and taxis from Gol Gumbaz take a few minutes.",
       "tips": [
         "Part of the complex is an active dargah. Dress modestly and cover your head if asked.",
@@ -1021,7 +1049,7 @@ KA.add({
       ],
       "time": "1 hr",
       "timings": "9:30 am to 4 pm (Incredible India; not confirmed)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. No source states a fee; ask locally.",
       "reach": "On the outskirts of Vijayapura. Take an auto or taxi; the railway station is Vijayapura.",
       "tips": [
         "Ask locally about the current condition and access.",
@@ -1072,7 +1100,7 @@ KA.add({
         "Close to the Sangeet Mahal ruins"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free (not confirmed)",
       "reach": "By road west from Vijayapura. Hire an auto or taxi for the round trip, as buses are sparse.",
       "tips": [

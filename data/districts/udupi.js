@@ -395,6 +395,10 @@ KA.add({
         [
           "Timings and fee",
           "Not confirmed."
+        ],
+        [
+          "Hours",
+          "Only a third-party guide states them. Confirm locally."
         ]
       ],
       "verified": "15 Dec 2026",
@@ -417,8 +421,8 @@ KA.add({
         "Hill views"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 am to 7 pm daily (india-guide.in, a third-party guide)",
+      "entry": "Free (india-guide.in)",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈38 km from Udupi (Thrillophilia)",
@@ -437,6 +441,10 @@ KA.add({
         [
           "Thrillophilia, Udupi tourist places",
           "https://www.thrillophilia.com/udupi-tourist-places"
+        ],
+        [
+          "india-guide.in, Karkala timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/karkala/timings"
         ]
       ]
     },
@@ -522,8 +530,8 @@ KA.add({
         "Four-faced image"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "8 am to 6 pm daily (india-guide.in, a third-party guide)",
+      "entry": "Free (india-guide.in)",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈34 km from Udupi (Trawell)",
@@ -541,6 +549,10 @@ KA.add({
         [
           "Trawell, Udupi places to visit",
           "https://trawell.in/karnataka/udupi/places-to-visit-things-to-do"
+        ],
+        [
+          "india-guide.in, Karkala timings and fees (third-party guide)",
+          "https://india-guide.in/destinations/karkala/timings"
         ]
       ]
     },
@@ -669,8 +681,8 @@ KA.add({
         "Boating (details not confirmed)"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Usually daylight hours; ask locally.",
+      "entry": "Not confirmed. Entry is often free, with separate charges for boating or parking; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈5 km east of Udupi (Wikipedia)",
@@ -781,8 +793,8 @@ KA.add({
         "The falls and pool"
       ],
       "time": "Half to full day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed. A small forest fee applies.",
+      "timings": "Daylight hours only; start the trek by 8 am (Karnataka Tourism)",
+      "entry": "Nominal forest/sanctuary entry fee (Karnataka Tourism); amount not stated",
       "best": "Oct-Jan",
       "effort": "Moderate",
       "fromHq": "≈10 km from Kollur, ≈50 km from Kundapura, ≈75 km from Udupi (Karnataka Tourism)",
@@ -887,8 +899,8 @@ KA.add({
         "Nearby falls"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually allow visits in daylight only; confirm with the Forest Department.",
+      "entry": "Not confirmed. Forest entry and safari fees are set by the Forest Department; confirm before you go.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "Hebri is the nearest town. Distance from Udupi not confirmed.",
@@ -998,8 +1010,8 @@ KA.add({
         "Estuary at the northern end"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
+      "entry": "Not confirmed. Public beaches are usually free to enter; parking or activity charges may apply.",
       "best": "Oct-May",
       "effort": "Easy",
       "fromHq": "≈25 km from Udupi station; Mangaluru airport ≈40 km (Karnataka Tourism)",
@@ -1057,7 +1069,7 @@ KA.add({
         "Backwaters"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Public beaches are usually open through the day; avoid the water after dark and follow lifeguard flags.",
       "entry": "Free",
       "best": "Oct-Mar",
       "effort": "Easy",
@@ -1111,8 +1123,8 @@ KA.add({
         "Katthale Basadi"
       ],
       "time": "2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check on site or with the local office; heritage sites usually keep daytime hours.",
+      "entry": "Not confirmed. Small heritage sites are often free, but ASI or museum-run ones can charge; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromHq": "≈16 km from Udupi (Wikipedia). Thrillophilia says 15.7 km.",
@@ -1265,7 +1277,7 @@ KA.add({
       ],
       "time": "1-2 hrs",
       "timings": "Not confirmed. Shows are usually by arrangement.",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Small museums charge a nominal fee or none; ask at the counter.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈400 km to Udupi (Karnataka Tourism); the island is about 6 km north of Kundapura.",
@@ -1321,7 +1333,7 @@ KA.add({
         "Four teerthas"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
+      "timings": "Not confirmed. Temples and churches here usually open early morning to midday and again in the evening; ask locally.",
       "entry": "Free",
       "best": "Oct-Feb",
       "effort": "Easy",

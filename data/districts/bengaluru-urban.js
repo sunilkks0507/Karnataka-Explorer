@@ -69,7 +69,7 @@ KA.add({
         "Toy train at Jawahar Bal Bhavan"
       ],
       "time": "1-3 hrs",
-      "timings": "Most sources say 6 am to 6 pm; others differ. Not confirmed",
+      "timings": "Open to walkers from 5 am; the library is 8 am to 8 pm (Karnataka Tourism). Vehicles are restricted 5 to 8 am. Some sources give other closing times; check at the gate",
       "entry": "Free. Aquarium, toy train and museums charge extra",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -94,6 +94,7 @@ KA.add({
       ],
       "mapQuery": "Cubbon Park, Kasturba Road, Bengaluru",
       "sources": [
+        ["Karnataka Tourism, Cubbon Park","https://karnatakatourism.org/tour-item/cubbon-park/"],
         [
           "Deccan Herald, Extended timings, limited security: are public parks safe after dark",
           "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fextended-timings-limited-security-are-bengalurus-public-parks-really-safe-after-dark-3715728"
@@ -327,8 +328,8 @@ KA.add({
         "Zoo and safari at the biological park"
       ],
       "time": "Half day with the zoo",
-      "timings": "Zoo and safari 9:30 am to 5 pm, closed Tuesdays. Wider forest access: Not confirmed",
-      "entry": "See Bannerghatta Biological Park. Forest permits: Not confirmed",
+      "timings": "Zoo and safari 9:30 am to 5 pm, closed Tuesdays. Karnataka Tourism gives safari timings as 10 am to 4:30 pm. Wider forest access: ask the forest office",
+      "entry": "See Bannerghatta Biological Park. Forest trekking permits: ask the forest office",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈22 km · 35-50 min",
@@ -389,7 +390,7 @@ KA.add({
         "Halasuru Someshwara Temple nearby"
       ],
       "time": "1-2 hrs",
-      "timings": "6 am to 7 pm (Karnataka Tourism); 6 am to 8 pm (Incredible India). Boating hours: Not confirmed",
+      "timings": "6 am to 7 pm (Karnataka Tourism); 6 am to 8 pm (Incredible India). Boating hours: ask at the boat club",
       "entry": "₹25 for adults after 8 am (Karnataka Tourism); under 12 free. Boating extra",
       "best": "Oct-Feb",
       "effort": "Easy",
@@ -498,8 +499,8 @@ KA.add({
         "Views from the Bellary Road side"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Lakes in Bengaluru usually open early morning to evening; ask at the gate",
+      "entry": "Not confirmed. Wikipedia says the lessee was allowed to charge entry fees; check at the gate",
       "best": "Nov-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",
@@ -550,8 +551,8 @@ KA.add({
         "Trees and plants along the path"
       ],
       "time": "1-2 hrs",
-      "timings": "6 to 9 am and 4 to 7 pm (Wikipedia). Not confirmed locally",
-      "entry": "Not confirmed",
+      "timings": "6 to 9 am and 4 to 7 pm (Wikipedia)",
+      "entry": "Free public lake walk (Wikipedia describes it as open to everybody). No ticket is mentioned",
       "best": "Nov-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",
@@ -602,8 +603,8 @@ KA.add({
         "Children's park"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. City lakes usually open early morning to evening; check locally",
+      "entry": "Not confirmed. Lake walks are usually free; check locally",
       "best": "Nov-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",
@@ -706,8 +707,8 @@ KA.add({
         "Community-restored lake"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Community-run city lakes usually open early morning to evening; check locally",
+      "entry": "Not confirmed. Lake walks are usually free; check locally",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",
@@ -819,8 +820,8 @@ KA.add({
         "Open scrub landscape"
       ],
       "time": "Half day",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Birdwatchers go at dawn and dusk; ask the forest department about access",
+      "entry": "Not confirmed. Check with the forest department before going",
       "best": "Nov-Feb",
       "effort": "Easy",
       "fromBlr": "≈18-26 km · 45-60 min",
@@ -872,8 +873,8 @@ KA.add({
         "Rocky hill views"
       ],
       "time": "2-3 hrs",
-      "timings": "Early morning is best; official hours not confirmed",
-      "entry": "Not confirmed",
+      "timings": "6 to 10 am is the suggested visiting window (Karnataka Tourism); no official hours found",
+      "entry": "Not confirmed. No ticket is mentioned by Karnataka Tourism",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "≈20 km · 45 min",
@@ -930,8 +931,8 @@ KA.add({
         "Bull Temple next door"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. City parks usually open early morning to evening; check locally",
+      "entry": "Not confirmed. Park entry is usually free or a small fee; check at the gate",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",
@@ -1036,8 +1037,8 @@ KA.add({
         "Family picnic spot"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "11 am to 7 pm on all days (Karnataka Tourism)",
+      "entry": "Not confirmed. Check locally before going",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "In the city",

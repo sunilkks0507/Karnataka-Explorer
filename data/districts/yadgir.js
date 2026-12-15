@@ -72,8 +72,8 @@ KA.add({
         "Views over the town and the Bhima river"
       ],
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "fromBlr": "Not confirmed",
@@ -125,8 +125,8 @@ KA.add({
         "Jain temple and Devar Baavi"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -175,8 +175,8 @@ KA.add({
         "Bar-headed goose (winter visitor, per species list)"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Forest areas usually have fixed visiting hours and may need a Forest Department permit or ticket; ask the local forest office before going.",
+      "entry": "Not confirmed. Ask the local forest office about fees and permits.",
       "best": "Oct-Feb (migratory birds; not confirmed)",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -225,8 +225,8 @@ KA.add({
         "Reservoir views"
       ],
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "best": "Monsoon and after (not confirmed)",
       "effort": "Easy",
       "fromBlr": "Not confirmed",
@@ -249,8 +249,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Deepavali or Makara Sankranti",
       "effort": "Easy",
       "tips": [
@@ -300,8 +300,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Falls are best seen by day and mostly in or after the monsoon; ask locally about access.",
+      "entry": "Not confirmed. Ask locally whether any fee applies.",
       "best": "Aug-Oct (after rain, not confirmed)",
       "effort": "Moderate",
       "tips": [
@@ -349,8 +349,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Dams and lakes are usually visited by day; access can be limited when authorities close the site; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any entry fee applies.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -395,8 +395,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -442,8 +442,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -489,8 +489,8 @@ KA.add({
     },
     {
       "time": "1-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Treat as a daylight visit and avoid the heat of the day; ask locally.",
+      "entry": "Not confirmed. Ask locally whether any fee or permission applies.",
       "best": "Oct-Feb",
       "effort": "Moderate",
       "tips": [
@@ -536,8 +536,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -582,8 +582,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples and dargahs here usually open early morning to midday and again in the evening; ask locally.",
+      "entry": "Not confirmed. Most temples and dargahs have no ticket, but donations and special darshan fees vary; ask locally.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [
@@ -628,8 +628,8 @@ KA.add({
     },
     {
       "time": "1 hr",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Open-air monuments are usually visited in daylight hours; ask locally or at the gate.",
+      "entry": "Not confirmed. Some protected monuments charge a small ticket and others are free; ask at the gate.",
       "best": "Oct-Feb",
       "effort": "Easy",
       "tips": [

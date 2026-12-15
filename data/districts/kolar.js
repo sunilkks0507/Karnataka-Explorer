@@ -301,8 +301,8 @@ KA.add({
         "Cyanide Hills",
         "Mine shafts from outside"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Check locally before going",
+      "entry": "Not confirmed. Check locally before going",
       "fromBlr": "≈100 km · 2.5 hr",
       "fromHq": "≈30 km from Kolar town",
       "reach": "KGF (Robertsonpet) has a railway station on the Bengaluru line, and buses from Bengaluru and Kolar.",
@@ -363,7 +363,7 @@ KA.add({
         "Hill shrines and caves"
       ],
       "timings": "7:30 am to 8:30 pm (Wanderon, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈100 km · 2.5 hr",
       "fromHq": "≈35 km from Kolar town",
       "reach": "By road from Mulbagal, about 12-15 km (sources differ).",
@@ -417,7 +417,7 @@ KA.add({
         "Someshwara temple on the boulder"
       ],
       "timings": "6 am to 6 pm (Wanderon, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈110 km · 2.5-3 hr",
       "fromHq": "≈40 km from Kolar town",
       "reach": "By road from Mulbagal, 12 km.",
@@ -469,8 +469,8 @@ KA.add({
         "Narasimha shrine",
         "Cave"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈100 km · 2.5 hr",
       "fromHq": "≈30 km from Kolar town",
       "reach": "By road, 2 km from Mulbagal.",
@@ -517,8 +517,8 @@ KA.add({
       "highlights": [
         "Temple and pushkarini"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Temples here usually open early morning to midday and again in the evening; ask locally",
+      "entry": "Not confirmed. Entry to Hindu and Jain temples is usually free; special darshan or ticketed services may cost extra",
       "fromBlr": "≈100 km · 2.5 hr",
       "fromHq": "≈30 km from Kolar town",
       "reach": "By road, 4 km from Mulbagal.",
@@ -567,7 +567,7 @@ KA.add({
         "Shravana crowds"
       ],
       "timings": "6 am to 6 pm (Wanderon, not official)",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed. Check locally before going",
       "fromBlr": "≈90 km · 2 hr",
       "fromHq": "≈25 km from Kolar town",
       "reach": "By road via Bethamangala or Bangarapet.",
@@ -668,8 +668,8 @@ KA.add({
         "Fort ruins",
         "Inscriptions near the fort"
       ],
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed. Monuments run by ASI or the state usually open from about 9 am to 5:30 pm; check the board at the gate",
+      "entry": "Not confirmed. Ticketed monuments charge a small fee; many hill forts are free",
       "fromBlr": "≈90 km · 2 hr",
       "fromHq": "≈40 km from Kolar town",
       "reach": "By road via Bangarapet.",
