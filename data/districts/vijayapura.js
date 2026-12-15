@@ -4,7 +4,7 @@ KA.add({
   "kannada": "ವಿಜಯಪುರ",
   "hq": "Vijayapura",
   "region": "North Karnataka",
-  "fromBlr": "≈519 km by road (Wikipedia)",
+  "fromBlr": "≈519 km by road (Wikipedia); Karnataka Tourism says 530 km",
   "intro": [
     "Vijayapura, formerly Bijapur, was the capital of the Adil Shahi sultans, who ruled from 1490 to 1686. The city is known for Gol Gumbaz, Ibrahim Rauza, the fort and a cluster of mosques and tombs.",
     "Most city monuments are close together, so a full day covers the main ones. Almatti Dam and Basavana Bagewadi can be added as a day trip."
@@ -35,6 +35,14 @@ KA.add({
     [
       "India Guide, Bijapur timings and fees",
       "https://india-guide.in/destinations/bijapur/timings/"
+    ],
+    [
+      "Karnataka Tourism, Vijayapura",
+      "https://karnatakatourism.org/tour-item/vijayapura/"
+    ],
+    [
+      "Wikivoyage, Bijapur (Karnataka)",
+      "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
     ]
   ],
   "places": [
@@ -43,7 +51,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings and fee",
-          "India Guide lists 10 am to 5 pm and ₹25 or ₹600. Deccan Herald reported plans for longer evening hours, but this was not confirmed as current. Check at the gate."
+          "Sources disagree and none is an ASI page. India Guide: 10 am to 5 pm, ₹25 Indians, ₹600 foreigners. Wikivoyage: 6 am to 6 pm, ₹15 and ₹100. Trawell: 10 am to 5 pm, ₹10 and ₹100, museum ₹25. Deccan Herald (Sept 2019) said ₹25 and dawn to dusk, with plans to extend to 9 pm; that extension is not confirmed as current. ASI revises fees, so check at the gate."
         ]
       ],
       "effort": "Easy",
@@ -94,6 +102,14 @@ KA.add({
         [
           "Wikipedia, Bijapur, Karnataka",
           "https://en.wikipedia.org/wiki/Bijapur,_Karnataka"
+        ],
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Deccan Herald, Gol Gumbaz to be open till 9 pm soon (2019)",
+          "https://www.deccanherald.com/india/karnataka/gol-gumbaz-to-be-open-for-tourists-till-9-pm-soon-762375.html"
         ]
       ]
     },
@@ -102,7 +118,7 @@ KA.add({
       "checkFirst": [
         [
           "Timings and fee",
-          "Only India Guide gave these. Confirm at the gate."
+          "India Guide gives 9 am to 6 pm and ₹20 / ₹500. Wikivoyage gives 6 am to 6 pm and ₹5 / ₹100. Incredible India gives 6 am to 6 pm and no fee. No ASI page could be read. Check at the gate."
         ]
       ],
       "effort": "Easy",
@@ -148,6 +164,14 @@ KA.add({
         [
           "India Guide, Bijapur timings and fees",
           "https://india-guide.in/destinations/bijapur/timings/"
+        ],
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Incredible India, Ibrahim Rauza",
+          "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/ibrahim-rauza"
         ]
       ]
     },
@@ -206,6 +230,10 @@ KA.add({
         [
           "India Guide, Bijapur timings and fees",
           "https://india-guide.in/destinations/bijapur/timings/"
+        ],
+        [
+          "Wikipedia, Bijapur Fort",
+          "https://en.wikipedia.org/wiki/Bijapur_Fort"
         ]
       ]
     },
@@ -213,41 +241,41 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Details",
-          "Cannon length, Upli Burj opening hours and fees were not confirmed."
+          "Fee and hours",
+          "India Guide gives ₹10 / ₹500 and 9 am to 5 pm. Wikivoyage and Karnataka Tourism give no fee or hours. Check on site."
         ]
       ],
       "effort": "Moderate",
       "fromBlr": "≈519 km (Wikipedia)",
       "fromHq": "In the city",
       "best": "Oct-Feb",
-      "id": "malik-e-maidan-and-upli-burj",
-      "name": "Malik-e-Maidan and Upli Burj",
+      "id": "malik-e-maidan",
+      "name": "Malik-e-Maidan (giant cannon)",
       "cat": "heritage",
       "tags": [
         "cannon",
-        "tower",
-        "fort"
+        "fort",
+        "adil shahi"
       ],
       "area": "Vijayapura city",
-      "tagline": "A big cannon on a fort bastion, and a 16th-century watchtower from the Adil Shahi city defences.",
+      "tagline": "A huge medieval cannon on a platform in the fort, said to weigh about 55 tons and to be cast from five metals.",
       "about": [
-        "India Guide lists Malik-e-Maidan at 9 am to 5 pm daily, with a ticket of ₹10 for Indians and ₹500 for foreigners. Wikipedia's district page mentions the Uppali Buruj tower among the city's sights, and says the fort was completed in 1566.",
-        "Wikipedia also says the fort walls are strong, with a moat about 100 yards wide. Other details were not confirmed."
+        "Wikivoyage describes Malik-e-Maidan as a huge cannon, said to weigh 55 tons and to be made of five metals. Karnataka Tourism lists it among the main sights and calls it the world's largest medieval cannon.",
+        "India Guide lists a ticket of ₹10 for Indians and ₹500 for foreigners and hours of 9 am to 5 pm. Other details were not confirmed."
       ],
       "highlights": [
-        "Cannon at Malik-e-Maidan",
-        "Climb up the Upli Burj tower",
-        "Views over the fort walls"
+        "The giant cannon",
+        "Platform with views over the fort",
+        "Next to the Upli Burj tower"
       ],
-      "time": "1 hr",
+      "time": "30 min",
       "timings": "9 am to 5 pm, daily (India Guide, Malik-e-Maidan)",
       "entry": "₹10 Indians, ₹500 foreigners (India Guide)",
       "reach": "Inside the old fort area. Autos from the station.",
       "tips": [
-        "The tower climb uses uneven steps.",
-        "Go in the morning for the light.",
-        "Do not climb on the cannon."
+        "Do not climb on the cannon.",
+        "Combine with Upli Burj, which is close by.",
+        "Go in the morning for softer light."
       ],
       "mapQuery": "Malik-e-Maidan, Vijayapura, Karnataka",
       "sources": [
@@ -256,8 +284,12 @@ KA.add({
           "https://india-guide.in/destinations/bijapur/timings/"
         ],
         [
-          "Wikipedia, Vijayapura district",
-          "https://en.wikipedia.org/wiki/Vijayapura_district"
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Karnataka Tourism, Vijayapura",
+          "https://karnatakatourism.org/tour-item/vijayapura/"
         ]
       ]
     },
@@ -358,6 +390,10 @@ KA.add({
         [
           "Wikipedia, Vijayapura district",
           "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Utsav (Ministry of Culture), Sri Siddeshwara Fair, Vijayapura",
+          "https://utsav.gov.in/view-event/sri-siddeshwara-fairvijayapura-1"
         ]
       ]
     },
@@ -514,6 +550,10 @@ KA.add({
         [
           "Wikipedia, Vijayapura district",
           "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Trodly, Toravi Narasimha Temple",
+          "https://trodly.com/india/destination-114/toravi-narasimha-temple"
         ]
       ]
     },
@@ -523,6 +563,10 @@ KA.add({
         [
           "Details",
           "Only one source. Timings and fees not confirmed."
+        ],
+        [
+          "Ranking",
+          "Wikipedia's district page calls it the third tallest Shiva statue; the Shivagiri page says fourth tallest."
         ]
       ],
       "effort": "Easy",
@@ -560,6 +604,14 @@ KA.add({
         [
           "Wikipedia, Vijayapura district",
           "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Wikipedia, Shivagiri",
+          "https://en.wikipedia.org/wiki/Shivagiri"
+        ],
+        [
+          "Incredible India, Shivagiri Temple",
+          "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/shivagiri-temple"
         ]
       ]
     },
@@ -584,8 +636,8 @@ KA.add({
         "Courtyard and ablution reservoir"
       ],
       "time": "45 min",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "9 am to 6 pm (Traveltriangle; not confirmed)",
+      "entry": "Free (Wikivoyage)",
       "best": "Oct-Feb",
       "effort": "Easy",
       "fromBlr": "≈519 km (Wikipedia)",
@@ -611,6 +663,432 @@ KA.add({
         [
           "Wikipedia, Bijapur, Karnataka",
           "https://en.wikipedia.org/wiki/Bijapur,_Karnataka"
+        ],
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access",
+          "Hours and any ticket were not confirmed. Check at the gate."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "upli-burj",
+      "name": "Upli Burj (Hyder Burj)",
+      "cat": "heritage",
+      "tags": [
+        "tower",
+        "fort",
+        "view"
+      ],
+      "area": "Vijayapura city",
+      "tagline": "A 1584 watchtower in the fort with cannons on top and a 360-degree view of the city.",
+      "about": [
+        "Wikivoyage says Upli Burj was built in 1584. It has cannons at the top and a 360-degree view of the town. Wikipedia's district page also names the Uppali Buruj tower among the city's sights.",
+        "You climb a stair to the top. The tower stands near the Malik-e-Maidan cannon, so the two are usually seen together."
+      ],
+      "highlights": [
+        "View over the fort and city",
+        "Cannons on the tower",
+        "Short walk from Malik-e-Maidan"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed (India Guide lists 9 am to 5 pm for Malik-e-Maidan nearby)",
+      "entry": "Not confirmed",
+      "reach": "In the fort area of Vijayapura. Auto-rickshaws and taxis from the railway station or bus stand reach it quickly.",
+      "tips": [
+        "The stair has uneven steps. Go slowly.",
+        "Go in the morning or late afternoon for lighter heat."
+      ],
+      "mapQuery": "Upli Burj, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Wikipedia, Vijayapura district",
+          "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access and hours",
+          "Not confirmed on any source read."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "asar-mahal",
+      "name": "Asar Mahal",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "adil shahi",
+        "relics"
+      ],
+      "area": "Vijayapura city",
+      "tagline": "A palace built in 1646 that served as a hall of justice for the Adil Shahi sultan.",
+      "about": [
+        "Wikivoyage says Asar Mahal was built in 1646 by Sultan Mohammed as a hall of justice. No fee or timings are listed there.",
+        "Karnataka Tourism does not list it in its short places list for Vijayapura. Read the board at the gate and ask the caretaker about access."
+      ],
+      "highlights": [
+        "Adil Shahi hall of justice",
+        "Fort-area stop on the Vijayapura circuit"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "reach": "In the Vijayapura city monument area. Autos and taxis go from the railway station.",
+      "tips": [
+        "Ask locally about access before you go, as interior access rules were not confirmed.",
+        "Dress modestly."
+      ],
+      "mapQuery": "Asar Mahal, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Karnataka Tourism, Vijayapura",
+          "https://karnatakatourism.org/tour-item/vijayapura/"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Name and builder",
+          "Wikivoyage says Taj Bawdi, Karnataka Tourism says Chand Bawdi, and Wikipedia's fort page links the names. Builder was not confirmed."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "taj-bawdi",
+      "name": "Taj Bawdi (Chand Bawdi)",
+      "cat": "heritage",
+      "tags": [
+        "stepwell",
+        "adil shahi"
+      ],
+      "area": "Vijayapura city",
+      "tagline": "A large Adil Shahi stepwell near the old city gate, with a gateway and arched sides.",
+      "about": [
+        "Wikivoyage describes Taj Bawdi as a large well with a Rama temple on the opposite side. Karnataka Tourism calls the stepwell Chand Bawdi. Wikipedia's Bijapur Fort page uses both names, Chand Bawdi and Taj Bavdi, and credits the structure to the reign of Ali Adil Shah I.",
+        "The sources disagree on the exact name and builder, so use the name on the board at the site."
+      ],
+      "highlights": [
+        "Large stepwell with gateway",
+        "Temple on the opposite side"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "reach": "In Vijayapura city near the fort area. Ask for Taj Bawdi or Chand Bawdi at the autostand.",
+      "tips": [
+        "Do not go down wet steps. Moss makes them slippery.",
+        "Stay behind barriers where they exist."
+      ],
+      "mapQuery": "Taj Bawdi, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ],
+        [
+          "Karnataka Tourism, Vijayapura",
+          "https://karnatakatourism.org/tour-item/vijayapura/"
+        ],
+        [
+          "Wikipedia, Bijapur Fort",
+          "https://en.wikipedia.org/wiki/Bijapur_Fort"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Hours and ticket",
+          "Not confirmed on any source read."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "gagan-mahal",
+      "name": "Gagan Mahal",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "durbar hall",
+        "fort"
+      ],
+      "area": "Vijayapura Fort",
+      "tagline": "The ruined royal hall of the Adil Shahi rulers, with one very large central arch.",
+      "about": [
+        "Wikipedia says Gagan Mahal, the heavenly palace, stands in Bijapur Fort west of the Anand Mahal. It is believed to have been built by Ali Adil Shah in 1561, though some evidence suggests it existed under Yusuf Adil Shah.",
+        "It was a royal residence and a durbar hall. A large central arch spans the hall, with a smaller arch on each side. Wooden latticed windows, balconies and galleries with hanging screens let women watch the court."
+      ],
+      "highlights": [
+        "Large central arch",
+        "Durbar hall",
+        "Women's galleries"
+      ],
+      "time": "30 min",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "reach": "Inside Vijayapura Fort. Taxis and autos from the city centre reach the fort area.",
+      "tips": [
+        "Go in the morning. There is little shade.",
+        "Ask at the gate whether the interior is open."
+      ],
+      "mapQuery": "Gagan Mahal, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Gagan Mahal",
+          "https://en.wikipedia.org/wiki/Gagan_Mahal"
+        ],
+        [
+          "Wikivoyage, Bijapur (Karnataka)",
+          "https://en.wikivoyage.org/wiki/Bijapur_(Karnataka)"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Hours",
+          "Traveltriangle says 10 am to 5 pm. Not confirmed elsewhere."
+        ],
+        [
+          "Builder",
+          "Traveltriangle says Aurangzeb ordered it; Wikipedia says it holds a commander who joined the Mughals. Details are unclear."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "jod-gumbaz",
+      "name": "Jod Gumbaz",
+      "cat": "heritage",
+      "tags": [
+        "tombs",
+        "dargah",
+        "late adil shahi"
+      ],
+      "area": "Vijayapura city",
+      "tagline": "A pair of tombs completed in 1687, holding a Mughal-aligned commander and his spiritual adviser.",
+      "about": [
+        "Wikipedia says Jod Gumbaz, the twin domes, is a complex of two tombs completed in 1687. The larger octagonal tomb holds Khan Muhammad, a commander who changed sides to the Mughals, and his son. The square tomb to the north holds his adviser Abdul Razzaq Qadiri and is revered as a dargah.",
+        "A smaller tomb to the west holds Sidi Rehan, an officer of Muhammad Adil Shah. The complex is a protected monument of national importance."
+      ],
+      "highlights": [
+        "Octagonal tomb with trefoil parapet",
+        "Dargah of Abdul Razzaq Qadiri",
+        "Third smaller tomb"
+      ],
+      "time": "30-45 min",
+      "timings": "10 am to 5 pm (Traveltriangle; not confirmed)",
+      "entry": "Not confirmed",
+      "reach": "In Vijayapura city. Autos and taxis from Gol Gumbaz take a few minutes.",
+      "tips": [
+        "Part of the complex is an active dargah. Dress modestly and cover your head if asked.",
+        "Combine with Gol Gumbaz and the Jama Masjid."
+      ],
+      "mapQuery": "Jod Gumbaz, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Jod Gumbaz",
+          "https://en.wikipedia.org/wiki/Jod_Gumbaz"
+        ],
+        [
+          "Traveltriangle, Tourist places in Bijapur",
+          "https://traveltriangle.com/blog/tourist-places-in-bijapur/"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Hours and fee",
+          "Only Trawell gives 6 am to 6 pm and free entry. Check on site."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "In the city",
+      "id": "mehtar-mahal",
+      "name": "Mehtar Mahal",
+      "cat": "heritage",
+      "tags": [
+        "gateway",
+        "mosque",
+        "carvings"
+      ],
+      "area": "Vijayapura Fort",
+      "tagline": "A small ornate gateway to a mosque, dated to 1620, with carved birds on its slender minarets.",
+      "about": [
+        "Wikipedia's Bijapur Fort page says Mehtar Mahal, dated to 1620, is one of the most elegant structures in the fort. The gateway has three arches and leads to the Mehtar mosque, a three-storey building. Its two slender minarets are covered with carved birds and rows of swans.",
+        "The brackets and stone trellis show Hindu architectural influence. Trawell reports a story that a palace sweeper built it with gold coins tipped by the king, and a second version in which a fakir built it with donations. These are legends, not confirmed history."
+      ],
+      "highlights": [
+        "Three-arched gateway",
+        "Minarets with carved birds and swans",
+        "Stone trellis work"
+      ],
+      "time": "20-30 min",
+      "timings": "6 am to 6 pm (Trawell; not confirmed)",
+      "entry": "Free (Trawell)",
+      "reach": "In the fort area of Vijayapura. Autos and taxis go from the city centre.",
+      "tips": [
+        "It is small, so combine it with Gagan Mahal and the Jama Masjid.",
+        "Dress modestly near the mosque."
+      ],
+      "mapQuery": "Mehtar Mahal, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Bijapur Fort",
+          "https://en.wikipedia.org/wiki/Bijapur_Fort"
+        ],
+        [
+          "Trawell, Mehtar Mahal",
+          "https://www.trawell.in/karnataka/bijapur/mehtar-mahal"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Condition and access",
+          "Only one source was read. Confirm before you travel."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "Outskirts of Vijayapura (distance not confirmed)",
+      "id": "kumatagi-summer-palace",
+      "name": "Kumatagi Summer Palace",
+      "cat": "heritage",
+      "tags": [
+        "palace",
+        "lake",
+        "adil shahi"
+      ],
+      "area": "Kumatagi",
+      "tagline": "A former royal summer retreat of the Adil Shahis with a palace, a lake and bathhouses on the edge of Vijayapura.",
+      "about": [
+        "Incredible India describes Kumatagi as a village on the outskirts of Vijayapura, known for a summer retreat built under Mohammad Adil Shah (1627 to 1656). It has a lake, a palace and royal bathhouses, with water flowing around the buildings and wall paintings of Adil Shahi life.",
+        "Incredible India lists hours of 9:30 am to 4 pm. The page does not say whether the site is currently open or how to enter."
+      ],
+      "highlights": [
+        "Palace and bathhouses",
+        "Lake",
+        "Wall paintings of Adil Shahi life"
+      ],
+      "time": "1 hr",
+      "timings": "9:30 am to 4 pm (Incredible India; not confirmed)",
+      "entry": "Not confirmed",
+      "reach": "On the outskirts of Vijayapura. Take an auto or taxi; the railway station is Vijayapura.",
+      "tips": [
+        "Ask locally about the current condition and access.",
+        "Carry water. There is little shade."
+      ],
+      "mapQuery": "Kumatagi, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Incredible India, Kumatagi",
+          "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/kumatagi"
+        ],
+        [
+          "Wikipedia, Vijayapura district",
+          "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Timings",
+          "Not confirmed on any source read."
+        ]
+      ],
+      "fromBlr": "≈519 km (Wikipedia)",
+      "fromHq": "≈8 km west of Vijayapura (Wikipedia)",
+      "id": "torvi-narasimha-temple",
+      "name": "Torvi Laxmi Narasimha Temple",
+      "cat": "worship",
+      "tags": [
+        "cave temple",
+        "narasimha",
+        "underground"
+      ],
+      "area": "Torvi",
+      "tagline": "An underground cave temple of Narasimha near the Navaraspur ruins, visited by pilgrims on Saturdays.",
+      "about": [
+        "Wikipedia's district page says Toravi is about 8 km west of Vijayapura and has a Laxmi-Narasimha cave temple, a Mahalaxmi temple and the Navarasapura Sangeet Mahal ruins. Trodly says the Narasimha temple is built underground and that people visit every Saturday.",
+        "The builder and date were not stated in the sources read."
+      ],
+      "highlights": [
+        "Underground Narasimha temple",
+        "Saturday pilgrim visits",
+        "Close to the Sangeet Mahal ruins"
+      ],
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Free (not confirmed)",
+      "reach": "By road west from Vijayapura. Hire an auto or taxi for the round trip, as buses are sparse.",
+      "tips": [
+        "Dress modestly and remove footwear.",
+        "Saturdays are busiest.",
+        "Combine with the Torvi Sangeet Mahal ruins."
+      ],
+      "mapQuery": "Torvi Narasimha Temple, Vijayapura, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Vijayapura district",
+          "https://en.wikipedia.org/wiki/Vijayapura_district"
+        ],
+        [
+          "Trodly, Toravi Narasimha Temple",
+          "https://trodly.com/india/destination-114/toravi-narasimha-temple"
         ]
       ]
     }

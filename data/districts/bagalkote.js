@@ -39,12 +39,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Entry fee",
-          "Tusk Travel gives ₹30 and ₹500 in one place and ₹25 and ₹600 in its FAQ. Confirm at the ticket counter."
-        ],
-        [
-          "Opening hours",
-          "Only Tusk Travel's FAQ gives 9 am to 5:30 pm. Confirm before travelling."
+          "Entry fee and hours",
+          "Way to India gives about ₹25 and ₹300 and dawn to dusk. Earlier sources gave ₹30, ₹500 to ₹600 and 9 am to 5:30 pm. ASI revises fees, so check at the gate."
         ]
       ],
       "effort": "Moderate",
@@ -71,8 +67,8 @@ KA.add({
         "Views over Agastya Lake from the steps"
       ],
       "time": "2-3 hrs",
-      "timings": "9 am to 5:30 pm, daily (one source; not confirmed)",
-      "entry": "₹25 to ₹30 for Indians, ₹500 to ₹600 for foreigners; sources disagree",
+      "timings": "Roughly dawn to dusk (Way to India). Another source says 9 am to 5:30 pm.",
+      "entry": "About ₹25 for Indians, SAARC and BIMSTEC visitors and about ₹300 for other foreigners; under 15 free (Way to India). An older source lists ₹30 and ₹500 to ₹600.",
       "best": "Oct-Feb",
       "fromBlr": "≈589 km · about 9 hr",
       "fromHq": "≈30 km from Bagalkote town",
@@ -97,6 +93,10 @@ KA.add({
         [
           "Wikipedia, Badami",
           "https://en.wikipedia.org/wiki/Badami"
+        ],
+        [
+          "Way to India, Badami Aihole Pattadakal (fees and timings)",
+          "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
         ]
       ]
     },
@@ -262,12 +262,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Distance to Badami",
-          "Wikipedia's Aihole page says 35 km in one place and about 23 km in another."
-        ],
-        [
-          "Timings and fees",
-          "Not found in the sources opened. Ask at the ASI office or the museum."
+          "Entry fee and hours",
+          "Way to India says fee sources differ and gives no hours. Check at the Durga temple ticket counter."
         ]
       ],
       "effort": "Easy",
@@ -294,12 +290,12 @@ KA.add({
         "ASI museum in the Durga complex"
       ],
       "time": "2-3 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Not confirmed (ASI site; Way to India gives no hours)",
+      "entry": "About ₹20 to ₹30 for Indians and about ₹300 for foreigners (Way to India, which says sources differ)",
       "best": "Oct-Feb",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
-      "reach": "Wikipedia lists Hunagunda as the nearest city. Aihole is about 9.7 km from Pattadakal. Wikipedia gives 23 km and 35 km for Badami in different places, so ask locally.",
+      "fromBlr": "≈590 km",
+      "fromHq": "≈35 km from Badami; ≈9.7 km from Pattadakal (Wikipedia)",
+      "reach": "Road: about 35 km from Badami by road. Buses and taxis run from Badami and Pattadakal. Nearest railway station is Badami; nearest airports are Hubballi and Belagavi.",
       "tips": [
         "Hire a local guide or use the village signs, as temples are scattered.",
         "Wear shoes you can remove easily at active shrines.",
@@ -315,6 +311,14 @@ KA.add({
         [
           "Wikipedia, Bagalkot district",
           "https://en.wikipedia.org/wiki/Bagalkote_district"
+        ],
+        [
+          "Karnataka Tourism, Aihole",
+          "https://karnatakatourism.org/tour-item/aihole/"
+        ],
+        [
+          "Way to India, Badami Aihole Pattadakal (fees and timings)",
+          "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
         ]
       ]
     },
@@ -322,41 +326,41 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Timings and fees",
-          "Not found in the sources opened."
+          "Ticket",
+          "Whether this cave needs a separate ticket was not confirmed."
         ]
       ],
       "effort": "Moderate",
-      "id": "ravanaphadi-cave-meguti-temple",
-      "name": "Ravanaphadi Cave and Meguti Jain Temple",
+      "id": "ravanaphadi-cave-aihole",
+      "name": "Ravanaphadi Cave, Aihole",
       "cat": "heritage",
       "tags": [
         "cave",
-        "jain",
-        "inscription"
+        "rock-cut",
+        "shiva"
       ],
       "area": "Aihole, Hungund taluk",
-      "tagline": "A 6th-century rock-cut Shiva cave and a hilltop Jain temple that carries a famous inscription of 634 CE.",
+      "tagline": "A 6th century rock-cut Shiva shrine on a hill road less than 1 km from the Durga temple complex.",
       "about": [
-        "Wikipedia dates the Ravanaphadi cave to the 6th century. It lies less than 1 km northeast of the Durga temple complex.",
-        "The Meguti Jain temple stands on Meguti hill and is dedicated to Mahavira. It holds the Aihole Prashasti inscription, dated Saka 556 (634 CE), which praises the king Pulakeshin II."
+        "Wikipedia dates the Ravanaphadi cave to the 6th century. It lies less than 1 km northeast of the Durga temple complex at Aihole.",
+        "Karnataka Tourism describes it as early rock-cut architecture with Shiva panels. It is a short stop on the Aihole circuit."
       ],
       "highlights": [
-        "Rock-cut Ravanaphadi cave",
-        "Meguti temple and its inscription",
-        "Views over the village from Meguti hill"
+        "Rock-cut shrine with Shiva panels",
+        "Early Chalukya cave architecture",
+        "Short walk from the Durga temple complex"
       ],
-      "time": "1 hr",
+      "time": "30 min",
       "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "entry": "Not confirmed (likely covered by the Aihole ASI ticket)",
       "best": "Oct-Feb",
       "fromBlr": "Not confirmed",
       "fromHq": "Not confirmed",
       "reach": "In and around Aihole village. An auto or a local guide helps find the sites.",
       "tips": [
-        "The Meguti hill needs a short climb on rock steps.",
-        "Go early to avoid the heat.",
-        "Photography rules are not confirmed."
+        "Go early or late, as the site is open and sunny.",
+        "Combine with Meguti Jain temple and the Durga complex.",
+        "Carry water. Shops are few."
       ],
       "mapQuery": "Ravanaphadi Cave, Aihole, Karnataka",
       "sources": [
@@ -365,8 +369,8 @@ KA.add({
           "https://en.wikipedia.org/wiki/Aihole"
         ],
         [
-          "Wikipedia, Bagalkot district",
-          "https://en.wikipedia.org/wiki/Bagalkote_district"
+          "Karnataka Tourism, Aihole",
+          "https://karnatakatourism.org/tour-item/aihole/"
         ]
       ]
     },
@@ -374,8 +378,8 @@ KA.add({
       "verified": "15 Dec 2026",
       "checkFirst": [
         [
-          "Timings and fees",
-          "Not confirmed. The ASI page for the site was not reachable."
+          "Entry fee",
+          "Way to India lists about ₹40 and ₹600. ASI revises fees, so check at the ticket counter."
         ]
       ],
       "effort": "Easy",
@@ -402,16 +406,18 @@ KA.add({
         "Jain Narayana temple"
       ],
       "time": "1.5-2 hrs",
-      "timings": "Not confirmed",
-      "entry": "Not confirmed",
+      "timings": "Sunrise to sunset (Way to India). Karnataka Tourism says ASI timings apply.",
+      "entry": "About ₹40 for Indians, SAARC and BIMSTEC visitors and about ₹600 for other foreigners; under 15 free (Way to India)",
       "best": "Oct-Feb",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
-      "reach": "About 23 km from Badami by SH14 and about 9.7 km from Aihole (Wikipedia). Share autos and taxis run from Badami.",
+      "fromBlr": "≈590 km (Pattadakal is ≈23 km from Badami)",
+      "fromHq": "≈23 km from Badami; ≈9.7 km from Aihole (Wikipedia)",
+      "reach": "Road: 22 to 23 km from Badami, with buses and taxis from Badami and Bagalkote. Rail: nearest station is Badami (about 17 km, Karnataka Tourism). Air: Hubballi (about 140 km, Karnataka Tourism).",
       "tips": [
         "Visit in the morning for softer light and less heat.",
         "Entry to active temples may need shoes off.",
-        "Combine with Aihole and Badami, but start early for all three."
+        "Combine with Aihole and Badami, but start early for all three.",
+        "Karnataka Tourism says to carry cash for tickets and stalls, and to keep silence near sanctums.",
+        "The Pattadakal Dance Festival is held in January or February (Karnataka Tourism). Dates change each year."
       ],
       "mapQuery": "Group of Monuments at Pattadakal, Karnataka",
       "sources": [
@@ -426,6 +432,14 @@ KA.add({
         [
           "UNESCO, Group of Monuments at Pattadakal",
           "https://whc.unesco.org/en/list/239"
+        ],
+        [
+          "Karnataka Tourism, Pattadakal",
+          "https://karnatakatourism.org/tour-item/pattadakal/"
+        ],
+        [
+          "Way to India, Badami Aihole Pattadakal (fees and timings)",
+          "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
         ]
       ]
     },
@@ -620,12 +634,13 @@ KA.add({
       "time": "1.5 hrs",
       "timings": "Not confirmed",
       "entry": "Free (not confirmed)",
-      "fromBlr": "Not confirmed",
-      "fromHq": "Not confirmed",
-      "reach": "About 19 km from Hungund and 15 km from Almatti Dam (Wikipedia). Road is the practical option.",
+      "fromBlr": "≈450 km (Karnataka Tourism)",
+      "fromHq": "≈51 km from Bagalkote (Karnataka Tourism)",
+      "reach": "Road: 51 km from Bagalkote, with buses from Bagalkote. Rail: Bagalkote junction (about 50 km). Air: Belagavi and Hubballi, each about 170 km (Karnataka Tourism). Yatri Nivas lodge and other stays are on site.",
       "tips": [
         "Dress modestly and remove footwear.",
-        "River levels change with dam releases. Stay off the water's edge when it is high."
+        "River levels change with dam releases. Stay off the water's edge when it is high.",
+        "Karnataka Tourism lists the Anubhava Mantapa and a Basava museum nearby, and the Almatti dam about 32 km away."
       ],
       "mapQuery": "Kudalasangama, Bagalkot, Karnataka",
       "sources": [
@@ -640,6 +655,10 @@ KA.add({
         [
           "Incredible India, Kudala Sangama",
           "https://www.incredibleindia.gov.in/en/karnataka/vijayapura/kudala-sangama"
+        ],
+        [
+          "Karnataka Tourism, Kudala Sangama",
+          "https://karnatakatourism.org/tour-item/kudala-sangama/"
         ]
       ]
     },
@@ -741,6 +760,339 @@ KA.add({
         [
           "Wikipedia, Bagalkot district",
           "https://en.wikipedia.org/wiki/Bagalkote_district"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "time": "1 hr",
+      "best": "Oct-Feb",
+      "effort": "Moderate",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Ticket and hours",
+          "Not confirmed on any source read. Check at Aihole."
+        ]
+      ],
+      "id": "meguti-jain-temple-aihole",
+      "name": "Meguti Jain Temple, Aihole",
+      "cat": "heritage",
+      "tags": [
+        "jain",
+        "inscription",
+        "hill",
+        "view"
+      ],
+      "area": "Aihole",
+      "tagline": "A hilltop Jain temple at Aihole that carries a 634 CE inscription praising the Chalukya king Pulakeshin II.",
+      "about": [
+        "Wikipedia says the Meguti Jain temple was built with the support of Pulakeshin II. The poet Ravikirti praised the king in the Aihole Prashasti, an inscription on a slab on the temple's outer east wall. It is written in Sanskrit in Kannada script and dated Saka 556 (634 CE).",
+        "A stone stair inside the temple joins its lower and upper levels. Wikipedia says the upper level is a viewpoint over the fort and the village. Karnataka Tourism suggests Meguti hill for sunrise or sunset views."
+      ],
+      "highlights": [
+        "Aihole Prashasti inscription, 634 CE",
+        "Upper level viewpoint over Aihole",
+        "Megaliths on Meguti hill (Wikipedia district photo caption)",
+        "Sunset views"
+      ],
+      "timings": "Not confirmed (ASI site)",
+      "entry": "Not confirmed (Way to India says Aihole fees are about ₹20 to ₹30 for Indians and about ₹300 for foreigners)",
+      "fromBlr": "≈590 km",
+      "fromHq": "≈35 km from Badami (Aihole)",
+      "reach": "In Aihole village, about 35 km from Badami. Reach Aihole by bus or taxi from Badami or Pattadakal, then walk up the hill.",
+      "tips": [
+        "The hill needs a short climb on rock steps. Wear shoes with grip.",
+        "Go early or near sunset to avoid the heat.",
+        "Photography rules are not confirmed. Ask the ASI caretaker."
+      ],
+      "mapQuery": "Meguti Jain Temple, Aihole, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Meguti Jain temple",
+          "https://en.wikipedia.org/wiki/Meguti_Jain_temple"
+        ],
+        [
+          "Karnataka Tourism, Aihole",
+          "https://karnatakatourism.org/tour-item/aihole/"
+        ],
+        [
+          "Way to India, Badami Aihole Pattadakal (fees and timings)",
+          "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "time": "30-45 min",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Ticket and hours",
+          "Not confirmed. Check at the Aihole ticket counter."
+        ]
+      ],
+      "id": "lad-khan-temple-aihole",
+      "name": "Lad Khan Temple, Aihole",
+      "cat": "heritage",
+      "tags": [
+        "shiva",
+        "chalukya",
+        "early temple"
+      ],
+      "area": "Aihole",
+      "tagline": "One of the oldest stone temples in Aihole, with a sloping roof that copies earlier timber building.",
+      "about": [
+        "Wikipedia says the temple, also called the Chalukya Shiva Temple, is now dated to about the 5th century, earlier than the old estimate of the 7th or 8th. It lies south of the Durga temple. It was first dedicated to Vishnu and now holds a Shiva linga with a Nandi.",
+        "The plan has a sanctum, a front mandapa with 12 carved pillars and a covered path for walking around the sanctum. The steep roof imitates earlier timber construction. The name comes from a man called Lad Khan who briefly lived in it."
+      ],
+      "highlights": [
+        "Sloping stone roof that imitates timber",
+        "Pillared mandapa with 12 carved pillars",
+        "Turret on the roof, a step toward later towers",
+        "Next to the Durga temple"
+      ],
+      "timings": "Not confirmed (ASI site)",
+      "entry": "Not confirmed (about ₹20 to ₹30 for Indians at Aihole per Way to India)",
+      "fromBlr": "≈590 km",
+      "fromHq": "≈35 km from Badami (Aihole)",
+      "reach": "Inside the Aihole village group, south of the Durga temple. Buses and taxis from Badami and Pattadakal reach Aihole.",
+      "tips": [
+        "Combine it with the Durga temple and museum in one walk.",
+        "Remove shoes where signs ask. Carry water.",
+        "A local guide helps, as temples are scattered through the village."
+      ],
+      "mapQuery": "Lad Khan Temple, Aihole, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Chalukya Shiva Temple (Lad Khan)",
+          "https://en.wikipedia.org/wiki/Chalukya_Shiva_Temple"
+        ],
+        [
+          "Karnataka Tourism, Aihole",
+          "https://karnatakatourism.org/tour-item/aihole/"
+        ]
+      ]
+    },
+    {
+      "top": true,
+      "time": "45-60 min",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Builder and date",
+          "Way to India gives Queen Lokamahadevi, about 740 CE. Check the ASI board on site."
+        ]
+      ],
+      "id": "virupaksha-temple-pattadakal",
+      "name": "Virupaksha Temple, Pattadakal",
+      "cat": "worship",
+      "tags": [
+        "shiva",
+        "unesco",
+        "chalukya"
+      ],
+      "area": "Pattadakal",
+      "tagline": "The largest temple at Pattadakal, built around 740 CE, and said to have inspired the Kailasa temple at Ellora.",
+      "about": [
+        "Way to India says Queen Lokamahadevi built the Virupaksha temple around 740 CE. Existing notes in this guide, from Wikipedia, also call it the largest at Pattadakal. Karnataka Tourism says it inspired the Kailasa temple at Ellora in Maharashtra.",
+        "Karnataka Tourism says the Virupaksha and Mallikarjuna temples were commissioned by rival queens. It is an active Shiva shrine inside the UNESCO site, so footwear rules apply."
+      ],
+      "highlights": [
+        "Largest temple of the Pattadakal group",
+        "Carved pillars and friezes",
+        "Inspiration for the Ellora Kailasa temple",
+        "Active Shiva shrine"
+      ],
+      "timings": "Sunrise to sunset (Way to India)",
+      "entry": "Covered by the Pattadakal ASI ticket: about ₹40 for Indians and about ₹600 for other foreigners (Way to India)",
+      "fromBlr": "≈590 km",
+      "fromHq": "≈23 km from Badami",
+      "reach": "Within the Pattadakal complex, about 22 to 23 km from Badami. Buses and taxis run from Badami and Bagalkote.",
+      "tips": [
+        "Go in the morning for softer light.",
+        "Remove shoes at the shrine.",
+        "Keep silence near the sanctum, as Karnataka Tourism asks."
+      ],
+      "mapQuery": "Virupaksha Temple, Pattadakal, Karnataka",
+      "sources": [
+        [
+          "Karnataka Tourism, Pattadakal",
+          "https://karnatakatourism.org/tour-item/pattadakal/"
+        ],
+        [
+          "Way to India, Badami Aihole Pattadakal (fees and timings)",
+          "https://www.waytoindia.com/travel-guide/karnataka/badami-aihole-pattadakal"
+        ],
+        [
+          "Wikipedia, Pattadakal",
+          "https://en.wikipedia.org/wiki/Pattadakal"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "time": "2-3 hrs",
+      "best": "Jul-Sep",
+      "effort": "Moderate",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Access and flow",
+          "The source article is older. Check locally about the road, flow and any restrictions."
+        ]
+      ],
+      "id": "benne-didugu-falls-guledagudda",
+      "name": "Benne Didugu Falls, Guledagudda",
+      "cat": "falls",
+      "tags": [
+        "waterfall",
+        "monsoon",
+        "trek"
+      ],
+      "area": "Guledagudda",
+      "tagline": "A seasonal fall of about 35 feet near Guledagudda that flows after the monsoon rains.",
+      "about": [
+        "Deccan Herald describes Benne Didugu Falls near Guledagudda, in the drought-prone part of Bagalkot district. The water drops about 35 feet and the falls are about 3 km from the town.",
+        "The falls flow in the monsoon and look best in July, according to the report. There are two ways in: a trek over a hill and valley near the Mookeshwari temple, or a short motorable stretch followed by a trek."
+      ],
+      "highlights": [
+        "Seasonal fall of about 35 feet",
+        "Trek near Mookeshwari temple",
+        "Best in the monsoon"
+      ],
+      "timings": "Daylight hours",
+      "entry": "Not confirmed",
+      "fromBlr": "Not confirmed",
+      "fromHq": "≈3 km from Guledagudda town (Deccan Herald)",
+      "reach": "Reach Guledagudda by road in Bagalkot district, then go about 3 km by the motorable road or the hill trek.",
+      "tips": [
+        "Visit only in or just after the monsoon. The fall is dry at other times.",
+        "Rock is slippery when wet. Do not go in heavy rain.",
+        "Carry water and go with a local guide, as the article does not describe trail markings."
+      ],
+      "mapQuery": "Benne Didugu Falls, Guledagudda, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, From here, monsoon magic",
+          "https://www.deccanherald.com/content/557288/from-here-monsoon-magic.html"
+        ],
+        [
+          "Bagalkot district website, Places of interest",
+          "https://bagalkot.nic.in/en/places-of-interest"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "time": "1-2 hrs",
+      "best": "Aug-Oct",
+      "effort": "Moderate",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Location and district",
+          "villageinfo.in lists Siddanakolla under both Ilkal and Hungund taluks of Bagalkote. Confirm the route before you set out."
+        ],
+        [
+          "Facilities",
+          "No timings, fee or facility information was found."
+        ]
+      ],
+      "id": "siddanakolla-rock-temples",
+      "name": "Siddanakolla Rock Temples",
+      "cat": "worship",
+      "tags": [
+        "rock-cut",
+        "shiva",
+        "seasonal falls"
+      ],
+      "area": "Aihole-Kelur road",
+      "tagline": "A group of old temples cut into a rock hill in a valley, with a spring that becomes a small fall in the rains.",
+      "about": [
+        "A travel blog describes Siddanakolla as ancient temples cut into a rock hill at the start of a valley, on the road between Kelur and Aihole. The main Siddeshwara temple faces west, and the site also has a Basavanna shrine, old sculptures, a cave temple, a Saptamatrike shrine and a Devi temple.",
+        "A rock spring feeds water pools used for Shiva worship, and it becomes a waterfall in the rainy season. The blogger says an ASI booklet on Pattadakal mentions cave paintings and relics here dated roughly 15000 to 300 BCE. This is the blogger's report and was not checked against ASI."
+      ],
+      "highlights": [
+        "West-facing Siddeshwara temple",
+        "Rock-cut cave temple",
+        "Spring and seasonal waterfall",
+        "Saptamatrike shrine"
+      ],
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Between Kelur and Aihole (Aihole is ≈35 km from Badami)",
+      "reach": "By road from Aihole or Kelur. The blogger describes a small hand-painted turn board, then a dirt road and a flagstone road that descends like a ghat.",
+      "tips": [
+        "Hire a local guide or ask villagers, as signage is poor.",
+        "A commenter on the blog suggests being there by 4 pm for sunlight on the linga.",
+        "Go in August to October for the best water, per the same commenter."
+      ],
+      "mapQuery": "Siddanakolla, Bagalkote, Karnataka",
+      "sources": [
+        [
+          "Karnataka Travel blog, Siddanakolla",
+          "https://karnatakatravel.blogspot.com/2012/02/siddanakolla-siddhankal.html"
+        ],
+        [
+          "villageinfo.in, Siddanakolla",
+          "https://villageinfo.in/karnataka/bagalkote/ilkal/siddanakolla/"
+        ]
+      ]
+    },
+    {
+      "top": false,
+      "time": "1 hr",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "verified": "15 Dec 2026",
+      "checkFirst": [
+        [
+          "Location",
+          "The district page gives only the name and the rivers. Confirm the village and route before travel."
+        ]
+      ],
+      "id": "chikka-sangama",
+      "name": "Chikka Sangama",
+      "cat": "worship",
+      "tags": [
+        "confluence",
+        "shiva",
+        "river"
+      ],
+      "area": "Jamkhandi taluk",
+      "tagline": "A river confluence of the Krishna and Ghataprabha with a Sangamanath temple, visited through the year.",
+      "about": [
+        "The Bagalkot district website lists Chikka Sangama as the confluence of the Krishna and Ghataprabha rivers, with a Sangamanath temple. It says visitors come year-round.",
+        "The district page gives no location, timings or fees. Treat it as a quiet riverside temple stop and confirm details locally."
+      ],
+      "highlights": [
+        "Krishna and Ghataprabha confluence",
+        "Sangamanath temple"
+      ],
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "fromBlr": "Not confirmed",
+      "fromHq": "Not confirmed",
+      "reach": "Not confirmed. The district website gives no route; ask in Jamkhandi or Bagalkote.",
+      "tips": [
+        "Dress modestly and remove footwear at the temple.",
+        "River levels change with dam releases. Stay clear of the water's edge when it is high."
+      ],
+      "mapQuery": "Chikka Sangama Sangamanath Temple, Bagalkote, Karnataka",
+      "sources": [
+        [
+          "Bagalkot district website, Places of interest",
+          "https://bagalkot.nic.in/en/places-of-interest"
+        ],
+        [
+          "Karnataka Tourism, Kudala Sangama",
+          "https://karnatakatourism.org/tour-item/kudala-sangama/"
         ]
       ]
     }

@@ -614,6 +614,218 @@ KA.add({
           "https://en.wikipedia.org/wiki/Amminabhavi"
         ]
       ]
+    },
+    {
+      "time": "1-2 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "checkFirst": [
+        [
+          "Timings, fees and facilities",
+          "Not found in any current source. The facility list comes from a 2019 article and a 2011 report; confirm on arrival."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "id": "sadhankeri-lake-bendre-house",
+      "name": "Sadhankeri Lake and Bendre House",
+      "cat": "water",
+      "tags": [
+        "lake",
+        "poet",
+        "boating",
+        "garden"
+      ],
+      "area": "Dharwad city",
+      "tagline": "A small lake and garden in Dharwad linked to the poet D. R. Bendre, whose house and museum stand opposite.",
+      "about": [
+        "Deccan Herald (2019) describes Sadhankeri as a lake with a garden, amphitheatre, toy train, food court and boating. The poet Da Ra Bendre drew on the lake in his poems, and his house \"Srimata\" stands opposite it.",
+        "Beside the house is Bendre Bhavan, which Deccan Herald says holds photographs, a library and a research centre. A 2011 Deccan Herald report says the lake was revived under the \"Baro Sadhankerige\" project. Facilities may have changed since those reports."
+      ],
+      "highlights": [
+        "Lake and garden",
+        "Boating (as reported in 2019)",
+        "Bendre house \"Srimata\"",
+        "Bendre Bhavan museum and library"
+      ],
+      "fromHq": "In Dharwad city",
+      "reach": "In Dharwad city; reachable by auto or city bus. Hubballi is about 20 km away.",
+      "tips": [
+        "Visit in the evening when it is cooler.",
+        "Ask at the gate about the museum timings.",
+        "Carry small cash for boating and entry."
+      ],
+      "mapQuery": "Sadhankeri, Dharwad, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, Dharwad dazzles (2019)",
+          "https://www.deccanherald.com/lifestyle/travel/dharwad-dazzles-738657.html"
+        ],
+        [
+          "Deccan Herald, Sadhanakeri beckons, yet again (2011)",
+          "https://www.deccanherald.com/content/152860/sadhanakeri-beckons-yet-again.html"
+        ],
+        [
+          "Wikipedia, Dharwad",
+          "https://en.wikipedia.org/wiki/Dharwad"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed (campus; no ticket reported)",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "checkFirst": [
+        [
+          "Visitor access",
+          "No official visitor policy was found. Ask at the gate."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "id": "karnatak-university-dharwad",
+      "name": "Karnatak University main building",
+      "cat": "heritage",
+      "tags": [
+        "university",
+        "architecture",
+        "campus"
+      ],
+      "area": "Dharwad city",
+      "tagline": "The stone main building with red domes on the Karnatak University campus, a photo stop in Dharwad.",
+      "about": [
+        "Wikipedia says Karnatak University was established in 1949 at Dharwad. Deccan Herald (2019) calls it the second-oldest university in the state after Mysore University, spread over about 750 acres with gardens.",
+        "The same article describes the stone main building with red domes and a garden opposite it. It is a working campus, not a ticketed monument."
+      ],
+      "highlights": [
+        "Stone main building with red domes",
+        "Campus gardens"
+      ],
+      "fromHq": "In Dharwad city",
+      "reach": "In Dharwad city; auto or city bus.",
+      "tips": [
+        "Visit on a weekday morning or evening.",
+        "Respect the campus; it is an active university.",
+        "Ask security at the gate about entry for visitors."
+      ],
+      "mapQuery": "Karnatak University, Dharwad, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, Dharwad dazzles (2019)",
+          "https://www.deccanherald.com/lifestyle/travel/dharwad-dazzles-738657.html"
+        ],
+        [
+          "Wikipedia, Dharwad",
+          "https://en.wikipedia.org/wiki/Dharwad"
+        ]
+      ]
+    },
+    {
+      "time": "2-3 hrs",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "checkFirst": [
+        [
+          "Jathre dates, timings",
+          "No dates or timings found. Ask locally."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "id": "tamboor-basavanna-temple",
+      "name": "Tamboor Basavanna Temple and Tamboor Lake",
+      "cat": "worship",
+      "tags": [
+        "temple",
+        "lake",
+        "forest",
+        "pilgrimage"
+      ],
+      "area": "Tamboor, Kalghatgi taluk",
+      "tagline": "A Lingayat pilgrimage temple near the Western Ghats edge, with a lake and the Kali river nearby.",
+      "about": [
+        "Wikipedia (Kalghatgi) says Tamboor is about 11 km from Kalghatgi via Devikoppa, near the Western Ghats. The Basavanna Temple is an important Lingayat pilgrimage site, and the Tamboor jathre draws pilgrims from across Karnataka.",
+        "Wikipedia lists nearby sights as Tamboor Lake, the Kali River, Anashi reserve forest and Supa Dam. It says buses run three times daily via Devikoppa and suggests using your own vehicle."
+      ],
+      "highlights": [
+        "Basavanna Temple",
+        "Tamboor Lake",
+        "Kali river and Anashi forest nearby"
+      ],
+      "fromHq": "≈50 km from Dharwad (estimate: Kalghatgi is about 28 km from Hubballi plus 11 km)",
+      "reach": "Road from Hubballi to Kalghatgi on NH 63, then via Devikoppa to Tamboor. Few buses; a private vehicle is easier.",
+      "tips": [
+        "Carry water; options on the route are limited.",
+        "Avoid the jathre days unless you want crowds. Dates not confirmed.",
+        "Check road conditions in the monsoon."
+      ],
+      "mapQuery": "Tamboor Basavanna Temple, Kalghatgi, Karnataka",
+      "sources": [
+        [
+          "Wikipedia, Kalghatgi",
+          "https://en.wikipedia.org/wiki/Kalghatgi"
+        ],
+        [
+          "Incredible India, Tamboor Basavanna Temple (listing seen in search)",
+          "https://incredibleindia.gov.in/en/karnataka/dharwad/tamboor-basavanna-temple"
+        ]
+      ]
+    },
+    {
+      "time": "1 hr",
+      "timings": "Not confirmed",
+      "entry": "Not confirmed",
+      "best": "Oct-Feb",
+      "effort": "Easy",
+      "fromBlr": "Not confirmed",
+      "checkFirst": [
+        [
+          "Whether artisans still work",
+          "Only a 2012 report was found. Confirm before travelling."
+        ]
+      ],
+      "verified": "15 Dec 2026",
+      "id": "kalaghatagi-cradles",
+      "name": "Kalaghatagi cradle craft",
+      "cat": "museum",
+      "tags": [
+        "craft",
+        "cradles",
+        "village"
+      ],
+      "area": "Kalghatgi",
+      "tagline": "A small wooden cradle craft once common in the Dharwad region, now kept alive by very few families.",
+      "about": [
+        "Deccan Herald (2012) reports that Kalaghatagi cradles are coloured with natural pigments such as tamarind seed paste and clay, and painted with scenes from the Mahabharata and Ramayana. It said five families once made them and only two still did.",
+        "That report is over a decade old. Treat this as a craft to ask about, not a set attraction, and confirm that any workshop still operates."
+      ],
+      "highlights": [
+        "Hand-painted wooden cradles",
+        "Natural colours"
+      ],
+      "fromHq": "≈35 km from Hubballi (Wikipedia gives Kalghatgi as about 28 km from Hubballi)",
+      "reach": "Kalghatgi is on NH 63 between Hubballi and Ankola. Buses run from Hubballi.",
+      "tips": [
+        "Call or ask locally before going; no workshop address was found.",
+        "Pieces are hand-made and priced above machine-made cradles."
+      ],
+      "mapQuery": "Kalghatgi, Karnataka",
+      "sources": [
+        [
+          "Deccan Herald, The hands that craft cradles (2012)",
+          "https://www.deccanherald.com/content/299114/hands-craft-cradles.html"
+        ],
+        [
+          "Wikipedia, Kalghatgi",
+          "https://en.wikipedia.org/wiki/Kalghatgi"
+        ]
+      ]
     }
   ]
 });
