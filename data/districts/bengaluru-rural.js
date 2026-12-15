@@ -1,12 +1,12 @@
 KA.add({
   id: "bengaluru-rural",
-  name: "Bengaluru Rural",
+  name: "Bengaluru North",
   kannada: "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
   hq: "Not confirmed",
   region: "Bengaluru region",
   fromBlr: "≈35-60 km · 1-2 hr by road",
   intro: [
-    "Bengaluru Rural is the ring of towns and farmland north and west of the city. It has four taluks: Devanahalli, Doddaballapura, Hosakote and Nelamangala. The district was formed in 1986 when Bengaluru was split in two. In 2007 four southern taluks (Kanakapura, Ramanagara, Magadi and Channapatna) left to form Ramanagara district, now called Bengaluru South.",
+    "Bengaluru North, called Bengaluru Rural until the state Cabinet approved the new name in July 2025 (Deccan Herald, 3 July 2025), is the ring of towns and farmland north and west of the city. It has four taluks: Devanahalli, Doddaballapura, Hosakote and Nelamangala. The district was formed in 1986 when Bengaluru was split in two. In 2007 four southern taluks (Kanakapura, Ramanagara, Magadi and Channapatna) left to form Ramanagara district, now called Bengaluru South.",
     "The best-known sights are Devanahalli Fort, where Tipu Sultan was born, the Ghati Subramanya temple, the Makalidurga hill fort and the Shivagange hill. Most can be done as day trips. Hesaraghatta is not covered here because it lies in Bengaluru Urban district, and Nandi Hills is in Chikkaballapura district.",
     "This file is a first pass. Several smaller places named by Karnataka Tourism, such as Nijagal hill, Chikka Madhure, Avathi and Sugganahalli, still need two-source research and are not listed yet."
   ],
@@ -19,6 +19,7 @@ KA.add({
   food: "Not researched. Highway eateries on the Tumakuru and airport roads are the easiest stops.",
   verified: "15 Dec 2026",
   sources: [
+    ["Deccan Herald, Karnataka Cabinet approves renaming Bengaluru Rural as Bengaluru North (3 July 2025)", "https://www.deccanherald.com/india/karnataka/bengaluru/karnataka-cabinet-approves-renaming-bengaluru-rural-as-bengaluru-north-bagepalli-is-now-bhagya-nagar-3613350"],
     ["Karnataka Tourism, Bengaluru Rural", "https://karnatakatourism.org/tour-item/bengaluru-rural/"],
     ["Bengaluru Rural district website, About district", "https://bangalorerural.nic.in/en/about-disttrict/"],
     ["Bengaluru Rural district website, Shivagange", "https://bangalorerural.nic.in/en/tourist-place/shivagange"]

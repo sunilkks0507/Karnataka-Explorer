@@ -8,7 +8,7 @@
 
   /* ---------- master district list (order and grouping are fixed here) ---------- */
   var REGIONS = [
-    ["Bengaluru region", [["bengaluru-urban", "Bengaluru Urban"], ["bengaluru-rural", "Bengaluru Rural"], ["bengaluru-south", "Bengaluru South", "formerly Ramanagara"], ["chikkaballapura", "Chikkaballapura"], ["kolar", "Kolar"], ["tumakuru", "Tumakuru"]]],
+    ["Bengaluru region", [["bengaluru-urban", "Bengaluru Urban"], ["bengaluru-rural", "Bengaluru North", "formerly Bengaluru Rural"], ["bengaluru-south", "Bengaluru South", "formerly Ramanagara"], ["chikkaballapura", "Chikkaballapura"], ["kolar", "Kolar"], ["tumakuru", "Tumakuru"]]],
     ["South Karnataka", [["mandya", "Mandya"], ["mysuru", "Mysuru"], ["chamarajanagar", "Chamarajanagar"]]],
     ["Malnad", [["kodagu", "Kodagu"], ["hassan", "Hassan"], ["chikkamagaluru", "Chikkamagaluru"], ["shivamogga", "Shivamogga"]]],
     ["Coast", [["dakshina-kannada", "Dakshina Kannada"], ["udupi", "Udupi"], ["uttara-kannada", "Uttara Kannada"]]],
