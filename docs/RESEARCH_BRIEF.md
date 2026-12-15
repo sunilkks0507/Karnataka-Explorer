@@ -61,3 +61,9 @@ get about 45. Spend them well:
 - If WebFetch starts failing with a budget error, finish with WebSearch only, and still
   include only facts you saw in a source. Do not stop early: write every place you can
   support with at least 2 sources.
+
+## Direct page reads (if allowed)
+First test: `curl -s -o /dev/null -w "%{http_code}" https://en.wikipedia.org/wiki/Karnataka`.
+If it prints 200, read pages from allowed hosts with
+`node scripts/fetch-text.js <url>` (prints readable text) instead of WebFetch: it has no
+hourly cap. Use WebFetch only for hosts that curl cannot reach.
