@@ -36,3 +36,15 @@ Timings, fees and rules change often, and forest treks and waterfalls close for 
 risk, rain or works. Where a detail could not be confirmed it says "Not confirmed", and
 where sources disagree the place's Check before you go list says who says what. Each
 place shows the date it was last checked. Confirm locally before you travel.
+
+## Photos
+
+`data/photos.js` holds up to 5 openly licensed photos per place (public domain, CC0, CC BY, CC BY-SA), newest first, each credited on the place page. To refresh them:
+
+```
+node scripts/add-photos.js --refresh   # Wikipedia, Wikidata, Commons category + map search, Openverse
+node scripts/filter-photos.js          # keep only photos whose file name names the place
+node scripts/validate.js && node scripts/build-index.js
+```
+
+The Wikipedia API rate-limits cloud servers, so run `add-photos.js` from a home connection. Places with no suitable photo show an illustration instead.
