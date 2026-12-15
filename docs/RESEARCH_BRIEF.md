@@ -49,3 +49,15 @@ Create your file early (district fields + empty places) and append places in bat
 3-5 as you finish them, running the validator each time. If you are interrupted, the
 finished places must already be saved. Keep research efficient: 2-4 searches per place
 is usually enough; use WebFetch only when a search snippet is not enough.
+
+## WebFetch budget (important)
+WebFetch is shared and limited to about 100 calls per hour across all researchers, and you
+get about 45. Spend them well:
+- First fetch 2-3 pages that list MANY places with details: the district's NIC tourism
+  page, the Wikipedia district page or "Tourism in X" page, Karnataka Tourism's district page.
+- Then fetch one page per place only when needed (usually its Karnataka Tourism or Wikipedia
+  page). Use WebSearch (it is not limited the same way) for current news, timings and fees,
+  using specific queries like "Abbey Falls entry fee 2026" or "Kodachadri trek ban 2026".
+- If WebFetch starts failing with a budget error, finish with WebSearch only, and still
+  include only facts you saw in a source. Do not stop early: write every place you can
+  support with at least 2 sources.
