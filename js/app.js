@@ -121,7 +121,12 @@
     return (Array.isArray(v) ? v : [v]).filter(function (x) { return x && x.src; });
   }
   function photoOf(id) { return photosOf(id)[0] || null; }
-  function sized(src, w) { return String(src).replace(/\/(\d+)px-([^\/]+)$/, "/" + w + "px-$2"); }
+  // Commons thumbnails come only in standard widths (other widths return HTTP 400), so snap to one.
+  // Photos are at least 1000px wide, so 960 is always available.
+  function sized(src, w) {
+    var b = [250, 330, 500, 960].filter(function (x) { return x >= w; })[0] || 960;
+    return String(src).replace(/\/(\d+)px-([^\/?]+)(\?.*)?$/, "/" + b + "px-$2");
+  }
   function credit(ph) {
     return 'Photo: <a href="' + esc(safeUrl(ph.page)) + '" target="_blank" rel="noopener">' + esc(ph.author || "Unknown author") + '</a>, ' +
       (ph.licenseUrl ? '<a href="' + esc(safeUrl(ph.licenseUrl)) + '" target="_blank" rel="noopener">' + esc(ph.license) + '</a>' : esc(ph.license)) +
@@ -132,11 +137,11 @@
     var list = Array.isArray(ph) ? ph : (ph ? [ph] : []);
     if (!list.length) return art(kind, "art", label);
     if (list.length === 1) {
-      return '<figure class="hero-photo"><img src="' + esc(safeUrl(list[0].src)) + '" alt="' + esc(label) + '" decoding="async"><figcaption class="credit">' + credit(list[0]) + '</figcaption></figure>';
+      return '<figure class="hero-photo"><img src="' + esc(safeUrl(sized(list[0].src, 960))) + '" alt="' + esc(label) + '" decoding="async"><figcaption class="credit">' + credit(list[0]) + '</figcaption></figure>';
     }
     var shown = list.slice(0, 5);
     return '<figure class="hero-photo hero-collage n' + shown.length + '">' + shown.map(function (x, i) {
-      return '<img class="c' + i + '" src="' + esc(safeUrl(i ? sized(x.src, 640) : x.src)) + '" alt="' + (i ? '' : esc(label)) + '" decoding="async"' + (i ? ' loading="lazy"' : '') + '>';
+      return '<img class="c' + i + '" src="' + esc(safeUrl(sized(x.src, i ? 500 : 960))) + '" alt="' + (i ? '' : esc(label)) + '" decoding="async"' + (i ? ' loading="lazy"' : '') + '>';
     }).join("") + '<figcaption class="credit">' + shown.length + ' photos. ' + credit(shown[0]) + (shown.length > 1 ? ' and others, see Sources' : '') + '</figcaption></figure>';
   }
   function photoCredits(list) {
@@ -144,7 +149,7 @@
     return '<div class="photo-credit"><strong>Photo credits</strong><ul>' + list.map(function (x) { return '<li>' + credit(x) + '</li>'; }).join("") + '</ul></div>';
   }
   function cardMedia(ph, kind) {
-    return ph ? '<img class="thumb photo" src="' + esc(safeUrl(sized(ph.src, 640))) + '" alt="" loading="lazy" decoding="async">' : thumb(kind);
+    return ph ? '<img class="thumb photo" src="' + esc(safeUrl(sized(ph.src, 500))) + '" alt="" loading="lazy" decoding="async">' : thumb(kind);
   }
   function thumb(kind) { return art(kind, "thumb", "").replace('role="img" aria-label=""', 'aria-hidden="true" focusable="false"'); }
   function placeArt(p) { return CAT_ART[p.cat] || "dome"; }
@@ -299,8 +304,9 @@
     secs.push(["sources", "Sources"]);
 
     var h =
-      '<header class="hero">' + (function () { var tp = d.places.filter(function (x) { return x.top && photoOf(x.id); })[0] || d.places.filter(function (x) { return photoOf(x.id); })[0];
-        return tp ? heroMedia(photoOf(tp.id), "dome", tp.name + ", " + name) : art(REGION_ART[d.region] || "dome", "art", "Illustration for " + name); })() +
+      '<header class="hero">' + (function () { // collage of the district's places, must-see first, one photo each
+        var ps = d.places.filter(function (x) { return x.top && photoOf(x.id); }).concat(d.places.filter(function (x) { return !x.top && photoOf(x.id); })).slice(0, 5);
+        return ps.length ? heroMedia(ps.map(function (x) { return photoOf(x.id); }), "dome", ps[0].name + ", " + name) : art(REGION_ART[d.region] || "dome", "art", "Illustration for " + name); })() +
       '<div class="hero-text">' + crumbs([["Home", "#home"], ["All districts", "#home"], [name]]) +
       '<div class="eyebrow">' + esc(d.region) + (d.note ? ' · ' + esc(d.note) : '') + '</div><h1>' + esc(name) + '</h1>' +
       (has(D.kannada) ? '<p class="kn-big" lang="kn">' + esc(D.kannada) + '</p>' : '') +
@@ -321,7 +327,7 @@
       }).join("") + '</div></section>' : '') +
       (has(D.food) ? '<section id="food"><h2>Food</h2>' + paras(D.food) + '</section>' : '') +
       (guides.length ? '<section id="guides"><h2>Deep guides</h2><div class="grid2">' + guides.map(guideLinkCard).join("") + '</div></section>' : '') +
-      '<section id="sources"><h2>Sources</h2>' + sourcesList(D.sources) + '</section>' +
+      '<section id="sources"><h2>Sources</h2>' + sourcesList(D.sources) + photoCredits(d.places.filter(function (x) { return x.top && photoOf(x.id); }).concat(d.places.filter(function (x) { return !x.top && photoOf(x.id); })).slice(0, 5).map(function (x) { return photoOf(x.id); })) + '</section>' +
 
       (COVERED.length > 1 ? '<section id="more"><h2>More districts</h2><div class="grid2">' +
         [["Previous", prev], ["Next", next]].filter(function (x, k, a) { return k === 0 || x[1] !== a[0][1]; }).map(function (x) {
