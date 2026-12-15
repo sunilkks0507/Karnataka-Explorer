@@ -216,6 +216,7 @@
         art("dome", "art", "Hills and a sunrise over Karnataka")) +
       '<div class="hero-text"><div class="eyebrow">Karnataka Explorer</div><h1>Karnataka Explorer</h1>' +
       '<p>Every district, every place worth a visit. Start in Bengaluru.</p>' +
+      '<button type="button" class="hero-search" data-qs-open>Search ' + PLACES.length + ' places by name, town or district</button>' +
       '<div class="verdict"><span class="chip">' + COVERED.length + ' of ' + DISTRICTS.length + ' districts covered</span><span class="chip">' + PLACES.length + ' places</span><span class="chip">Every place lists its sources</span></div></div></header>' +
       '<main class="wrap" id="main">' +
       '<section id="find" style="padding-top:32px"><h2>Find a place</h2>' +
@@ -518,6 +519,78 @@
     e.preventDefault();
     scrollToSec(a.getAttribute("data-sec"));
   });
+  /* ---------- quick search: on every page (Search button or "/") ---------- */
+  var qs = document.createElement("div");
+  qs.className = "qs"; qs.hidden = true;
+  qs.innerHTML = '<div class="qs-box" role="dialog" aria-modal="true" aria-label="Search places">' +
+    '<div class="qs-top"><label class="qs-label" for="qs-in">Search places</label><button type="button" class="qs-close" aria-label="Close search">Close</button></div>' +
+    '<input id="qs-in" type="search" autocomplete="off" spellcheck="false" placeholder="Try Hampi, Jog Falls, Coorg, trek" role="combobox" aria-expanded="true" aria-controls="qs-list" aria-autocomplete="list">' +
+    '<p class="qs-status" aria-live="polite"></p><ul id="qs-list" class="qs-list" role="listbox"></ul></div>';
+  var qsBtn = document.createElement("button");
+  qsBtn.type = "button"; qsBtn.className = "qs-btn"; qsBtn.setAttribute("data-qs-open", ""); qsBtn.setAttribute("aria-label", "Search places (press /)");
+  qsBtn.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span>';
+  document.body.appendChild(qsBtn); document.body.appendChild(qs);
+  var qsIn = qs.querySelector("input"), qsList = qs.querySelector(".qs-list"), qsStatus = qs.querySelector(".qs-status"), qsSel = 0, qsItems = [], qsLastFocus = null;
+  function qsFold(t) { return String(t || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, ""); }
+  function qsSearch(q) {
+    var terms = qsFold(q).trim().split(/\s+/).filter(Boolean); if (!terms.length) return [];
+    var out = [];
+    DISTRICTS.forEach(function (d) {
+      if (!d.data) return;
+      var name = qsFold(dName(d)), hay = name + " " + qsFold(d.name) + " " + qsFold(d.data.hq) + " district";
+      if (!terms.every(function (t) { return hay.indexOf(t) !== -1; })) return;
+      out.push({ href: "#d/" + d.id, title: dName(d), sub: "District · " + d.places.length + " places", score: (name.indexOf(terms[0]) === 0 ? 300 : 150) });
+    });
+    PLACES.forEach(function (p) {
+      var name = qsFold(p.name), hay = qsFold(haystack(p));
+      if (!terms.every(function (t) { return hay.indexOf(t) !== -1; })) return;
+      var sc = 0;
+      terms.forEach(function (t) { if (name.indexOf(t) === 0) sc += 100; else if (name.indexOf(" " + t) !== -1) sc += 60; else if (name.indexOf(t) !== -1) sc += 30; });
+      if (p.top) sc += 15; if (photoOf(p.id)) sc += 5;
+      out.push({ href: "#p/" + p.id, title: p.name, sub: [CAT_LABEL[p.cat], p.area, dName(p._d)].filter(has).filter(function (x, i, a) { return a.indexOf(x) === i; }).join(" · "), ph: photoOf(p.id), score: sc });
+    });
+    return out.sort(function (a, b) { return b.score - a.score || a.title.localeCompare(b.title); });
+  }
+  function qsDraw() {
+    var all = qsSearch(qsIn.value); qsItems = all.slice(0, 30); qsSel = 0;
+    qsList.innerHTML = qsItems.map(function (r, i) {
+      return '<li role="option" id="qs-o' + i + '" aria-selected="' + (i === 0) + '"><a href="' + esc(r.href) + '">' +
+        (r.ph ? '<img src="' + esc(safeUrl(sized(r.ph.src, 250))) + '" alt="" loading="lazy">' : '<span class="qs-noimg" aria-hidden="true"></span>') +
+        '<span><b>' + esc(r.title) + '</b><small>' + esc(r.sub) + '</small></span></a></li>';
+    }).join("");
+    qsIn.setAttribute("aria-activedescendant", qsItems.length ? "qs-o0" : "");
+    qsStatus.textContent = !qsIn.value.trim() ? "Type a place, town, district or a word like waterfall." :
+      !all.length ? "No places match. Try a shorter word." : all.length > qsItems.length ? "Top " + qsItems.length + " of " + all.length + " matches. Add a word to narrow it down." : all.length + (all.length === 1 ? " match." : " matches.");
+  }
+  function qsMove(k) {
+    if (!qsItems.length) return;
+    qsSel = (qsSel + k + qsItems.length) % qsItems.length;
+    qsList.querySelectorAll("li").forEach(function (li, i) { li.setAttribute("aria-selected", i === qsSel ? "true" : "false"); });
+    var li = document.getElementById("qs-o" + qsSel); li.scrollIntoView({ block: "nearest" }); qsIn.setAttribute("aria-activedescendant", li.id);
+  }
+  function qsOpen(text) {
+    qsLastFocus = document.activeElement; qs.hidden = false; document.documentElement.classList.add("qs-on");
+    if (typeof text === "string") qsIn.value = text;
+    qsDraw(); qsIn.focus(); qsIn.select();
+  }
+  function qsClose() { qs.hidden = true; document.documentElement.classList.remove("qs-on"); if (qsLastFocus && qsLastFocus.focus) qsLastFocus.focus(); }
+  qsIn.addEventListener("input", qsDraw);
+  qsIn.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown") { e.preventDefault(); qsMove(1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); qsMove(-1); }
+    else if (e.key === "Enter" && qsItems[qsSel]) { e.preventDefault(); qsClose(); location.hash = qsItems[qsSel].href; }
+  });
+  qs.addEventListener("click", function (e) {
+    if (e.target === qs || e.target.closest(".qs-close")) { qsClose(); return; }
+    if (e.target.closest(".qs-list a")) { qs.hidden = true; document.documentElement.classList.remove("qs-on"); }
+  });
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-qs-open]"); if (b) { e.preventDefault(); qsOpen(); } });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !qs.hidden) { qsClose(); return; }
+    var t = e.target, typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
+    if (qs.hidden && !typing && (e.key === "/" || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k"))) { e.preventDefault(); qsOpen(); }
+  });
+
   window.addEventListener("hashchange", route);
   route();
 })();
